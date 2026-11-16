@@ -1,0 +1,19 @@
+{
+  "name": "kyc-archive",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Kinsale Yacht Club Sailwave results capture for Sail Scoring",
+  "scripts": {
+    "capture": "tsx scripts/capture.ts",
+    "catalog": "tsx scripts/catalog.ts",
+    "emit-as-published": "tsx scripts/emit-as-published-config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21",
+    "@types/node": "^24.0.0",
+    "jsdom": "^29.1.0",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.2"
+  }
+}
