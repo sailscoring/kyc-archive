@@ -5954,7 +5954,12 @@
           "name": "Victoria's Antiques"
         }
       ],
-      "seriesNote": "The club publishes the Hanses result at its 2024 address too, regenerated on the day of this event; it is shown here once, as the 2025 result, and the 2024 Hanses result that address held is no longer published.",
+      "pageNotes": [
+        {
+          "page": "at-home/hanses",
+          "text": "The club publishes this same result at its 2024 address too, regenerated in 2025; it is shown here once, as the 2025 result, and the 2024 result that address held is no longer published."
+        }
+      ],
       "source": "sailwave",
       "ownerNames": true,
       "fleets": [
@@ -6339,7 +6344,13 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/kinsale-yc.svg",
       "startDate": "2025-08-03",
       "endDate": "2025-08-04",
-      "seriesNote": "The club built its 2025 regatta pages from the year before's: the Optimists, Squibs and Mixed Dinghies pages are still headed \"Kinsale Regatta 2024\", and the Hanses and Mixed Dinghies pages date their race 5 August 2024. The dates shown here are the ones on the club's results index. The Mixed Dinghies result is also at the club's 2024 address, regenerated two days after this regatta; it is shown here once, as the 2025 result, and the 2024 result that address held is no longer published.",
+      "seriesNote": "The club built its 2025 regatta pages from the year before's: the Optimists, Squibs and Mixed Dinghies pages are still headed \"Kinsale Regatta 2024\", and the Hanses and Mixed Dinghies pages date their race 5 August 2024. The dates shown here are the ones on the club's results index.",
+      "pageNotes": [
+        {
+          "page": "kinsale-regatta/mixed-dinghies",
+          "text": "The club publishes this same result at its 2024 address too, regenerated in 2025; it is shown here once, as the 2025 result, and the 2024 result that address held is no longer published."
+        }
+      ],
       "source": "sailwave",
       "ownerNames": true,
       "fleets": [

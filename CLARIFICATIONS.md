@@ -180,7 +180,7 @@ publish the same result as their 2025 counterparts:
   two from 2025 (the Frostbites and the ILCA Summer Sprint Series).
 
 Each is archived once, as the **2025** result, and the 2024 address is
-skipped; the 2025 series notes say so. *Inferred* from the timestamps; the
+skipped; a note on each 2025 page says so. *Inferred* from the timestamps; the
 2024 results those addresses held are no longer published anywhere.
 
 - **The 2023 Race to Glandore** (`2023/23C06a.html`) was last generated on

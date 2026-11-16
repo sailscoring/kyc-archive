@@ -4030,7 +4030,8 @@
           "name": "Hanses",
           "slug": "hanses",
           "url": "https://results.kyc.ie/2025/25HansAH.html",
-          "title": "Victoria's Antiques At Home Hanses"
+          "title": "Victoria's Antiques At Home Hanses",
+          "note": "The club publishes this same result at its 2024 address too, regenerated in 2025; it is shown here once, as the 2025 result, and the 2024 result that address held is no longer published."
         },
         {
           "name": "Mixed Dinghies",
@@ -4078,8 +4079,7 @@
           ],
           "slug": "spinnaker-and-white-sail-all-in"
         }
-      ],
-      "seriesNote": "The club publishes the Hanses result at its 2024 address too, regenerated on the day of this event; it is shown here once, as the 2025 result, and the 2024 Hanses result that address held is no longer published."
+      ]
     },
     {
       "key": "kyc-2025-baltimore-race",
@@ -4320,7 +4320,7 @@
       "season": "2025",
       "slug": "kinsale-regatta",
       "name": "Kinsale Regatta 2025",
-      "seriesNote": "The club built its 2025 regatta pages from the year before's: the Optimists, Squibs and Mixed Dinghies pages are still headed \"Kinsale Regatta 2024\", and the Hanses and Mixed Dinghies pages date their race 5 August 2024. The dates shown here are the ones on the club's results index. The Mixed Dinghies result is also at the club's 2024 address, regenerated two days after this regatta; it is shown here once, as the 2025 result, and the 2024 result that address held is no longer published.",
+      "seriesNote": "The club built its 2025 regatta pages from the year before's: the Optimists, Squibs and Mixed Dinghies pages are still headed \"Kinsale Regatta 2024\", and the Hanses and Mixed Dinghies pages date their race 5 August 2024. The dates shown here are the ones on the club's results index.",
       "pages": [
         {
           "name": "Hanses",
@@ -4332,7 +4332,8 @@
           "name": "Mixed Dinghies",
           "slug": "mixed-dinghies",
           "url": "https://results.kyc.ie/2025/25MixedD.html",
-          "title": "Kinsale Regatta 2024 Mixed Dinghies"
+          "title": "Kinsale Regatta 2024 Mixed Dinghies",
+          "note": "The club publishes this same result at its 2024 address too, regenerated in 2025; it is shown here once, as the 2025 result, and the 2024 result that address held is no longer published."
         },
         {
           "name": "Optimists",
