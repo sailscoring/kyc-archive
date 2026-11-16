@@ -1,0 +1,1517 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for Custom Rigging Christmas Regatta at Kinsale Yacht Club 2024</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightDiscards
+//  dependencies=jQuery
+//  description=Highlight discard scores in summary tables where discards are in ().
+//  author=Jon Eskdale
+//  date=2018-11-11
+//  version=1.1
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var discardSelector = '.summaryrace';
+var discardText     = /\b\)/;
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var discardColour   = '#f2f2f2';
+
+// create array of race column numbers for first table (summarytable)
+var ths = document.getElementsByTagName('col');
+var column =[];
+for (var i=0; i<ths.length; i++) {
+        if (ths[i].classList[0] === "race") {
+                column.push(i);
+        } else {
+                if (column.length !=0) {
+                        break;
+                }
+        }
+}
+//console.log(column);
+
+//  Set a class of summaryrace for all race cells in summary table body
+//
+for (var i=0; i<column.length; i++) {
+        $(".summarytable tbody tr td:nth-child(" + (column[i]+1) +")").addClass("summaryrace");
+}
+
+// Change the background color for cells with class of summaryrace and that match regular expression text
+$(function () {
+
+  $(discardSelector).filter(function() {
+    return discardText.test($(this).text());
+  }).css("background", discardColour);
+
+});
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img style="display:block; height:100px;"  src="https://i.imgur.com/oONyyoE.png" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>Custom Rigging Christmas Regatta</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img style="display:block; height:100px;" src="https://i.imgur.com/oONyyoE.png" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 15:42 on December  1, 2024</h3>
+<h3 class="summarytitle" id="summarymixed_dinghy">Mixed Dinghy Fleet</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Rating system: PY, Entries: 5, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>PY</th>
+<th><a class="racelink" href="#r1mixed_dinghy">R1</a></th>
+<th><a class="racelink" href="#r2mixed_dinghy">R2</a></th>
+<th><a class="racelink" href="#r3mixed_dinghy">R3</a></th>
+<th><a class="racelink" href="#r4mixed_dinghy">R4</a></th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>LASER RADIAL</td>
+<td>219128</td>
+<td>&nbsp;</td>
+<td>Harvey Matthews</td>
+<td>&nbsp;</td>
+<td>1154</td>
+<td class="rank2">(2.0)</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>5.0</td>
+<td>3.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>420</td>
+<td>53967</td>
+<td>&nbsp;</td>
+<td>Caoimhe Corkery</td>
+<td>Henrietta Leech</td>
+<td>1100</td>
+<td class="rank1">1.0</td>
+<td class="rank2">(2.0)</td>
+<td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td>7.0</td>
+<td>5.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>46918</td>
+<td>&nbsp;</td>
+<td>Ivan Donovan</td>
+<td>&nbsp;</td>
+<td>1369</td>
+<td>(6.0 OCS)</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td>15.0</td>
+<td>9.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>Topaz Uno</td>
+<td>7013</td>
+<td>&nbsp;</td>
+<td>Charlotte Galvin</td>
+<td>&nbsp;</td>
+<td>1251</td>
+<td class="rank3">3.0</td>
+<td>5.0</td>
+<td>(6.0 DNC)</td>
+<td>6.0 DNC</td>
+<td>20.0</td>
+<td>14.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>47655</td>
+<td>&nbsp;</td>
+<td>Ailbhe Fitzgerald</td>
+<td>Georgina O'Dowd</td>
+<td>1369</td>
+<td>4.0</td>
+<td>4.0</td>
+<td>(6.0 DNC)</td>
+<td>6.0 DNC</td>
+<td>20.0</td>
+<td>14.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="summarytitle" id="summaryoptimist_gold">Optimist Gold Fleet</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Entries: 3, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th><a class="racelink" href="#r1optimist_gold">R1</a></th>
+<th><a class="racelink" href="#r2optimist_gold">R2</a></th>
+<th><a class="racelink" href="#r3optimist_gold">R3</a></th>
+<th><a class="racelink" href="#r4optimist_gold">R4</a></th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1535</td>
+<td>&nbsp;</td>
+<td>Annabelle Wilson</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank2">(2.0)</td>
+<td class="rank1">1.0</td>
+<td>5.0</td>
+<td>3.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>53</td>
+<td>&nbsp;</td>
+<td>Joe Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td class="rank3">(3.0)</td>
+<td class="rank2">2.0</td>
+<td class="rank1">1.0</td>
+<td class="rank2">2.0</td>
+<td>8.0</td>
+<td>5.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1643</td>
+<td>&nbsp;</td>
+<td>Tristan Bendon</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td class="rank2">2.0</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td class="rank3">(4.0 DNC)</td>
+<td>12.0</td>
+<td>8.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="summarytitle" id="summaryoptimist_silver">Optimist Silver Fleet</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Entries: 2, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th><a class="racelink" href="#r1optimist_silver">R1</a></th>
+<th><a class="racelink" href="#r2optimist_silver">R2</a></th>
+<th><a class="racelink" href="#r3optimist_silver">R3</a></th>
+<th><a class="racelink" href="#r4optimist_silver">R4</a></th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1549</td>
+<td>&nbsp;</td>
+<td>Tom Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank2">(2.0)</td>
+<td class="rank1">1.0</td>
+<td>5.0</td>
+<td>3.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1566</td>
+<td>&nbsp;</td>
+<td>Annabelle Goggin</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td class="rank2">(2.0)</td>
+<td class="rank2">2.0</td>
+<td class="rank1">1.0</td>
+<td class="rank2">2.0</td>
+<td>7.0</td>
+<td>5.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1mixed_dinghy">R1 - Mixed Dinghy Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 12.11
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>PY</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>420</td>
+<td>53967</td>
+<td>&nbsp;</td>
+<td>Caoimhe Corkery</td>
+<td>Henrietta Leech</td>
+<td>1100</td>
+<td>12.11</td>
+<td>12:25:25</td>
+<td>0.14.25</td>
+<td>0.13.06</td>
+<td>0.00.00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>LASER RADIAL</td>
+<td>219128</td>
+<td>&nbsp;</td>
+<td>Harvey Matthews</td>
+<td>&nbsp;</td>
+<td>1154</td>
+<td>12.11</td>
+<td>12:27:14</td>
+<td>0.16.14</td>
+<td>0.14.04</td>
+<td>0.01.07</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>Topaz Uno</td>
+<td>7013</td>
+<td>&nbsp;</td>
+<td>Charlotte Galvin</td>
+<td>&nbsp;</td>
+<td>1251</td>
+<td>12.11</td>
+<td>12:34:16</td>
+<td>0.23.16</td>
+<td>0.18.36</td>
+<td>0.06.52</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>47655</td>
+<td>&nbsp;</td>
+<td>Ailbhe Fitzgerald</td>
+<td>Georgina O'Dowd</td>
+<td>1369</td>
+<td>12.11</td>
+<td>12:39:34</td>
+<td>0.28.34</td>
+<td>0.20.52</td>
+<td>0.10.37</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>46918</td>
+<td>&nbsp;</td>
+<td>Ivan Donovan</td>
+<td>&nbsp;</td>
+<td>1369</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>OCS</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2mixed_dinghy">R2 - Mixed Dinghy Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 12.52
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>PY</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>LASER RADIAL</td>
+<td>219128</td>
+<td>&nbsp;</td>
+<td>Harvey Matthews</td>
+<td>&nbsp;</td>
+<td>1154</td>
+<td>12.52</td>
+<td>13:08:15</td>
+<td>0.16.15</td>
+<td>0.14.05</td>
+<td>0.00.00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>420</td>
+<td>53967</td>
+<td>&nbsp;</td>
+<td>Caoimhe Corkery</td>
+<td>Henrietta Leech</td>
+<td>1100</td>
+<td>12.52</td>
+<td>13:07:53</td>
+<td>0.15.53</td>
+<td>0.14.26</td>
+<td>0.00.24</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>46918</td>
+<td>&nbsp;</td>
+<td>Ivan Donovan</td>
+<td>&nbsp;</td>
+<td>1369</td>
+<td>12.52</td>
+<td>13:18:53</td>
+<td>0.26.53</td>
+<td>0.19.38</td>
+<td>0.07.36</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>47655</td>
+<td>&nbsp;</td>
+<td>Ailbhe Fitzgerald</td>
+<td>Georgina O'Dowd</td>
+<td>1369</td>
+<td>12.52</td>
+<td>13:18:56</td>
+<td>0.26.56</td>
+<td>0.19.40</td>
+<td>0.07.39</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>Topaz Uno</td>
+<td>7013</td>
+<td>&nbsp;</td>
+<td>Charlotte Galvin</td>
+<td>&nbsp;</td>
+<td>1251</td>
+<td>12.52</td>
+<td>13:17:38</td>
+<td>0.25.38</td>
+<td>0.20.29</td>
+<td>0.08.01</td>
+<td>5.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3mixed_dinghy">R3 - Mixed Dinghy Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 13.33
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>PY</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>LASER RADIAL</td>
+<td>219128</td>
+<td>&nbsp;</td>
+<td>Harvey Matthews</td>
+<td>&nbsp;</td>
+<td>1154</td>
+<td>13.33</td>
+<td>13:47:52</td>
+<td>0.14.52</td>
+<td>0.12.53</td>
+<td>0.00.00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>420</td>
+<td>53967</td>
+<td>&nbsp;</td>
+<td>Caoimhe Corkery</td>
+<td>Henrietta Leech</td>
+<td>1100</td>
+<td>13.33</td>
+<td>13:48:00</td>
+<td>0.15.00</td>
+<td>0.13.38</td>
+<td>0.00.50</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>46918</td>
+<td>&nbsp;</td>
+<td>Ivan Donovan</td>
+<td>&nbsp;</td>
+<td>1369</td>
+<td>13.33</td>
+<td>13:58:05</td>
+<td>0.25.05</td>
+<td>0.18.19</td>
+<td>0.07.27</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>Topaz Uno</td>
+<td>7013</td>
+<td>&nbsp;</td>
+<td>Charlotte Galvin</td>
+<td>&nbsp;</td>
+<td>1251</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>47655</td>
+<td>&nbsp;</td>
+<td>Ailbhe Fitzgerald</td>
+<td>Georgina O'Dowd</td>
+<td>1369</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4mixed_dinghy">R4 - Mixed Dinghy Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 14.12
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>PY</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>LASER RADIAL</td>
+<td>219128</td>
+<td>&nbsp;</td>
+<td>Harvey Matthews</td>
+<td>&nbsp;</td>
+<td>1154</td>
+<td>14.12</td>
+<td>14:28:24</td>
+<td>0.16.24</td>
+<td>0.14.13</td>
+<td>0.00.00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>420</td>
+<td>53967</td>
+<td>&nbsp;</td>
+<td>Caoimhe Corkery</td>
+<td>Henrietta Leech</td>
+<td>1100</td>
+<td>14.12</td>
+<td>14:28:24</td>
+<td>0.16.24</td>
+<td>0.14.55</td>
+<td>0.00.46</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>46918</td>
+<td>&nbsp;</td>
+<td>Ivan Donovan</td>
+<td>&nbsp;</td>
+<td>1369</td>
+<td>14.12</td>
+<td>14:46:10</td>
+<td>0.34.10</td>
+<td>0.24.57</td>
+<td>0.14.43</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>Topaz Uno</td>
+<td>7013</td>
+<td>&nbsp;</td>
+<td>Charlotte Galvin</td>
+<td>&nbsp;</td>
+<td>1251</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>Mixed Dinghy</td>
+<td>&nbsp;</td>
+<td>TOPPER</td>
+<td>47655</td>
+<td>&nbsp;</td>
+<td>Ailbhe Fitzgerald</td>
+<td>Georgina O'Dowd</td>
+<td>1369</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1optimist_gold">R1 - Optimist Gold Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1535</td>
+<td>&nbsp;</td>
+<td>Annabelle Wilson</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1643</td>
+<td>&nbsp;</td>
+<td>Tristan Bendon</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>53</td>
+<td>&nbsp;</td>
+<td>Joe Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2optimist_gold">R2 - Optimist Gold Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1535</td>
+<td>&nbsp;</td>
+<td>Annabelle Wilson</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>53</td>
+<td>&nbsp;</td>
+<td>Joe Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1643</td>
+<td>&nbsp;</td>
+<td>Tristan Bendon</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3optimist_gold">R3 - Optimist Gold Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>53</td>
+<td>&nbsp;</td>
+<td>Joe Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1535</td>
+<td>&nbsp;</td>
+<td>Annabelle Wilson</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1643</td>
+<td>&nbsp;</td>
+<td>Tristan Bendon</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4optimist_gold">R4 - Optimist Gold Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1535</td>
+<td>&nbsp;</td>
+<td>Annabelle Wilson</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>1549</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>53</td>
+<td>&nbsp;</td>
+<td>Joe Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>1643</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Optimist Gold</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1643</td>
+<td>&nbsp;</td>
+<td>Tristan Bendon</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>4.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1optimist_silver">R1 - Optimist Silver Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1549</td>
+<td>&nbsp;</td>
+<td>Tom Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1566</td>
+<td>&nbsp;</td>
+<td>Annabelle Goggin</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>2.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2optimist_silver">R2 - Optimist Silver Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1549</td>
+<td>&nbsp;</td>
+<td>Tom Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1566</td>
+<td>&nbsp;</td>
+<td>Annabelle Goggin</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>2.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3optimist_silver">R3 - Optimist Silver Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1566</td>
+<td>&nbsp;</td>
+<td>Annabelle Goggin</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1549</td>
+<td>&nbsp;</td>
+<td>Tom Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>2.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4optimist_silver">R4 - Optimist Silver Fleet&nbsp;-&nbsp;01/12/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="rating" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat</th>
+<th>Class</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>HelmName</th>
+<th>CrewName</th>
+<th>Rating</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1549</td>
+<td>&nbsp;</td>
+<td>Tom Kingston</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Optimist Silver</td>
+<td>&nbsp;</td>
+<td>OPTIMIST</td>
+<td>1566</td>
+<td>&nbsp;</td>
+<td>Annabelle Goggin</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>1644</td>
+<td>2.0</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://"></a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://"></a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.34.00<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

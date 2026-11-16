@@ -1,0 +1,614 @@
+
+
+
+<!doctype html>
+<html lang="en-US">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>Sailwave results for The FRANK CLARK LTD Squib Southern Championships at Kinsale Yacht Club 2026</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+<link rel="shortcut icon" type="image/ico" href="https://www.sailwave.com/favicon.ico"/>
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img id="venueburgee" style="display:block; height:100px;"  src="https://imgur.com/FROwzvp.png" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>The FRANK CLARK LTD Squib Southern Championships</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img id="eventburgee" style="display:block; height:100px;" src="https://www.frankclark.ie/wp-content/uploads/2026/06/logo2026.png" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 15:13 on September  6, 2026</h3>
+<h3 class="summarytitle" id="summarysquib">Squib Fleet</h3>
+<div class="caption summarycaption">Sailed: 6, Discards: 1, To count: 5, Entries: 26, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="fleet" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Fleet</th>
+<th>Sail Number</th>
+<th>Boat Name"</th>
+<th>Yacht Club</th>
+<th>Helm name</th>
+<th>Crew name</th>
+<th>R1<br />&nbsp;</th>
+<th>R2<br />&nbsp;</th>
+<th>R3<br />&nbsp;</th>
+<th>R4<br />&nbsp;</th>
+<th>R5<br />&nbsp;</th>
+<th>R6<br />&nbsp;</th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>137</td>
+<td>Atomic</td>
+<td>KYC</td>
+<td>Ian Travers</td>
+<td>Marcus Ryan</td>
+<td  class="rank2">2.0</td>
+<td>(6.0)</td>
+<td>5.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank2">2.0</td>
+<td  class="rank1">1.0</td>
+<td>17.0</td>
+<td>11.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>35</td>
+<td>Ruby Blue</td>
+<td>RIYC</td>
+<td>Aidan O'Connell</td>
+<td>Sam Hunt</td>
+<td>(7.0)</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td>4.0</td>
+<td  class="rank1">1.0</td>
+<td>5.0</td>
+<td>23.0</td>
+<td>16.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>65</td>
+<td>Banshee</td>
+<td>KYC</td>
+<td>Brian Goggin</td>
+<td>Alex Goggin/Mathias Hellstern</td>
+<td  class="rank3">3.0</td>
+<td>(9.0)</td>
+<td  class="rank2">2.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td  class="rank2">2.0</td>
+<td>25.0</td>
+<td>16.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>25</td>
+<td>Crackers</td>
+<td>KYC</td>
+<td>Sean Murphy</td>
+<td>Paul Murphy</td>
+<td>(14.0)</td>
+<td>10.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank3">3.0</td>
+<td>34.0</td>
+<td>20.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>134</td>
+<td>Allegro</td>
+<td>KYC</td>
+<td>Colm Dunne</td>
+<td>Keith O'Rordan</td>
+<td  class="rank1">1.0</td>
+<td>7.0</td>
+<td>6.0</td>
+<td  class="rank2">2.0</td>
+<td>5.0</td>
+<td>(8.0)</td>
+<td>29.0</td>
+<td>21.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>13</td>
+<td>Aquabat</td>
+<td>KYC</td>
+<td>Jamie Blennerhassett</td>
+<td>Colum O Sullivan</td>
+<td>6.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank3">3.0</td>
+<td>13.0</td>
+<td>8.0</td>
+<td>(24.0 RET)</td>
+<td>55.0</td>
+<td>31.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>807</td>
+<td>Volante</td>
+<td>Killyleagh YC</td>
+<td>Simon Watson</td>
+<td>Jordy</td>
+<td>4.0</td>
+<td  class="rank3">3.0</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>13.0</td>
+<td>(14.0)</td>
+<td>48.0</td>
+<td>34.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>869</td>
+<td>Tears in Heaven</td>
+<td>HYC</td>
+<td>Jack Mc Mahon</td>
+<td>Joseph Karauzum</td>
+<td>(20.0)</td>
+<td>4.0</td>
+<td>11.0</td>
+<td>11.0</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>58.0</td>
+<td>38.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>818</td>
+<td>Toys for the Boys</td>
+<td>KYC</td>
+<td>John Sullivan</td>
+<td>Paul Bowen</td>
+<td>9.0</td>
+<td>5.0</td>
+<td>(12.0)</td>
+<td>9.0</td>
+<td>12.0</td>
+<td>4.0</td>
+<td>51.0</td>
+<td>39.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>871</td>
+<td>Granat</td>
+<td>RIYC</td>
+<td>David Steart</td>
+<td>MJ</td>
+<td>5.0</td>
+<td>8.0</td>
+<td>10.0</td>
+<td>(14.0)</td>
+<td>7.0</td>
+<td>12.0</td>
+<td>56.0</td>
+<td>42.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>829</td>
+<td>Kachina</td>
+<td>KYC</td>
+<td>Karl Dempsey</td>
+<td>Jim Grennan</td>
+<td>10.0</td>
+<td>(18.0)</td>
+<td>14.0</td>
+<td>6.0</td>
+<td>10.0</td>
+<td>7.0</td>
+<td>65.0</td>
+<td>47.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>523</td>
+<td>Sensation</td>
+<td>KYC</td>
+<td>Denis Cudmore</td>
+<td>Brian Cudmore</td>
+<td>(16.0)</td>
+<td>14.0</td>
+<td>9.0</td>
+<td>8.0</td>
+<td>9.0</td>
+<td>15.0</td>
+<td>71.0</td>
+<td>55.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>643</td>
+<td>Flora</td>
+<td>KYC</td>
+<td>Bobby Nash</td>
+<td>Una Leader</td>
+<td>(21.0)</td>
+<td>13.0</td>
+<td>17.0</td>
+<td>10.0</td>
+<td>11.0</td>
+<td>9.0</td>
+<td>81.0</td>
+<td>60.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>102</td>
+<td>Sonata</td>
+<td>KYC</td>
+<td>Craig Morrison</td>
+<td>Tom O'Connor</td>
+<td>15.0</td>
+<td>(16.0)</td>
+<td>8.0</td>
+<td>15.0</td>
+<td>15.0</td>
+<td>13.0</td>
+<td>82.0</td>
+<td>66.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>156</td>
+<td>Chilli</td>
+<td>LDYC</td>
+<td>Josh St.John</td>
+<td>Alex Minginovic</td>
+<td>12.0</td>
+<td>17.0</td>
+<td>(19.0)</td>
+<td>12.0</td>
+<td>18.0</td>
+<td>11.0</td>
+<td>89.0</td>
+<td>70.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>785</td>
+<td>Outlaw</td>
+<td>LDYC</td>
+<td>Tadg Murphy</td>
+<td>Jen Murphy</td>
+<td>23.0</td>
+<td>11.0</td>
+<td>18.0</td>
+<td>17.0</td>
+<td>14.0</td>
+<td>(24.0 RET)</td>
+<td>107.0</td>
+<td>83.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>147</td>
+<td>Pot black</td>
+<td>KYC</td>
+<td>Pat salter</td>
+<td>Bill Thuillier</td>
+<td>11.0</td>
+<td>22.0</td>
+<td>15.0</td>
+<td>16.0</td>
+<td>(23.0)</td>
+<td>19.0</td>
+<td>106.0</td>
+<td>83.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>882</td>
+<td>Kaizen</td>
+<td>HYC</td>
+<td>Ronan Mac Donell</td>
+<td>Tom McMahon</td>
+<td>8.0</td>
+<td>12.0</td>
+<td>13.0</td>
+<td>(27.0 DNC)</td>
+<td>27.0 DNC</td>
+<td>27.0 DNC</td>
+<td>114.0</td>
+<td>87.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>79</td>
+<td>Sedition</td>
+<td>KYC</td>
+<td>Sean O'Riordan</td>
+<td>Padraig McGuillicuddy</td>
+<td>22.0</td>
+<td>(24.0)</td>
+<td>16.0</td>
+<td>22.0</td>
+<td>20.0</td>
+<td>10.0</td>
+<td>114.0</td>
+<td>90.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>42</td>
+<td>Fifty Shades</td>
+<td>KYC</td>
+<td>Colm Daly</td>
+<td>Jeff Corchrane</td>
+<td>(26.0)</td>
+<td>15.0</td>
+<td>26.0</td>
+<td>19.0</td>
+<td>16.0</td>
+<td>17.0</td>
+<td>119.0</td>
+<td>93.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>16</td>
+<td>Squibbo</td>
+<td>LDYC/WHSC</td>
+<td>David Marchant</td>
+<td>Vicki Marchant</td>
+<td>13.0</td>
+<td>(21.0)</td>
+<td>20.0</td>
+<td>20.0</td>
+<td>21.0</td>
+<td>21.0</td>
+<td>116.0</td>
+<td>95.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>44</td>
+<td>Perfection</td>
+<td>LDYC</td>
+<td>Oliver Kierse</td>
+<td>Mark O’Sullivan</td>
+<td>17.0</td>
+<td>20.0</td>
+<td>21.0</td>
+<td>(23.0)</td>
+<td>19.0</td>
+<td>18.0</td>
+<td>118.0</td>
+<td>95.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>94</td>
+<td>Supersonic</td>
+<td>LDYC</td>
+<td>Patrick Birdthistle</td>
+<td>&nbsp;</td>
+<td>19.0</td>
+<td>(26.0)</td>
+<td>23.0</td>
+<td>21.0</td>
+<td>17.0</td>
+<td>16.0</td>
+<td>122.0</td>
+<td>96.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>97</td>
+<td>Beesknees</td>
+<td>KYC</td>
+<td>Frank McGowan</td>
+<td>Richard Callanan</td>
+<td>(25.0)</td>
+<td>23.0</td>
+<td>22.0</td>
+<td>18.0</td>
+<td>22.0</td>
+<td>20.0</td>
+<td>130.0</td>
+<td>105.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>Squib</td>
+<td>98</td>
+<td>Nebulette</td>
+<td>KYC</td>
+<td>Mike Barry</td>
+<td>Elizabeth Bond</td>
+<td>18.0</td>
+<td>19.0</td>
+<td>24.0</td>
+<td>(27.0 DNC)</td>
+<td>27.0 DNC</td>
+<td>27.0 DNC</td>
+<td>142.0</td>
+<td>115.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>Squib</td>
+<td>155</td>
+<td>Dannger</td>
+<td>KYC</td>
+<td>Nigel Dann</td>
+<td>Ger Sheeran</td>
+<td>24.0</td>
+<td>25.0</td>
+<td>25.0</td>
+<td>(27.0 DNC)</td>
+<td>27.0 DNC</td>
+<td>27.0 DNC</td>
+<td>155.0</td>
+<td>128.0</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://www.frankclark.ie/">www.frankclark.ie/</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.38.02<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

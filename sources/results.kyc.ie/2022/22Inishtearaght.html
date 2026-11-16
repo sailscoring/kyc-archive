@@ -1,0 +1,476 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for KYC Inishtearaght Race 2022 at Kinsale Yacht Club 2022</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+//
+//  name=SocialShare.js
+//  dependencies=
+//  description=Add facebook and twitter sharing links.
+//  author=Colin Jenkins
+//  edited=Jon Eskdale
+//  version=1.1
+//  date=2020-09-19
+//  url=http://op12no2.me
+//  email=op12no2@gmail.com
+//  twitter=@op12no2
+//
+
+$(function() {
+
+  var fbimage = 'https://www.sailwave.com/media/facebook.png';
+  var fbshare = 'https://www.facebook.com/sharer/sharer.php?u=' + window.location;
+  var fblink  = '<a title="share on facebook" href="' + fbshare + '"><img src="' + fbimage + '"></a>'
+
+  var twimage = 'https://www.sailwave.com/media/twitter.png';
+  var twshare = 'https://twitter.com/intent/tweet?text=' + '%23' + encodeURIComponent($('title').text()) + '&url=' + window.location;
+  var twlink  = '<a title="share on twitter" href="' + twshare + '"><img src="' + twimage + '"></a>'
+
+  $('body').prepend(fblink + ' ' + twlink);
+
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img style="display:block; height:100px;"  src="https://i.imgur.com/oONyyoE.png" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>KYC Inishtearaght Race 2022</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img style="display:block; height:100px;" src="https://i.imgur.com/oONyyoE.png" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 14:10 on May 23, 2022</h3>
+<p class="seriesnotes">
+Aurelia took line honours with an elapsed time of 33 hours, 57 minutes, 10 seconds.<br /><br />Wind conditions SW primarily, gusts up to 30kn on Friday reducing to 18 - 25kn on Saturday.
+</p>
+<h3 class="racetitle" id="r1irc">Inishtearaght Race - IRC Fleet&nbsp;-&nbsp;20th May 2022&nbsp;at&nbsp;09:00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="club" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="bcr" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Owner/Skipper Name(s)</th>
+<th>Yacht Club</th>
+<th>Handicap</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>BCR</th>
+<th>Points</th>
+<th>Boat Manufacturer & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC</td>
+<td>Cinnamon Girl</td>
+<td>IRL1627</td>
+<td>Cian McCarthy</td>
+<td>Kinsale Yacht Club</td>
+<td>1.031</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@20:02:16</td>
+<td>1:11:02:16</td>
+<td>1:12:07:26</td>
+<td>0:00:00</td>
+<td>1.031</td>
+<td>1.0</td>
+<td>Sunfast 3300</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC</td>
+<td>Aurelia</td>
+<td>IRL35950</td>
+<td>Chris & Patanne Power Smith</td>
+<td>Royal St George Yacht Club, Royal Ocean</td>
+<td>1.074</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@18:57:10</td>
+<td>1:9:57:10</td>
+<td>1:12:27:55</td>
+<td>0:19:04</td>
+<td>1.064</td>
+<td>2.0</td>
+<td>J Boats</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC</td>
+<td>Nieulargo</td>
+<td>IRL2129</td>
+<td>Denis Murphy</td>
+<td>RCYC</td>
+<td>1.025</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@21:12:21</td>
+<td>1:12:12:21</td>
+<td>1:13:06:40</td>
+<td>0:57:47</td>
+<td>0.998</td>
+<td>3.0</td>
+<td>Grand Soleil 40 B&C</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>IRC</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>Carroll Bros</td>
+<td>Kinsale Yacht Club</td>
+<td>1.016</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@22:07:01</td>
+<td>1:13:07:01</td>
+<td>1:13:42:39</td>
+<td>1:33:43</td>
+<td>0.973</td>
+<td>4.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>IRC</td>
+<td>Blue Oyster</td>
+<td>IRL3852</td>
+<td>Noel Coleman</td>
+<td>RCYC</td>
+<td>0.932</td>
+<td>20/05/2022@09:00:00</td>
+<td>22/05/2022@02:35:43</td>
+<td>1:17:35:43</td>
+<td>1:14:46:00</td>
+<td>2:50:08</td>
+<td>0.868</td>
+<td>5.0</td>
+<td>Oyster 37</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>IRC</td>
+<td>White Tiger</td>
+<td>IRL4470</td>
+<td>Tony O’Brien</td>
+<td>Kinsale Yacht Club</td>
+<td>1.090</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@21:31:40</td>
+<td>1:12:31:40</td>
+<td>1:15:48:55</td>
+<td>3:23:12</td>
+<td>0.989</td>
+<td>6.0</td>
+<td>Beneteau First 44.7</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1echo">Inishtearaght Race - ECHO Fleet&nbsp;-&nbsp;20th May 2022&nbsp;at&nbsp;09:00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="club" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="bcr" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Owner/Skipper Name(s)</th>
+<th>Yacht Club</th>
+<th>Handicap</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>BCR</th>
+<th>Points</th>
+<th>Boat Manufacturer & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ECHO</td>
+<td>Cinnamon Girl</td>
+<td>IRL1627</td>
+<td>Cian McCarthy</td>
+<td>Kinsale Yacht Club</td>
+<td>1.020</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@20:02:16</td>
+<td>1:11:02:16</td>
+<td>1:11:44:19</td>
+<td>0:00:00</td>
+<td>1.02</td>
+<td>1.0</td>
+<td>Sunfast 3300</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ECHO</td>
+<td>Aurelia</td>
+<td>IRL35950</td>
+<td>Chris & Patanne Power Smith</td>
+<td>Royal St George Yacht Club, Royal Ocean</td>
+<td>1.085</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@18:57:10</td>
+<td>1:9:57:10</td>
+<td>1:12:50:20</td>
+<td>1:00:51</td>
+<td>1.053</td>
+<td>2.0</td>
+<td>J Boats</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ECHO</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>Carroll Bros</td>
+<td>Kinsale Yacht Club</td>
+<td>1.000</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@22:07:01</td>
+<td>1:13:07:01</td>
+<td>1:13:07:01</td>
+<td>1:22:42</td>
+<td>0.963</td>
+<td>3.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ECHO</td>
+<td>Nieulargo</td>
+<td>IRL2129</td>
+<td>Denis Murphy</td>
+<td>RCYC</td>
+<td>1.035</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@21:12:21</td>
+<td>1:12:12:21</td>
+<td>1:13:28:23</td>
+<td>1:40:33</td>
+<td>0.987</td>
+<td>4.0</td>
+<td>Grand Soleil 40 B&C</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ECHO</td>
+<td>Blue Oyster</td>
+<td>IRL3852</td>
+<td>Noel Coleman</td>
+<td>RCYC</td>
+<td>0.920</td>
+<td>20/05/2022@09:00:00</td>
+<td>22/05/2022@02:35:43</td>
+<td>1:17:35:43</td>
+<td>1:14:16:04</td>
+<td>2:44:57</td>
+<td>0.859</td>
+<td>5.0</td>
+<td>Oyster 37</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ECHO</td>
+<td>White Tiger</td>
+<td>IRL4470</td>
+<td>Tony O’Brien</td>
+<td>Kinsale Yacht Club</td>
+<td>1.060</td>
+<td>20/05/2022@09:00:00</td>
+<td>21/05/2022@21:31:40</td>
+<td>1:12:31:40</td>
+<td>1:14:43:10</td>
+<td>2:48:44</td>
+<td>0.978</td>
+<td>6.0</td>
+<td>Beneteau First 44.7</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.29.0<br /><a href="http://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

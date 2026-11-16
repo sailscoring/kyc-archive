@@ -1,0 +1,510 @@
+
+
+
+<!doctype html>
+<html lang="en-US">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>Sailwave results for Victoria's Antiques At Home Spinnaker & WS Fleets 2026 at Kinsale Yacht Club 2026</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+<link rel="shortcut icon" type="image/ico" href="https://www.sailwave.com/favicon.ico"/>
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+</td>
+
+<td width="40%" align="center">
+<h1>Victoria's Antiques At Home Spinnaker & WS Fleets 2026</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img id="eventburgee" style="display:block; height:100px;" src="https://i.imgur.com/oONyyoE.png" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 16:47 on September 27, 2026</h3>
+<h3 class="racetitle" id="r1echo_spinnaker">At Home - Echo Spinnaker Fleet</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 13.30
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Echo</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Echo Spinnaker</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>&nbsp;</td>
+<td>Stephen Lysaght</td>
+<td>0.955</td>
+<td>13.30</td>
+<td>14:45:31</td>
+<td>1.15.31</td>
+<td>1.12.07</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Echo Spinnaker</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>&nbsp;</td>
+<td>Carroll Bros</td>
+<td>1.015</td>
+<td>13.30</td>
+<td>14:43:02</td>
+<td>1.13.02</td>
+<td>1.14.08</td>
+<td>0.01.59</td>
+<td>2.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Echo Spinnaker</td>
+<td>Cirrus</td>
+<td>IRL1173</td>
+<td>&nbsp;</td>
+<td>Mathilde Dingmans & Gerard Campbell</td>
+<td>0.935</td>
+<td>13.30</td>
+<td>14:56:03</td>
+<td>1.26.03</td>
+<td>1.20.27</td>
+<td>0.08.55</td>
+<td>3.0</td>
+<td>Elan 31</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Echo Spinnaker</td>
+<td>Toroloco</td>
+<td>IRL303</td>
+<td>&nbsp;</td>
+<td>Raymond Hanley</td>
+<td>0.835</td>
+<td>13.30</td>
+<td>15:09:58</td>
+<td>1.39.58</td>
+<td>1.23.28</td>
+<td>0.13.36</td>
+<td>4.0</td>
+<td>Yamaha 25</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1echo_ws">At Home - Echo WS Fleet</h3>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Echo</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Echo WS</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>&nbsp;</td>
+<td>David Riome</td>
+<td>0.905</td>
+<td>13.30</td>
+<td>14:55:44</td>
+<td>1.25.44</td>
+<td>1.17.35</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Echo WS</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>&nbsp;</td>
+<td>Alan Mulcahy</td>
+<td>1.085</td>
+<td>13.30</td>
+<td>14:42:00</td>
+<td>1.12.00</td>
+<td>1.18.07</td>
+<td>0.00.29</td>
+<td>2.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Echo WS</td>
+<td>Gunsmoke II</td>
+<td>IRL329</td>
+<td>&nbsp;</td>
+<td>Samuel Cohen</td>
+<td>0.905</td>
+<td>13.30</td>
+<td>14:58:53</td>
+<td>1.28.53</td>
+<td>1.20.26</td>
+<td>0.03.09</td>
+<td>3.0</td>
+<td>First 32</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Echo WS</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>&nbsp;</td>
+<td>Mike Walsh</td>
+<td>1.01</td>
+<td>13.30</td>
+<td>14:49:50</td>
+<td>1.19.50</td>
+<td>1.20.38</td>
+<td>0.03.01</td>
+<td>4.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Echo WS</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>&nbsp;</td>
+<td>John Stallard</td>
+<td>0.935</td>
+<td>13.30</td>
+<td>14:56:52</td>
+<td>1.26.52</td>
+<td>1.21.13</td>
+<td>0.03.53</td>
+<td>5.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Echo WS</td>
+<td>Val Kriss</td>
+<td>IRL3450</td>
+<td>&nbsp;</td>
+<td>Nigel Dann</td>
+<td>0.93</td>
+<td>13.30</td>
+<td>15:00:12</td>
+<td>1.30.12</td>
+<td>1.23.53</td>
+<td>0.06.46</td>
+<td>6.0</td>
+<td>First 345</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Echo WS</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>&nbsp;</td>
+<td>Patrick Beckett</td>
+<td>0.93</td>
+<td>13.30</td>
+<td>15:00:32</td>
+<td>1.30.32</td>
+<td>1.24.12</td>
+<td>0.07.06</td>
+<td>7.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Echo WS</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>&nbsp;</td>
+<td>Padraig O'Donovan</td>
+<td>0.89</td>
+<td>13.30</td>
+<td>15:06:33</td>
+<td>1.36.33</td>
+<td>1.25.56</td>
+<td>0.09.22</td>
+<td>8.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Echo WS</td>
+<td>Ailleacht</td>
+<td>IRL6711</td>
+<td>&nbsp;</td>
+<td>Denis Buckley</td>
+<td>0.965</td>
+<td>13.30</td>
+<td>15:00:38</td>
+<td>1.30.38</td>
+<td>1.27.28</td>
+<td>0.10.14</td>
+<td>9.0</td>
+<td>Maxi 1100</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Echo WS</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>&nbsp;</td>
+<td>Thomas Davis</td>
+<td>0.925</td>
+<td>13.30</td>
+<td>15:05:00</td>
+<td>1.35.00</td>
+<td>1.27.53</td>
+<td>0.11.07</td>
+<td>10.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Echo WS</td>
+<td>Siboney</td>
+<td>IRL1304</td>
+<td>&nbsp;</td>
+<td>Cliodna</td>
+<td>0.905</td>
+<td>13.30</td>
+<td>15:09:45</td>
+<td>1.39.45</td>
+<td>1.30.16</td>
+<td>0.14.01</td>
+<td>11.0</td>
+<td>Bavaria 30</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Echo WS</td>
+<td>Rooster</td>
+<td>IRL1698</td>
+<td>&nbsp;</td>
+<td>Rupert Jolley</td>
+<td>0.835</td>
+<td>13.30</td>
+<td>15:20:42</td>
+<td>1.50.42</td>
+<td>1.32.26</td>
+<td>0.17.47</td>
+<td>12.0</td>
+<td>Ruffian 23</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Echo WS</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>&nbsp;</td>
+<td>Anthony Scannell</td>
+<td>0.99</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>NSC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>14.0</td>
+<td>Hanse 370</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://"></a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.38.02<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

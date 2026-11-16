@@ -1,0 +1,433 @@
+
+
+
+<!doctype html>
+<html lang="en-US">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>Sailwave results for The Billy Draper Spalpeen Trophy Race at Kinsale Yacht Club 2026</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+//
+//  name=SocialShareV2.js
+//  dependencies=
+//  description=Add facebook and twitter(X) and bluesky sharing links.
+//  author=Colin Jenkins
+//  edited=Jon Eskdale
+//  version=2.0
+//  date=2025-02-07
+//
+
+$(function() {
+
+  var fbimage = 'https://www.sailwave.com/media/facebook.png';
+  var fbshare = 'https://www.facebook.com/sharer/sharer.php?u=' + window.location;
+  var fblink  = '<a title="share on facebook" href="' + fbshare + '"><img src="' + fbimage + '"></a>'
+
+  var twimage = 'https://www.sailwave.com/media/twitter.png';
+  var twshare = 'https://twitter.com/intent/tweet?text=' + '%23' + encodeURIComponent($('title').text()) + '&url=' + window.location;
+  var twlink  = '<a title="share on X" href="' + twshare + '"><img src="' + twimage + '"></a>'
+
+  var bsimage = 'https://www.sailwave.com/media/bluesky.png';
+  var bsshare = 'https://bsky.app/intent/compose?text=' + '%23' + encodeURIComponent($('title').text()) + '%0A' + window.location;
+  var bslink  = '<a title="share on bluesky" href="' + bsshare + '"><img src="' + bsimage + '"></a>'
+
+  $('body').prepend(fblink + ' ' + twlink + ' ' + bslink);
+
+});
+</script>
+<link rel="shortcut icon" type="image/ico" href="https://www.sailwave.com/favicon.ico"/>
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img id="venueburgee" style="display:block; height:100px;"  src="https://i.imgur.com/oONyyoE.png" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>The Billy Draper Spalpeen Trophy Race</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img id="eventburgee" style="display:block; height:100px;" src="https://i.imgur.com/oONyyoE.png" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 20:36 on August 21, 2026</h3>
+<h3 class="racetitle" id="r1echo_all_in">Spalpeen - Echo All In Fleet&nbsp;-&nbsp;21/08/2026</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 18:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="rating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Owner</th>
+<th>Echo Base</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Echo All In</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Stephen Lysaght</td>
+<td>0.955</td>
+<td>19:17:01</td>
+<td>0:47:01</td>
+<td>0:44:54</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Echo All In</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>Peadar Murphy</td>
+<td>1.010</td>
+<td>19:16:44</td>
+<td>0:46:44</td>
+<td>0:47:12</td>
+<td>0:02:17</td>
+<td>2.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Echo All In</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>David Riome</td>
+<td>0.905</td>
+<td>19:23:20</td>
+<td>0:53:20</td>
+<td>0:48:16</td>
+<td>0:03:43</td>
+<td>3.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Echo All In</td>
+<td>Justus</td>
+<td>IRL2067</td>
+<td>Dan Buckley</td>
+<td>1.01</td>
+<td>19:18:20</td>
+<td>0:48:20</td>
+<td>0:48:49</td>
+<td>0:03:53</td>
+<td>4.0</td>
+<td>J/109</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Echo All In</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>John Stallard</td>
+<td>0.935</td>
+<td>19:24:07</td>
+<td>0:54:07</td>
+<td>0:50:36</td>
+<td>0:06:06</td>
+<td>5.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Echo All In</td>
+<td>Mac</td>
+<td>729</td>
+<td>Paul McCarthy</td>
+<td>0.825</td>
+<td>19:32:02</td>
+<td>1:02:02</td>
+<td>0:51:11</td>
+<td>0:07:36</td>
+<td>6.0</td>
+<td>Squib</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Echo All In</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>Alan Mulcahy</td>
+<td>1.085</td>
+<td>19:19:08</td>
+<td>0:49:08</td>
+<td>0:53:19</td>
+<td>0:07:45</td>
+<td>7.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Echo All In</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>Jakub Belica</td>
+<td>0.825</td>
+<td>19:36:21</td>
+<td>1:06:21</td>
+<td>0:54:44</td>
+<td>0:11:55</td>
+<td>8.0</td>
+<td>GK 24</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Echo All In</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>Thomas Davis</td>
+<td>0.925</td>
+<td>19:30:02</td>
+<td>1:00:02</td>
+<td>0:55:32</td>
+<td>0:11:30</td>
+<td>9.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Echo All In</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>Padraig O'Donovan</td>
+<td>0.89</td>
+<td>19:32:31</td>
+<td>1:02:31</td>
+<td>0:55:38</td>
+<td>0:12:04</td>
+<td>10.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Echo All In</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>Anthony Scannell</td>
+<td>0.99</td>
+<td>19:29:56</td>
+<td>0:59:56</td>
+<td>0:59:20</td>
+<td>0:14:35</td>
+<td>11.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Echo All In</td>
+<td>Atlantis II</td>
+<td>IRL1563</td>
+<td>Edmond Power</td>
+<td>0.96</td>
+<td>19:33:08</td>
+<td>1:03:08</td>
+<td>1:00:36</td>
+<td>0:16:22</td>
+<td>12.0</td>
+<td>Oceanis 373</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Echo All In</td>
+<td>Calero</td>
+<td>IRL2912</td>
+<td>Ray Bowe</td>
+<td>0.935</td>
+<td>19:35:42</td>
+<td>1:05:42</td>
+<td>1:01:26</td>
+<td>0:17:41</td>
+<td>13.0</td>
+<td>Sun Odyssey 32i</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Echo All In</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>Martin Hargrove</td>
+<td>0.885</td>
+<td>19:43:28</td>
+<td>1:13:28</td>
+<td>1:05:01</td>
+<td>0:22:44</td>
+<td>14.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Echo All In</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>Patrick Beckett</td>
+<td>0.93</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>16.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://"></a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.38.02<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

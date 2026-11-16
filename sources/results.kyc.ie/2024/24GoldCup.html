@@ -1,0 +1,6628 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for Dragon Gold Cup 2024 at Kinsale Yacht Club 2024</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img style="display:block; height:100px;"  src="https://www.kyc.ie/wp-content/uploads/2024/09/Dragon-Gold-Cup-A2-Landscape-1.jpg "height=120"" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>Dragon Gold Cup 2024</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img style="display:block; height:100px;" src="https://www.kyc.ie/wp-content/uploads/2024/09/Untitled-design.jpg "height=120"" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 16:38 on September 13, 2024</h3>
+<h3 class="summarytitle">Overall</h3>
+<div class="caption summarycaption">Sailed: 6, Discards: 0, To count: 6, Entries: 62, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="18">
+<col class="rank" />
+<col class="notes" />
+<col class="nat" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="helmnotes" />
+<col class="crewnotes" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Corinthian</th>
+<th>Nationality</th>
+<th>Sail Number</th>
+<th>Boat Name</th>
+<th>Yacht Club</th>
+<th>Helm Name</th>
+<th>Crew Name 1</th>
+<th>Crew Name 2</th>
+<th>Crew Name 3</th>
+<th><a class="racelink" href="#r1">Race 1 Borge Børresen Memorial</a></th>
+<th><a class="racelink" href="#r2">Race 2</a></th>
+<th><a class="racelink" href="#r3">Race 3</a></th>
+<th><a class="racelink" href="#r4">Race 4</a></th>
+<th><a class="racelink" href="#r5">Race 5</a></th>
+<th><a class="racelink" href="#r6">Race 6</a></th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 89</td>
+<td>First Things First</td>
+<td>Capable Planet</td>
+<td>Pedro Rebelo de Andrade</td>
+<td>Jose Leitmann</td>
+<td>Jamie Lea</td>
+<td>&nbsp;</td>
+<td class="rank2">2.0</td>
+<td>21.0</td>
+<td class="rank1">1.0</td>
+<td>4.0</td>
+<td class="rank3">3.0</td>
+<td class="rank2">2.0</td>
+<td>33.0</td>
+<td>33.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="JPN" src="http://www.sailwave.com/flags/small/JPN.jpg"><br><span class="nattext">JPN</span></td>
+<td>JPN 56</td>
+<td>YRed</td>
+<td>BSYC</td>
+<td>Peter Gilmour</td>
+<td>Yasuhiro  Yaji</td>
+<td>Sam Gilmour</td>
+<td>&nbsp;</td>
+<td>7.0</td>
+<td class="rank1">1.0</td>
+<td>4.0</td>
+<td class="rank2">2.0</td>
+<td>12.0</td>
+<td>9.0</td>
+<td>35.0</td>
+<td>35.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 815</td>
+<td>Alfie</td>
+<td>Glandore Harbour YC</td>
+<td>Lawrie Smith</td>
+<td>Ruairidh  Scott</td>
+<td>Goncalo Ribeiro</td>
+<td>Martin Wrigley</td>
+<td>4.0</td>
+<td>8.0</td>
+<td class="rank2">2.0</td>
+<td>6.0</td>
+<td>9.0</td>
+<td>6.0</td>
+<td>35.0</td>
+<td>35.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="TUR" src="http://www.sailwave.com/flags/small/TUR.jpg"><br><span class="nattext">TUR</span></td>
+<td>TUR 12</td>
+<td>Provezza</td>
+<td>BAYK</td>
+<td>Andy Beadsworth</td>
+<td>Enes  ‚aylak</td>
+<td>Simon Fry</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+<td>13.0</td>
+<td>7.0</td>
+<td class="rank1">1.0</td>
+<td>11.0</td>
+<td class="rank3">3.0</td>
+<td>41.0</td>
+<td>41.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 402</td>
+<td>Meteor</td>
+<td>Royal Forth YC</td>
+<td>Pete Cooke</td>
+<td>Torvar  Mirsky</td>
+<td>Pete Nicholas</td>
+<td>Harry Durcan</td>
+<td class="rank1">1.0</td>
+<td>12.0</td>
+<td>10.0</td>
+<td>15.0</td>
+<td class="rank2">2.0</td>
+<td>13.0</td>
+<td>53.0</td>
+<td>53.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="DEN" src="http://www.sailwave.com/flags/small/DEN.jpg"><br><span class="nattext">DEN</span></td>
+<td>DEN 423</td>
+<td>Deja vu ver. 2,0</td>
+<td>Hornbaek</td>
+<td>Bo sejr Johansen</td>
+<td>Theis  Palm</td>
+<td>Lars Hendriksen</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>5.0</td>
+<td>21.0</td>
+<td>9.0</td>
+<td>4.0</td>
+<td>11.0</td>
+<td>58.0</td>
+<td>58.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>POR 90</td>
+<td>Easy</td>
+<td>CNC Cascais</td>
+<td>Michael Zankel</td>
+<td>Diogo Peteira</td>
+<td>Jaoa Matos Rosa</td>
+<td>&nbsp;</td>
+<td>13.0</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td>8.0</td>
+<td>33.0</td>
+<td class="rank1">1.0</td>
+<td>61.0</td>
+<td>61.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>AUS 211</td>
+<td>French Connection</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Grant Alderson</td>
+<td>Emma  Shand</td>
+<td>Mike Hart</td>
+<td>Sally Hart</td>
+<td>5.0</td>
+<td>19.0</td>
+<td>16.0</td>
+<td class="rank3">3.0</td>
+<td>7.0</td>
+<td>18.0</td>
+<td>68.0</td>
+<td>68.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 82</td>
+<td>Herbie</td>
+<td>Royal North Sea YC</td>
+<td>Xavier Vanneste</td>
+<td>Gustavo  Lima</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>23.0</td>
+<td>8.0</td>
+<td>5.0</td>
+<td>27.0</td>
+<td>5.0</td>
+<td>80.0</td>
+<td>80.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>10th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 192</td>
+<td>Bluebottle</td>
+<td>Royal Yacht Squadron</td>
+<td>Graham Bailey</td>
+<td>Julia  Bailey</td>
+<td>Will Bedford</td>
+<td>Killian Boag</td>
+<td>21.0</td>
+<td>37.0</td>
+<td>9.0</td>
+<td>7.0</td>
+<td class="rank1">1.0</td>
+<td>7.5</td>
+<td>82.5</td>
+<td>82.5</td>
+</tr>
+<tr class="odd summaryrow">
+<td>11th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 833</td>
+<td>Louise Racing</td>
+<td>Royal Yacht Squadron</td>
+<td>Grant Gordon</td>
+<td>Luke  Patience</td>
+<td>James Taylor</td>
+<td>Faye Chatterton</td>
+<td>14.0</td>
+<td>4.0</td>
+<td>6.0</td>
+<td>10.0</td>
+<td>35.0</td>
+<td>14.0</td>
+<td>83.0</td>
+<td>83.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>12th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 62</td>
+<td>Desert Holly</td>
+<td>Bayerischer YC</td>
+<td>Stephan Link</td>
+<td>Frank Butzman</td>
+<td>Ingo Borkowski</td>
+<td>&nbsp;</td>
+<td class="rank3">3.0</td>
+<td>24.0</td>
+<td>29.0</td>
+<td>13.0</td>
+<td>19.0</td>
+<td>4.0</td>
+<td>92.0</td>
+<td>92.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>13th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 393</td>
+<td>Cobweb</td>
+<td>KNZ&RV</td>
+<td>Richard Blickman</td>
+<td>Remco van dem Berg</td>
+<td>Koen de Smedt</td>
+<td>&nbsp;</td>
+<td>16.0</td>
+<td>18.0</td>
+<td>12.0</td>
+<td>19.0</td>
+<td>20.0</td>
+<td>7.5</td>
+<td>92.5</td>
+<td>92.5</td>
+</tr>
+<tr class="even summaryrow">
+<td>14th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 831</td>
+<td>Jerboa</td>
+<td>Royal Torbay YC</td>
+<td>Gavia Wilkinson-Cox</td>
+<td>Mark  Hart</td>
+<td>Jake Hardman</td>
+<td>Benedict Brown</td>
+<td>33.0</td>
+<td>7.0</td>
+<td>22.0</td>
+<td>22.0</td>
+<td>10.0</td>
+<td>10.0</td>
+<td>104.0</td>
+<td>104.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>15th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 211</td>
+<td>Little Fella</td>
+<td>Kinsale YC</td>
+<td>Cameron Good</td>
+<td>Henry  Kingston</td>
+<td>Sam Hunt</td>
+<td>&nbsp;</td>
+<td>20.0</td>
+<td>17.0</td>
+<td>19.0</td>
+<td>10.0 RDG</td>
+<td>21.0</td>
+<td>20.0</td>
+<td>107.0</td>
+<td>107.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>16th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 1075</td>
+<td>Grace</td>
+<td>NRV</td>
+<td>Hannes Hollaender</td>
+<td>Arne  Hubregtse</td>
+<td>Johannes Berg</td>
+<td>&nbsp;</td>
+<td>26.0</td>
+<td>9.0</td>
+<td>25.0</td>
+<td>27.0</td>
+<td>6.0</td>
+<td>19.0</td>
+<td>112.0</td>
+<td>112.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>17th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 753</td>
+<td>Fit Chick</td>
+<td>Medway YC</td>
+<td>Jono Brown</td>
+<td>Chris  Grosscurth</td>
+<td>Andrew Norden</td>
+<td>&nbsp;</td>
+<td>37.0</td>
+<td>10.0</td>
+<td>11.0</td>
+<td>12.0</td>
+<td>17.0</td>
+<td>34.0</td>
+<td>121.0</td>
+<td>121.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>18th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 832</td>
+<td>Storich</td>
+<td>Royal Motor YC</td>
+<td>David Tabb</td>
+<td>John  Maddocks</td>
+<td>Oliver Spensley-Corfield</td>
+<td>&nbsp;</td>
+<td>31.0</td>
+<td>11.0</td>
+<td>13.0</td>
+<td>21.0</td>
+<td>28.0</td>
+<td>25.0</td>
+<td>129.0</td>
+<td>129.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>19th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 225</td>
+<td>Phantom</td>
+<td>Royal St George YC</td>
+<td>Neil Hegarty</td>
+<td>Peter  Bowring</td>
+<td>David Williams</td>
+<td>&nbsp;</td>
+<td>17.0</td>
+<td>39.0</td>
+<td>28.0</td>
+<td>14.0</td>
+<td>16.0</td>
+<td>16.0</td>
+<td>130.0</td>
+<td>130.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>20th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 219</td>
+<td>TBD</td>
+<td>Kinsale YC</td>
+<td>James Matthews</td>
+<td>David  Good</td>
+<td>Fergal O'Hanlon</td>
+<td>&nbsp;</td>
+<td>29.0</td>
+<td>16.0</td>
+<td>5.0</td>
+<td>24.0</td>
+<td>32.0</td>
+<td>29.0</td>
+<td>135.0</td>
+<td>135.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>21st</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 201</td>
+<td>Jaguar Sailing Team</td>
+<td>Yacht Club de Cannes</td>
+<td>Martin Byrne</td>
+<td>Adam  Winkelmann</td>
+<td>John Simms</td>
+<td>&nbsp;</td>
+<td>34.0</td>
+<td>14.0</td>
+<td>30.0</td>
+<td>17.0</td>
+<td>34.0</td>
+<td>12.0</td>
+<td>141.0</td>
+<td>141.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>22nd</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 313</td>
+<td>Free</td>
+<td>SNST, BYC</td>
+<td>Dirk Oldenburg</td>
+<td>Ian  Ainslie</td>
+<td>Dominik Zycki</td>
+<td>&nbsp;</td>
+<td>32.0</td>
+<td>15.0</td>
+<td>23.0</td>
+<td>63.0 RET</td>
+<td>8.0</td>
+<td>15.0</td>
+<td>156.0</td>
+<td>156.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>23rd</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 309</td>
+<td>Furie</td>
+<td>KWV de Kaag</td>
+<td>Guus de Groot</td>
+<td>Hay Winters</td>
+<td>Richard van Rij</td>
+<td>&nbsp;</td>
+<td>10.0</td>
+<td>25.0</td>
+<td>26.0</td>
+<td>16.0</td>
+<td>18.0</td>
+<td>63.0 DNC</td>
+<td>158.0</td>
+<td>158.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>24th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 213</td>
+<td>Whisper</td>
+<td>Kinsale YC</td>
+<td>Brian Goggin</td>
+<td>Daniel  Murphy</td>
+<td>Sean Murphy</td>
+<td>&nbsp;</td>
+<td>28.0</td>
+<td>26.0</td>
+<td>39.0</td>
+<td>25.0</td>
+<td>15.0</td>
+<td>32.0</td>
+<td>165.0</td>
+<td>165.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>25th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 181</td>
+<td>Ghost</td>
+<td>Kinsale YC</td>
+<td>Colm Dunne</td>
+<td>Colm  Daly</td>
+<td>Daniel McCloskey</td>
+<td>&nbsp;</td>
+<td>41.0</td>
+<td>38.0</td>
+<td>17.0</td>
+<td>10.0 RDG</td>
+<td>29.0</td>
+<td>33.0</td>
+<td>168.0</td>
+<td>168.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>26th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 428</td>
+<td>Bande a part</td>
+<td>Royal Yacht Squadron</td>
+<td>Gery Trentesaux</td>
+<td>jean Queveau</td>
+<td>Morgan Riou</td>
+<td>Sofian Bouvet</td>
+<td>15.0</td>
+<td>6.0</td>
+<td>18.0</td>
+<td>63.0 RET</td>
+<td>5.0</td>
+<td>63.0 DNC</td>
+<td>170.0</td>
+<td>170.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>27th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 34</td>
+<td>WS 1637</td>
+<td>Clube Naval de Cascais</td>
+<td>Vasco Empis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>42.0</td>
+<td>33.0</td>
+<td>14.0</td>
+<td>20.0</td>
+<td>39.0</td>
+<td>22.0</td>
+<td>170.0</td>
+<td>170.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>28th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 777</td>
+<td>Furious</td>
+<td>Cowes Corinthian YC</td>
+<td>Owen Pay</td>
+<td>Jonathan  Mortimer</td>
+<td>Dave Ross</td>
+<td>&nbsp;</td>
+<td>48.0</td>
+<td>34.0</td>
+<td>31.0</td>
+<td>18.0</td>
+<td>26.0</td>
+<td>21.0</td>
+<td>178.0</td>
+<td>178.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>29th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 610</td>
+<td>Rackham</td>
+<td>Chew Valley SC</td>
+<td>Mark Dicker</td>
+<td>James  Campbell</td>
+<td>Ben Simpson</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>43.0</td>
+<td>35.0</td>
+<td>28.0</td>
+<td>24.0</td>
+<td>41.0</td>
+<td>180.0</td>
+<td>180.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>30th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="ESP" src="http://www.sailwave.com/flags/small/ESP.jpg"><br><span class="nattext">ESP</span></td>
+<td>ESP 9</td>
+<td>Dr. Chacártegui</td>
+<td>Club Nautico Arenal</td>
+<td>Javier Chacártegui</td>
+<td>Leonardo Armas</td>
+<td>Ian Walker</td>
+<td>Javier Vilarino</td>
+<td>63.0 RET</td>
+<td>63.0 DNC</td>
+<td>15.0</td>
+<td>11.0</td>
+<td>13.0</td>
+<td>17.0</td>
+<td>182.0</td>
+<td>182.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>31st</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 395</td>
+<td>Ar Prim</td>
+<td>SRD YC</td>
+<td>Cyrille Vernes</td>
+<td>Loic Le Garrec</td>
+<td>Thomas Bacchini</td>
+<td>&nbsp;</td>
+<td>22.0</td>
+<td>36.0</td>
+<td>36.0</td>
+<td>26.0</td>
+<td>38.0</td>
+<td>26.0</td>
+<td>184.0</td>
+<td>184.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>32nd</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 161</td>
+<td>Sir Ossis of the River</td>
+<td>Royal Irish YC</td>
+<td>Denis Bergin</td>
+<td>Denis Joseph  Bergin</td>
+<td>Rory Byrne</td>
+<td>&nbsp;</td>
+<td>40.0</td>
+<td>29.0</td>
+<td>20.0</td>
+<td>31.0</td>
+<td>42.0</td>
+<td>24.0</td>
+<td>186.0</td>
+<td>186.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>33rd</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 352</td>
+<td>Hestia</td>
+<td>Royal Muiden YC</td>
+<td>Frank Van Beuningen</td>
+<td>Dries  van der Laan</td>
+<td>Arno Twigt</td>
+<td>&nbsp;</td>
+<td>35.0</td>
+<td>42.0</td>
+<td>43.0</td>
+<td>38.0</td>
+<td>22.0</td>
+<td>23.0</td>
+<td>203.0</td>
+<td>203.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>34th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 110</td>
+<td>Aphrodite</td>
+<td>Glandore Harbour YC</td>
+<td>John Wyles</td>
+<td>Killian  Murphy</td>
+<td>Tiarnan Brown</td>
+<td>&nbsp;</td>
+<td>43.0</td>
+<td>20.0</td>
+<td>34.0</td>
+<td>34.0</td>
+<td>44.0</td>
+<td>39.0</td>
+<td>214.0</td>
+<td>214.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>35th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 418</td>
+<td>Eizh</td>
+<td>SRD YC</td>
+<td>Rene Bideau</td>
+<td>Sterenn Bideau</td>
+<td>Matthieu Bideau</td>
+<td>&nbsp;</td>
+<td>47.0</td>
+<td>63.0 DNC</td>
+<td>27.0</td>
+<td>33.0</td>
+<td>14.0</td>
+<td>31.0</td>
+<td>215.0</td>
+<td>215.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>36th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 401</td>
+<td>Grinta</td>
+<td>SRD YC</td>
+<td>Herve Chauvin</td>
+<td>Olivier Gaches</td>
+<td>Laurent Beaurin</td>
+<td>&nbsp;</td>
+<td>18.0</td>
+<td>28.0</td>
+<td>32.0</td>
+<td>47.0</td>
+<td>58.0</td>
+<td>35.0</td>
+<td>218.0</td>
+<td>218.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>37th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 145</td>
+<td>Jee</td>
+<td>Glandore Harbour YC</td>
+<td>Diarmuid O Donovan</td>
+<td>Harry  Dineen</td>
+<td>Ava Scarlett</td>
+<td>Fionn Brennan</td>
+<td>52.0</td>
+<td>31.0</td>
+<td>24.0</td>
+<td>30.0</td>
+<td>37.0</td>
+<td>45.0</td>
+<td>219.0</td>
+<td>219.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>38th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 702</td>
+<td>Moonshine</td>
+<td>Glandore Harbour YC</td>
+<td>Jamie Frame</td>
+<td>Tim  Forde</td>
+<td>Austin McKenna</td>
+<td>&nbsp;</td>
+<td>24.0</td>
+<td>46.0</td>
+<td>33.0</td>
+<td>40.0</td>
+<td>50.0</td>
+<td>28.0</td>
+<td>221.0</td>
+<td>221.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>39th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 410</td>
+<td>sprindrift</td>
+<td>SRD YC</td>
+<td>Renaud Acker</td>
+<td>Jean Francois Legoff</td>
+<td>Tanguy Trellu</td>
+<td>&nbsp;</td>
+<td>50.0</td>
+<td>22.0</td>
+<td>63.0 DNC</td>
+<td>37.0</td>
+<td>25.0</td>
+<td>27.0</td>
+<td>224.0</td>
+<td>224.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>40th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 731</td>
+<td>Kestra</td>
+<td>Royal Forth YC</td>
+<td>Richard Leask</td>
+<td>Donald  Milne</td>
+<td>Nigel Cole</td>
+<td>&nbsp;</td>
+<td>54.0</td>
+<td>48.0</td>
+<td>45.0</td>
+<td>35.0</td>
+<td>23.0</td>
+<td>30.0</td>
+<td>235.0</td>
+<td>235.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>41st</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 334</td>
+<td>Avel Dro</td>
+<td>SRD YC</td>
+<td>Virginie Prost</td>
+<td>Francois Prost</td>
+<td>Tanguy Ravach</td>
+<td>&nbsp;</td>
+<td>39.0</td>
+<td>32.0</td>
+<td>44.0</td>
+<td>42.0</td>
+<td>31.0</td>
+<td>48.0</td>
+<td>236.0</td>
+<td>236.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>42nd</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>GBR 8</td>
+<td>True Story</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Ian Malley</td>
+<td>Gerard  Mcgann</td>
+<td>Sandy Anderson</td>
+<td>Tanit Cabau</td>
+<td>19.0</td>
+<td>44.0</td>
+<td>48.0</td>
+<td>39.0</td>
+<td>52.0</td>
+<td>40.0</td>
+<td>242.0</td>
+<td>242.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>43rd</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 767</td>
+<td>Firefly</td>
+<td>BOSHAM SC</td>
+<td>Stewart Reed</td>
+<td>Richard Glen</td>
+<td>Lottie Johns</td>
+<td>&nbsp;</td>
+<td>25.0</td>
+<td>49.0</td>
+<td>49.0</td>
+<td>23.0</td>
+<td>48.0</td>
+<td>50.0</td>
+<td>244.0</td>
+<td>244.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 180</td>
+<td>Serafina</td>
+<td>Royal St George YC</td>
+<td>Ronan  Murphy</td>
+<td>Harvey Matthews</td>
+<td>Peter O'Reilly</td>
+<td>&nbsp;</td>
+<td>23.0</td>
+<td>63.0 DNC</td>
+<td>40.0</td>
+<td>63.0 DNC</td>
+<td>36.0</td>
+<td>36.0</td>
+<td>261.0</td>
+<td>261.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>45th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 188</td>
+<td>Grey Hare</td>
+<td>Kinsale YC</td>
+<td>Shawn Kingston</td>
+<td>Matt Beecher</td>
+<td>Tony Kingston</td>
+<td>&nbsp;</td>
+<td>51.0</td>
+<td>40.0</td>
+<td>37.0</td>
+<td>44.0</td>
+<td>46.0</td>
+<td>44.0</td>
+<td>262.0</td>
+<td>262.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>46th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>SWE 407</td>
+<td>Wild Iris</td>
+<td>Glandore Harbour YC</td>
+<td>Iain Woolward</td>
+<td>Eolann  Miles</td>
+<td>Lee Miles</td>
+<td>&nbsp;</td>
+<td>44.0</td>
+<td>27.0</td>
+<td>63.0 RET</td>
+<td>32.0</td>
+<td>59.0</td>
+<td>38.0</td>
+<td>263.0</td>
+<td>263.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>47th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 318</td>
+<td>1quick1</td>
+<td>Royal Southern YC(RSrnYC)</td>
+<td>Wolf Waschkuhn</td>
+<td>Joao  Vidinha</td>
+<td>Charles Nankin</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td class="rank2">2.0</td>
+<td>63.0 RET</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>265.0</td>
+<td>265.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>48th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 45</td>
+<td>Titan</td>
+<td>Royal St George YC</td>
+<td>Ben Cooke</td>
+<td>Dan Rabins</td>
+<td>Jim Baker</td>
+<td>Jim Griffiths</td>
+<td>30.0</td>
+<td>45.0</td>
+<td>63.0 DNC</td>
+<td>36.0</td>
+<td>30.0</td>
+<td>63.0 DNC</td>
+<td>267.0</td>
+<td>267.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>49th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 230</td>
+<td>Resilience</td>
+<td>Kinsale YC</td>
+<td>Ciaran Fitzgerald</td>
+<td>Sinead Crowley</td>
+<td>Clive O'Shea</td>
+<td>John O'Connor</td>
+<td>27.0</td>
+<td>47.0</td>
+<td>46.0</td>
+<td>43.0</td>
+<td>55.0</td>
+<td>51.0</td>
+<td>269.0</td>
+<td>269.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>50th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 195</td>
+<td>D-cision</td>
+<td>Royal St George YC</td>
+<td>Tim Pearson</td>
+<td>Joey  Mason</td>
+<td>Conor Grimley</td>
+<td>Declan Hayes</td>
+<td>36.0</td>
+<td>41.0</td>
+<td>63.0 DNC</td>
+<td>46.0</td>
+<td>40.0</td>
+<td>49.0</td>
+<td>275.0</td>
+<td>275.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>51st</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 127</td>
+<td>Zinzan</td>
+<td>Royal Irish YC</td>
+<td>Tim Carpenter</td>
+<td>Orlaith Carr</td>
+<td>Adrian Masterson</td>
+<td>&nbsp;</td>
+<td>46.0</td>
+<td>63.0 RET</td>
+<td>38.0</td>
+<td>29.0</td>
+<td>41.0</td>
+<td>63.0 DNC</td>
+<td>280.0</td>
+<td>280.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>52nd</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 83</td>
+<td>Cogito</td>
+<td>RNSYC</td>
+<td>Bert Janssen</td>
+<td>Patrick  De Gryse</td>
+<td>Cyrile De Gryse</td>
+<td>&nbsp;</td>
+<td>49.0</td>
+<td>63.0 RET</td>
+<td>47.0</td>
+<td>41.0</td>
+<td>45.0</td>
+<td>37.0</td>
+<td>282.0</td>
+<td>282.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>53rd</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 227</td>
+<td>Leia</td>
+<td>Glandore Harbour YC</td>
+<td>Rui Ferreira</td>
+<td>Charlie  Bolger</td>
+<td>Conor O'Beirne</td>
+<td>&nbsp;</td>
+<td>55.0</td>
+<td>35.0</td>
+<td>50.0</td>
+<td>48.0</td>
+<td>53.0</td>
+<td>42.0</td>
+<td>283.0</td>
+<td>283.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>54th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 157</td>
+<td>Tenacious</td>
+<td>Kinsale YC</td>
+<td>Anthony O'Neill</td>
+<td>Arthur  Mehigan</td>
+<td>Eoghan O'Neill</td>
+<td>&nbsp;</td>
+<td>60.0</td>
+<td>30.0</td>
+<td>41.0</td>
+<td>45.0</td>
+<td>57.0</td>
+<td>52.0</td>
+<td>285.0</td>
+<td>285.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>55th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 768</td>
+<td>Glaurung</td>
+<td>Cowes Corinthian YC</td>
+<td>Andrew Millband</td>
+<td>Rob  Goddard</td>
+<td>Tony Hastings</td>
+<td>&nbsp;</td>
+<td>56.0</td>
+<td>51.0</td>
+<td>51.0</td>
+<td>49.0</td>
+<td>47.0</td>
+<td>43.0</td>
+<td>297.0</td>
+<td>297.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>56th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 221</td>
+<td>Leah</td>
+<td>Glandore Harbour YC</td>
+<td>Mark Barrett</td>
+<td>Joseph  Barrett</td>
+<td>Emma Barrett</td>
+<td>&nbsp;</td>
+<td>45.0</td>
+<td>52.0</td>
+<td>63.0 DNC</td>
+<td>50.0</td>
+<td>56.0</td>
+<td>54.0</td>
+<td>320.0</td>
+<td>320.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>57th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 159</td>
+<td>Zu</td>
+<td>Glandore Harbour YC</td>
+<td>Vincent Tubb</td>
+<td>Ben Perez</td>
+<td>Frances Lynch</td>
+<td>Max Tubb</td>
+<td>58.0</td>
+<td>53.0</td>
+<td>63.0 DNC</td>
+<td>51.0</td>
+<td>49.0</td>
+<td>46.0</td>
+<td>320.0</td>
+<td>320.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>58th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 695</td>
+<td>Magic</td>
+<td>Glandore Harbour YC</td>
+<td>Warren Brown</td>
+<td>Ruairi  Brown</td>
+<td>Kevin Hayes</td>
+<td>Mia Scarlett</td>
+<td>59.0</td>
+<td>63.0 RET</td>
+<td>42.0</td>
+<td>63.0 DNC</td>
+<td>51.0</td>
+<td>47.0</td>
+<td>325.0</td>
+<td>325.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>59th</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 22</td>
+<td>Missfire</td>
+<td>Glandore Harbour YC</td>
+<td>Peter Hayes</td>
+<td>Michelle  Hayes</td>
+<td>Jess Tubb</td>
+<td>&nbsp;</td>
+<td>53.0</td>
+<td>63.0 RET</td>
+<td>63.0 DNC</td>
+<td>63.0 RET</td>
+<td>43.0</td>
+<td>53.0</td>
+<td>338.0</td>
+<td>338.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>60th</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 829</td>
+<td>Electra Superglide</td>
+<td>Royal Thames YC</td>
+<td>Cian O'Carroll</td>
+<td>Cressida Robson</td>
+<td>Eoin K</td>
+<td>&nbsp;</td>
+<td>57.0</td>
+<td>50.0</td>
+<td>63.0 RET</td>
+<td>63.0 DNC</td>
+<td>54.0</td>
+<td>55.0</td>
+<td>342.0</td>
+<td>342.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>61st</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 220</td>
+<td>Scarlet Ribbons</td>
+<td>Kinsale YC</td>
+<td>Tomás O'Brien</td>
+<td>Donal  Small</td>
+<td>Conor Hemlock</td>
+<td>&nbsp;</td>
+<td>38.0</td>
+<td>63.0 RET</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>353.0</td>
+<td>353.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>62nd</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 883</td>
+<td>Spassgesellschaft</td>
+<td>NRV</td>
+<td>Stephan Dr. Schuetze</td>
+<td>Jan Willy Bremer</td>
+<td>Andreas Sasse</td>
+<td>&nbsp;</td>
+<td>63.0 RET</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>378.0</td>
+<td>378.0</td>
+</tr>
+</tbody>
+</table>
+<p class="seriesnotes">
+<br />R1 Last Boat Finish time : 13:53:00<br />R2 Last Boat Finish time : 16:32:42<br />R3 Last Boat Finish time : 18:23:57<br />R4 Last Boat Finish time : 14:15:05<br />R5 Last Boat Finish time : 14:49:20<br />R6 Last Boat Finish time : 15:49:17
+</p>
+<h3 class="racetitle" id="r1">Race 1 Borge Børresen Memorial&nbsp;-&nbsp;08/09/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="notes" />
+<col class="nat" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="helmnotes" />
+<col class="crewnotes" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Corinthian</th>
+<th>Nationality</th>
+<th>Sail Number</th>
+<th>Boat Name</th>
+<th>Yacht Club</th>
+<th>Helm Name</th>
+<th>Crew Name 1</th>
+<th>Crew Name 2</th>
+<th>Crew Name 3</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 402</td>
+<td>Meteor</td>
+<td>Royal Forth YC</td>
+<td>Pete Cooke</td>
+<td>Torvar  Mirsky</td>
+<td>Pete Nicholas</td>
+<td>Harry Durcan</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 89</td>
+<td>First Things First</td>
+<td>Capable Planet</td>
+<td>Pedro Rebelo de Andrade</td>
+<td>Jose Leitmann</td>
+<td>Jamie Lea</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 62</td>
+<td>Desert Holly</td>
+<td>Bayerischer YC</td>
+<td>Stephan Link</td>
+<td>Frank Butzman</td>
+<td>Ingo Borkowski</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 815</td>
+<td>Alfie</td>
+<td>Glandore Harbour YC</td>
+<td>Lawrie Smith</td>
+<td>Ruairidh  Scott</td>
+<td>Goncalo Ribeiro</td>
+<td>Martin Wrigley</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>AUS 211</td>
+<td>French Connection</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Grant Alderson</td>
+<td>Emma  Shand</td>
+<td>Mike Hart</td>
+<td>Sally Hart</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="TUR" src="http://www.sailwave.com/flags/small/TUR.jpg"><br><span class="nattext">TUR</span></td>
+<td>TUR 12</td>
+<td>Provezza</td>
+<td>BAYK</td>
+<td>Andy Beadsworth</td>
+<td>Enes  ‚aylak</td>
+<td>Simon Fry</td>
+<td>&nbsp;</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="JPN" src="http://www.sailwave.com/flags/small/JPN.jpg"><br><span class="nattext">JPN</span></td>
+<td>JPN 56</td>
+<td>YRed</td>
+<td>BSYC</td>
+<td>Peter Gilmour</td>
+<td>Yasuhiro  Yaji</td>
+<td>Sam Gilmour</td>
+<td>&nbsp;</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="DEN" src="http://www.sailwave.com/flags/small/DEN.jpg"><br><span class="nattext">DEN</span></td>
+<td>DEN 423</td>
+<td>Deja vu ver. 2,0</td>
+<td>Hornbaek</td>
+<td>Bo sejr Johansen</td>
+<td>Theis  Palm</td>
+<td>Lars Hendriksen</td>
+<td>&nbsp;</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 610</td>
+<td>Rackham</td>
+<td>Chew Valley SC</td>
+<td>Mark Dicker</td>
+<td>James  Campbell</td>
+<td>Ben Simpson</td>
+<td>&nbsp;</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 309</td>
+<td>Furie</td>
+<td>KWV de Kaag</td>
+<td>Guus de Groot</td>
+<td>Hay Winters</td>
+<td>Richard van Rij</td>
+<td>&nbsp;</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 318</td>
+<td>1quick1</td>
+<td>Royal Southern YC(RSrnYC)</td>
+<td>Wolf Waschkuhn</td>
+<td>Joao  Vidinha</td>
+<td>Charles Nankin</td>
+<td>&nbsp;</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 82</td>
+<td>Herbie</td>
+<td>Royal North Sea YC</td>
+<td>Xavier Vanneste</td>
+<td>Gustavo  Lima</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>POR 90</td>
+<td>Easy</td>
+<td>CNC Cascais</td>
+<td>Michael Zankel</td>
+<td>Diogo Peteira</td>
+<td>Jaoa Matos Rosa</td>
+<td>&nbsp;</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 833</td>
+<td>Louise Racing</td>
+<td>Royal Yacht Squadron</td>
+<td>Grant Gordon</td>
+<td>Luke  Patience</td>
+<td>James Taylor</td>
+<td>Faye Chatterton</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 428</td>
+<td>Bande a part</td>
+<td>Royal Yacht Squadron</td>
+<td>Gery Trentesaux</td>
+<td>jean Queveau</td>
+<td>Morgan Riou</td>
+<td>Sofian Bouvet</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 393</td>
+<td>Cobweb</td>
+<td>KNZ&RV</td>
+<td>Richard Blickman</td>
+<td>Remco van dem Berg</td>
+<td>Koen de Smedt</td>
+<td>&nbsp;</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 225</td>
+<td>Phantom</td>
+<td>Royal St George YC</td>
+<td>Neil Hegarty</td>
+<td>Peter  Bowring</td>
+<td>David Williams</td>
+<td>&nbsp;</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 401</td>
+<td>Grinta</td>
+<td>SRD YC</td>
+<td>Herve Chauvin</td>
+<td>Olivier Gaches</td>
+<td>Laurent Beaurin</td>
+<td>&nbsp;</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>GBR 8</td>
+<td>True Story</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Ian Malley</td>
+<td>Gerard  Mcgann</td>
+<td>Sandy Anderson</td>
+<td>Tanit Cabau</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 211</td>
+<td>Little Fella</td>
+<td>Kinsale YC</td>
+<td>Cameron Good</td>
+<td>Henry  Kingston</td>
+<td>Sam Hunt</td>
+<td>&nbsp;</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 192</td>
+<td>Bluebottle</td>
+<td>Royal Yacht Squadron</td>
+<td>Graham Bailey</td>
+<td>Julia  Bailey</td>
+<td>Will Bedford</td>
+<td>Killian Boag</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 395</td>
+<td>Ar Prim</td>
+<td>SRD YC</td>
+<td>Cyrille Vernes</td>
+<td>Loic Le Garrec</td>
+<td>Thomas Bacchini</td>
+<td>&nbsp;</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 180</td>
+<td>Serafina</td>
+<td>Royal St George YC</td>
+<td>Ronan  Murphy</td>
+<td>Harvey Matthews</td>
+<td>Peter O'Reilly</td>
+<td>&nbsp;</td>
+<td>23</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 702</td>
+<td>Moonshine</td>
+<td>Glandore Harbour YC</td>
+<td>Jamie Frame</td>
+<td>Tim  Forde</td>
+<td>Austin McKenna</td>
+<td>&nbsp;</td>
+<td>24</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 767</td>
+<td>Firefly</td>
+<td>BOSHAM SC</td>
+<td>Stewart Reed</td>
+<td>Richard Glen</td>
+<td>Lottie Johns</td>
+<td>&nbsp;</td>
+<td>25</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 1075</td>
+<td>Grace</td>
+<td>NRV</td>
+<td>Hannes Hollaender</td>
+<td>Arne  Hubregtse</td>
+<td>Johannes Berg</td>
+<td>&nbsp;</td>
+<td>26</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 230</td>
+<td>Resilience</td>
+<td>Kinsale YC</td>
+<td>Ciaran Fitzgerald</td>
+<td>Sinead Crowley</td>
+<td>Clive O'Shea</td>
+<td>John O'Connor</td>
+<td>27</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 213</td>
+<td>Whisper</td>
+<td>Kinsale YC</td>
+<td>Brian Goggin</td>
+<td>Daniel  Murphy</td>
+<td>Sean Murphy</td>
+<td>&nbsp;</td>
+<td>28</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 219</td>
+<td>TBD</td>
+<td>Kinsale YC</td>
+<td>James Matthews</td>
+<td>David  Good</td>
+<td>Fergal O'Hanlon</td>
+<td>&nbsp;</td>
+<td>29</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 45</td>
+<td>Titan</td>
+<td>Royal St George YC</td>
+<td>Ben Cooke</td>
+<td>Dan Rabins</td>
+<td>Jim Baker</td>
+<td>Jim Griffiths</td>
+<td>30</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 832</td>
+<td>Storich</td>
+<td>Royal Motor YC</td>
+<td>David Tabb</td>
+<td>John  Maddocks</td>
+<td>Oliver Spensley-Corfield</td>
+<td>&nbsp;</td>
+<td>31</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 313</td>
+<td>Free</td>
+<td>SNST, BYC</td>
+<td>Dirk Oldenburg</td>
+<td>Ian  Ainslie</td>
+<td>Dominik Zycki</td>
+<td>&nbsp;</td>
+<td>32</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 831</td>
+<td>Jerboa</td>
+<td>Royal Torbay YC</td>
+<td>Gavia Wilkinson-Cox</td>
+<td>Mark  Hart</td>
+<td>Jake Hardman</td>
+<td>Benedict Brown</td>
+<td>33</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 201</td>
+<td>Jaguar Sailing Team</td>
+<td>Yacht Club de Cannes</td>
+<td>Martin Byrne</td>
+<td>Adam  Winkelmann</td>
+<td>John Simms</td>
+<td>&nbsp;</td>
+<td>34</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 352</td>
+<td>Hestia</td>
+<td>Royal Muiden YC</td>
+<td>Frank Van Beuningen</td>
+<td>Dries  van der Laan</td>
+<td>Arno Twigt</td>
+<td>&nbsp;</td>
+<td>35</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 195</td>
+<td>D-cision</td>
+<td>Royal St George YC</td>
+<td>Tim Pearson</td>
+<td>Joey  Mason</td>
+<td>Conor Grimley</td>
+<td>Declan Hayes</td>
+<td>36</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 753</td>
+<td>Fit Chick</td>
+<td>Medway YC</td>
+<td>Jono Brown</td>
+<td>Chris  Grosscurth</td>
+<td>Andrew Norden</td>
+<td>&nbsp;</td>
+<td>37</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 220</td>
+<td>Scarlet Ribbons</td>
+<td>Kinsale YC</td>
+<td>Tomás O'Brien</td>
+<td>Donal  Small</td>
+<td>Conor Hemlock</td>
+<td>&nbsp;</td>
+<td>38</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 334</td>
+<td>Avel Dro</td>
+<td>SRD YC</td>
+<td>Virginie Prost</td>
+<td>Francois Prost</td>
+<td>Tanguy Ravach</td>
+<td>&nbsp;</td>
+<td>39</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 161</td>
+<td>Sir Ossis of the River</td>
+<td>Royal Irish YC</td>
+<td>Denis Bergin</td>
+<td>Denis Joseph  Bergin</td>
+<td>Rory Byrne</td>
+<td>&nbsp;</td>
+<td>40</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 181</td>
+<td>Ghost</td>
+<td>Kinsale YC</td>
+<td>Colm Dunne</td>
+<td>Colm  Daly</td>
+<td>Daniel McCloskey</td>
+<td>&nbsp;</td>
+<td>41</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 34</td>
+<td>WS 1637</td>
+<td>Clube Naval de Cascais</td>
+<td>Vasco Empis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>42</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 110</td>
+<td>Aphrodite</td>
+<td>Glandore Harbour YC</td>
+<td>John Wyles</td>
+<td>Killian  Murphy</td>
+<td>Tiarnan Brown</td>
+<td>&nbsp;</td>
+<td>43</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>SWE 407</td>
+<td>Wild Iris</td>
+<td>Glandore Harbour YC</td>
+<td>Iain Woolward</td>
+<td>Eolann  Miles</td>
+<td>Lee Miles</td>
+<td>&nbsp;</td>
+<td>44</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 221</td>
+<td>Leah</td>
+<td>Glandore Harbour YC</td>
+<td>Mark Barrett</td>
+<td>Joseph  Barrett</td>
+<td>Emma Barrett</td>
+<td>&nbsp;</td>
+<td>45</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 127</td>
+<td>Zinzan</td>
+<td>Royal Irish YC</td>
+<td>Tim Carpenter</td>
+<td>Orlaith Carr</td>
+<td>Adrian Masterson</td>
+<td>&nbsp;</td>
+<td>46</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 418</td>
+<td>Eizh</td>
+<td>SRD YC</td>
+<td>Rene Bideau</td>
+<td>Sterenn Bideau</td>
+<td>Matthieu Bideau</td>
+<td>&nbsp;</td>
+<td>47</td>
+<td>47.0</td>
+</tr>
+<tr class="even racerow">
+<td>48</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 777</td>
+<td>Furious</td>
+<td>Cowes Corinthian YC</td>
+<td>Owen Pay</td>
+<td>Jonathan  Mortimer</td>
+<td>Dave Ross</td>
+<td>&nbsp;</td>
+<td>48</td>
+<td>48.0</td>
+</tr>
+<tr class="odd racerow">
+<td>49</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 83</td>
+<td>Cogito</td>
+<td>RNSYC</td>
+<td>Bert Janssen</td>
+<td>Patrick  De Gryse</td>
+<td>Cyrile De Gryse</td>
+<td>&nbsp;</td>
+<td>49</td>
+<td>49.0</td>
+</tr>
+<tr class="even racerow">
+<td>50</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 410</td>
+<td>sprindrift</td>
+<td>SRD YC</td>
+<td>Renaud Acker</td>
+<td>Jean Francois Legoff</td>
+<td>Tanguy Trellu</td>
+<td>&nbsp;</td>
+<td>50</td>
+<td>50.0</td>
+</tr>
+<tr class="odd racerow">
+<td>51</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 188</td>
+<td>Grey Hare</td>
+<td>Kinsale YC</td>
+<td>Shawn Kingston</td>
+<td>Matt Beecher</td>
+<td>Tony Kingston</td>
+<td>&nbsp;</td>
+<td>51</td>
+<td>51.0</td>
+</tr>
+<tr class="even racerow">
+<td>52</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 145</td>
+<td>Jee</td>
+<td>Glandore Harbour YC</td>
+<td>Diarmuid O Donovan</td>
+<td>Harry  Dineen</td>
+<td>Ava Scarlett</td>
+<td>Fionn Brennan</td>
+<td>52</td>
+<td>52.0</td>
+</tr>
+<tr class="odd racerow">
+<td>53</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 22</td>
+<td>Missfire</td>
+<td>Glandore Harbour YC</td>
+<td>Peter Hayes</td>
+<td>Michelle  Hayes</td>
+<td>Jess Tubb</td>
+<td>&nbsp;</td>
+<td>53</td>
+<td>53.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 731</td>
+<td>Kestra</td>
+<td>Royal Forth YC</td>
+<td>Richard Leask</td>
+<td>Donald  Milne</td>
+<td>Nigel Cole</td>
+<td>&nbsp;</td>
+<td>54</td>
+<td>54.0</td>
+</tr>
+<tr class="odd racerow">
+<td>55</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 227</td>
+<td>Leia</td>
+<td>Glandore Harbour YC</td>
+<td>Rui Ferreira</td>
+<td>Charlie  Bolger</td>
+<td>Conor O'Beirne</td>
+<td>&nbsp;</td>
+<td>55</td>
+<td>55.0</td>
+</tr>
+<tr class="even racerow">
+<td>56</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 768</td>
+<td>Glaurung</td>
+<td>Cowes Corinthian YC</td>
+<td>Andrew Millband</td>
+<td>Rob  Goddard</td>
+<td>Tony Hastings</td>
+<td>&nbsp;</td>
+<td>56</td>
+<td>56.0</td>
+</tr>
+<tr class="odd racerow">
+<td>57</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 829</td>
+<td>Electra Superglide</td>
+<td>Royal Thames YC</td>
+<td>Cian O'Carroll</td>
+<td>Cressida Robson</td>
+<td>Eoin K</td>
+<td>&nbsp;</td>
+<td>57</td>
+<td>57.0</td>
+</tr>
+<tr class="even racerow">
+<td>58</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 159</td>
+<td>Zu</td>
+<td>Glandore Harbour YC</td>
+<td>Vincent Tubb</td>
+<td>Ben Perez</td>
+<td>Frances Lynch</td>
+<td>Max Tubb</td>
+<td>58</td>
+<td>58.0</td>
+</tr>
+<tr class="odd racerow">
+<td>59</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 695</td>
+<td>Magic</td>
+<td>Glandore Harbour YC</td>
+<td>Warren Brown</td>
+<td>Ruairi  Brown</td>
+<td>Kevin Hayes</td>
+<td>Mia Scarlett</td>
+<td>59</td>
+<td>59.0</td>
+</tr>
+<tr class="even racerow">
+<td>60</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 157</td>
+<td>Tenacious</td>
+<td>Kinsale YC</td>
+<td>Anthony O'Neill</td>
+<td>Arthur  Mehigan</td>
+<td>Eoghan O'Neill</td>
+<td>&nbsp;</td>
+<td>60</td>
+<td>60.0</td>
+</tr>
+<tr class="odd racerow">
+<td>61</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="ESP" src="http://www.sailwave.com/flags/small/ESP.jpg"><br><span class="nattext">ESP</span></td>
+<td>ESP 9</td>
+<td>Dr. Chacártegui</td>
+<td>Club Nautico Arenal</td>
+<td>Javier Chacártegui</td>
+<td>Leonardo Armas</td>
+<td>Ian Walker</td>
+<td>Javier Vilarino</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>61</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 883</td>
+<td>Spassgesellschaft</td>
+<td>NRV</td>
+<td>Stephan Dr. Schuetze</td>
+<td>Jan Willy Bremer</td>
+<td>Andreas Sasse</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2">Race 2&nbsp;-&nbsp;09/09/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="notes" />
+<col class="nat" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="helmnotes" />
+<col class="crewnotes" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Corinthian</th>
+<th>Nationality</th>
+<th>Sail Number</th>
+<th>Boat Name</th>
+<th>Yacht Club</th>
+<th>Helm Name</th>
+<th>Crew Name 1</th>
+<th>Crew Name 2</th>
+<th>Crew Name 3</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="JPN" src="http://www.sailwave.com/flags/small/JPN.jpg"><br><span class="nattext">JPN</span></td>
+<td>JPN 56</td>
+<td>YRed</td>
+<td>BSYC</td>
+<td>Peter Gilmour</td>
+<td>Yasuhiro  Yaji</td>
+<td>Sam Gilmour</td>
+<td>&nbsp;</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 318</td>
+<td>1quick1</td>
+<td>Royal Southern YC(RSrnYC)</td>
+<td>Wolf Waschkuhn</td>
+<td>Joao  Vidinha</td>
+<td>Charles Nankin</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>POR 90</td>
+<td>Easy</td>
+<td>CNC Cascais</td>
+<td>Michael Zankel</td>
+<td>Diogo Peteira</td>
+<td>Jaoa Matos Rosa</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 833</td>
+<td>Louise Racing</td>
+<td>Royal Yacht Squadron</td>
+<td>Grant Gordon</td>
+<td>Luke  Patience</td>
+<td>James Taylor</td>
+<td>Faye Chatterton</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="DEN" src="http://www.sailwave.com/flags/small/DEN.jpg"><br><span class="nattext">DEN</span></td>
+<td>DEN 423</td>
+<td>Deja vu ver. 2,0</td>
+<td>Hornbaek</td>
+<td>Bo sejr Johansen</td>
+<td>Theis  Palm</td>
+<td>Lars Hendriksen</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 428</td>
+<td>Bande a part</td>
+<td>Royal Yacht Squadron</td>
+<td>Gery Trentesaux</td>
+<td>jean Queveau</td>
+<td>Morgan Riou</td>
+<td>Sofian Bouvet</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 831</td>
+<td>Jerboa</td>
+<td>Royal Torbay YC</td>
+<td>Gavia Wilkinson-Cox</td>
+<td>Mark  Hart</td>
+<td>Jake Hardman</td>
+<td>Benedict Brown</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 815</td>
+<td>Alfie</td>
+<td>Glandore Harbour YC</td>
+<td>Lawrie Smith</td>
+<td>Ruairidh  Scott</td>
+<td>Goncalo Ribeiro</td>
+<td>Martin Wrigley</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 1075</td>
+<td>Grace</td>
+<td>NRV</td>
+<td>Hannes Hollaender</td>
+<td>Arne  Hubregtse</td>
+<td>Johannes Berg</td>
+<td>&nbsp;</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 753</td>
+<td>Fit Chick</td>
+<td>Medway YC</td>
+<td>Jono Brown</td>
+<td>Chris  Grosscurth</td>
+<td>Andrew Norden</td>
+<td>&nbsp;</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 832</td>
+<td>Storich</td>
+<td>Royal Motor YC</td>
+<td>David Tabb</td>
+<td>John  Maddocks</td>
+<td>Oliver Spensley-Corfield</td>
+<td>&nbsp;</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 402</td>
+<td>Meteor</td>
+<td>Royal Forth YC</td>
+<td>Pete Cooke</td>
+<td>Torvar  Mirsky</td>
+<td>Pete Nicholas</td>
+<td>Harry Durcan</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="TUR" src="http://www.sailwave.com/flags/small/TUR.jpg"><br><span class="nattext">TUR</span></td>
+<td>TUR 12</td>
+<td>Provezza</td>
+<td>BAYK</td>
+<td>Andy Beadsworth</td>
+<td>Enes  ‚aylak</td>
+<td>Simon Fry</td>
+<td>&nbsp;</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 201</td>
+<td>Jaguar Sailing Team</td>
+<td>Yacht Club de Cannes</td>
+<td>Martin Byrne</td>
+<td>Adam  Winkelmann</td>
+<td>John Simms</td>
+<td>&nbsp;</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 313</td>
+<td>Free</td>
+<td>SNST, BYC</td>
+<td>Dirk Oldenburg</td>
+<td>Ian  Ainslie</td>
+<td>Dominik Zycki</td>
+<td>&nbsp;</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 219</td>
+<td>TBD</td>
+<td>Kinsale YC</td>
+<td>James Matthews</td>
+<td>David  Good</td>
+<td>Fergal O'Hanlon</td>
+<td>&nbsp;</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 211</td>
+<td>Little Fella</td>
+<td>Kinsale YC</td>
+<td>Cameron Good</td>
+<td>Henry  Kingston</td>
+<td>Sam Hunt</td>
+<td>&nbsp;</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 393</td>
+<td>Cobweb</td>
+<td>KNZ&RV</td>
+<td>Richard Blickman</td>
+<td>Remco van dem Berg</td>
+<td>Koen de Smedt</td>
+<td>&nbsp;</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>AUS 211</td>
+<td>French Connection</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Grant Alderson</td>
+<td>Emma  Shand</td>
+<td>Mike Hart</td>
+<td>Sally Hart</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 110</td>
+<td>Aphrodite</td>
+<td>Glandore Harbour YC</td>
+<td>John Wyles</td>
+<td>Killian  Murphy</td>
+<td>Tiarnan Brown</td>
+<td>&nbsp;</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 89</td>
+<td>First Things First</td>
+<td>Capable Planet</td>
+<td>Pedro Rebelo de Andrade</td>
+<td>Jose Leitmann</td>
+<td>Jamie Lea</td>
+<td>&nbsp;</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 410</td>
+<td>sprindrift</td>
+<td>SRD YC</td>
+<td>Renaud Acker</td>
+<td>Jean Francois Legoff</td>
+<td>Tanguy Trellu</td>
+<td>&nbsp;</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 82</td>
+<td>Herbie</td>
+<td>Royal North Sea YC</td>
+<td>Xavier Vanneste</td>
+<td>Gustavo  Lima</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>23</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 62</td>
+<td>Desert Holly</td>
+<td>Bayerischer YC</td>
+<td>Stephan Link</td>
+<td>Frank Butzman</td>
+<td>Ingo Borkowski</td>
+<td>&nbsp;</td>
+<td>24</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 309</td>
+<td>Furie</td>
+<td>KWV de Kaag</td>
+<td>Guus de Groot</td>
+<td>Hay Winters</td>
+<td>Richard van Rij</td>
+<td>&nbsp;</td>
+<td>25</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 213</td>
+<td>Whisper</td>
+<td>Kinsale YC</td>
+<td>Brian Goggin</td>
+<td>Daniel  Murphy</td>
+<td>Sean Murphy</td>
+<td>&nbsp;</td>
+<td>26</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>SWE 407</td>
+<td>Wild Iris</td>
+<td>Glandore Harbour YC</td>
+<td>Iain Woolward</td>
+<td>Eolann  Miles</td>
+<td>Lee Miles</td>
+<td>&nbsp;</td>
+<td>27</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 401</td>
+<td>Grinta</td>
+<td>SRD YC</td>
+<td>Herve Chauvin</td>
+<td>Olivier Gaches</td>
+<td>Laurent Beaurin</td>
+<td>&nbsp;</td>
+<td>28</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 161</td>
+<td>Sir Ossis of the River</td>
+<td>Royal Irish YC</td>
+<td>Denis Bergin</td>
+<td>Denis Joseph  Bergin</td>
+<td>Rory Byrne</td>
+<td>&nbsp;</td>
+<td>29</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 157</td>
+<td>Tenacious</td>
+<td>Kinsale YC</td>
+<td>Anthony O'Neill</td>
+<td>Arthur  Mehigan</td>
+<td>Eoghan O'Neill</td>
+<td>&nbsp;</td>
+<td>30</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 145</td>
+<td>Jee</td>
+<td>Glandore Harbour YC</td>
+<td>Diarmuid O Donovan</td>
+<td>Harry  Dineen</td>
+<td>Ava Scarlett</td>
+<td>Fionn Brennan</td>
+<td>31</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 334</td>
+<td>Avel Dro</td>
+<td>SRD YC</td>
+<td>Virginie Prost</td>
+<td>Francois Prost</td>
+<td>Tanguy Ravach</td>
+<td>&nbsp;</td>
+<td>32</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 34</td>
+<td>WS 1637</td>
+<td>Clube Naval de Cascais</td>
+<td>Vasco Empis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>33</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 777</td>
+<td>Furious</td>
+<td>Cowes Corinthian YC</td>
+<td>Owen Pay</td>
+<td>Jonathan  Mortimer</td>
+<td>Dave Ross</td>
+<td>&nbsp;</td>
+<td>34</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 227</td>
+<td>Leia</td>
+<td>Glandore Harbour YC</td>
+<td>Rui Ferreira</td>
+<td>Charlie  Bolger</td>
+<td>Conor O'Beirne</td>
+<td>&nbsp;</td>
+<td>35</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 395</td>
+<td>Ar Prim</td>
+<td>SRD YC</td>
+<td>Cyrille Vernes</td>
+<td>Loic Le Garrec</td>
+<td>Thomas Bacchini</td>
+<td>&nbsp;</td>
+<td>36</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 192</td>
+<td>Bluebottle</td>
+<td>Royal Yacht Squadron</td>
+<td>Graham Bailey</td>
+<td>Julia  Bailey</td>
+<td>Will Bedford</td>
+<td>Killian Boag</td>
+<td>37</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 181</td>
+<td>Ghost</td>
+<td>Kinsale YC</td>
+<td>Colm Dunne</td>
+<td>Colm  Daly</td>
+<td>Daniel McCloskey</td>
+<td>&nbsp;</td>
+<td>38</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 225</td>
+<td>Phantom</td>
+<td>Royal St George YC</td>
+<td>Neil Hegarty</td>
+<td>Peter  Bowring</td>
+<td>David Williams</td>
+<td>&nbsp;</td>
+<td>39</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 188</td>
+<td>Grey Hare</td>
+<td>Kinsale YC</td>
+<td>Shawn Kingston</td>
+<td>Matt Beecher</td>
+<td>Tony Kingston</td>
+<td>&nbsp;</td>
+<td>40</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 195</td>
+<td>D-cision</td>
+<td>Royal St George YC</td>
+<td>Tim Pearson</td>
+<td>Joey  Mason</td>
+<td>Conor Grimley</td>
+<td>Declan Hayes</td>
+<td>41</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 352</td>
+<td>Hestia</td>
+<td>Royal Muiden YC</td>
+<td>Frank Van Beuningen</td>
+<td>Dries  van der Laan</td>
+<td>Arno Twigt</td>
+<td>&nbsp;</td>
+<td>42</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 610</td>
+<td>Rackham</td>
+<td>Chew Valley SC</td>
+<td>Mark Dicker</td>
+<td>James  Campbell</td>
+<td>Ben Simpson</td>
+<td>&nbsp;</td>
+<td>43</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>GBR 8</td>
+<td>True Story</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Ian Malley</td>
+<td>Gerard  Mcgann</td>
+<td>Sandy Anderson</td>
+<td>Tanit Cabau</td>
+<td>44</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 45</td>
+<td>Titan</td>
+<td>Royal St George YC</td>
+<td>Ben Cooke</td>
+<td>Dan Rabins</td>
+<td>Jim Baker</td>
+<td>Jim Griffiths</td>
+<td>45</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 702</td>
+<td>Moonshine</td>
+<td>Glandore Harbour YC</td>
+<td>Jamie Frame</td>
+<td>Tim  Forde</td>
+<td>Austin McKenna</td>
+<td>&nbsp;</td>
+<td>46</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 230</td>
+<td>Resilience</td>
+<td>Kinsale YC</td>
+<td>Ciaran Fitzgerald</td>
+<td>Sinead Crowley</td>
+<td>Clive O'Shea</td>
+<td>John O'Connor</td>
+<td>47</td>
+<td>47.0</td>
+</tr>
+<tr class="even racerow">
+<td>48</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 731</td>
+<td>Kestra</td>
+<td>Royal Forth YC</td>
+<td>Richard Leask</td>
+<td>Donald  Milne</td>
+<td>Nigel Cole</td>
+<td>&nbsp;</td>
+<td>48</td>
+<td>48.0</td>
+</tr>
+<tr class="odd racerow">
+<td>49</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 767</td>
+<td>Firefly</td>
+<td>BOSHAM SC</td>
+<td>Stewart Reed</td>
+<td>Richard Glen</td>
+<td>Lottie Johns</td>
+<td>&nbsp;</td>
+<td>49</td>
+<td>49.0</td>
+</tr>
+<tr class="even racerow">
+<td>50</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 829</td>
+<td>Electra Superglide</td>
+<td>Royal Thames YC</td>
+<td>Cian O'Carroll</td>
+<td>Cressida Robson</td>
+<td>Eoin K</td>
+<td>&nbsp;</td>
+<td>50</td>
+<td>50.0</td>
+</tr>
+<tr class="odd racerow">
+<td>51</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 768</td>
+<td>Glaurung</td>
+<td>Cowes Corinthian YC</td>
+<td>Andrew Millband</td>
+<td>Rob  Goddard</td>
+<td>Tony Hastings</td>
+<td>&nbsp;</td>
+<td>51</td>
+<td>51.0</td>
+</tr>
+<tr class="even racerow">
+<td>52</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 221</td>
+<td>Leah</td>
+<td>Glandore Harbour YC</td>
+<td>Mark Barrett</td>
+<td>Joseph  Barrett</td>
+<td>Emma Barrett</td>
+<td>&nbsp;</td>
+<td>52</td>
+<td>52.0</td>
+</tr>
+<tr class="odd racerow">
+<td>53</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 159</td>
+<td>Zu</td>
+<td>Glandore Harbour YC</td>
+<td>Vincent Tubb</td>
+<td>Ben Perez</td>
+<td>Frances Lynch</td>
+<td>Max Tubb</td>
+<td>53</td>
+<td>53.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 127</td>
+<td>Zinzan</td>
+<td>Royal Irish YC</td>
+<td>Tim Carpenter</td>
+<td>Orlaith Carr</td>
+<td>Adrian Masterson</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>54</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 83</td>
+<td>Cogito</td>
+<td>RNSYC</td>
+<td>Bert Janssen</td>
+<td>Patrick  De Gryse</td>
+<td>Cyrile De Gryse</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 695</td>
+<td>Magic</td>
+<td>Glandore Harbour YC</td>
+<td>Warren Brown</td>
+<td>Ruairi  Brown</td>
+<td>Kevin Hayes</td>
+<td>Mia Scarlett</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>54</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 22</td>
+<td>Missfire</td>
+<td>Glandore Harbour YC</td>
+<td>Peter Hayes</td>
+<td>Michelle  Hayes</td>
+<td>Jess Tubb</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 220</td>
+<td>Scarlet Ribbons</td>
+<td>Kinsale YC</td>
+<td>Tomás O'Brien</td>
+<td>Donal  Small</td>
+<td>Conor Hemlock</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3">Race 3&nbsp;-&nbsp;10/09/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="notes" />
+<col class="nat" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="helmnotes" />
+<col class="crewnotes" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Corinthian</th>
+<th>Nationality</th>
+<th>Sail Number</th>
+<th>Boat Name</th>
+<th>Yacht Club</th>
+<th>Helm Name</th>
+<th>Crew Name 1</th>
+<th>Crew Name 2</th>
+<th>Crew Name 3</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 89</td>
+<td>First Things First</td>
+<td>Capable Planet</td>
+<td>Pedro Rebelo de Andrade</td>
+<td>Jose Leitmann</td>
+<td>Jamie Lea</td>
+<td>&nbsp;</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 815</td>
+<td>Alfie</td>
+<td>Glandore Harbour YC</td>
+<td>Lawrie Smith</td>
+<td>Ruairidh  Scott</td>
+<td>Goncalo Ribeiro</td>
+<td>Martin Wrigley</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>POR 90</td>
+<td>Easy</td>
+<td>CNC Cascais</td>
+<td>Michael Zankel</td>
+<td>Diogo Peteira</td>
+<td>Jaoa Matos Rosa</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="JPN" src="http://www.sailwave.com/flags/small/JPN.jpg"><br><span class="nattext">JPN</span></td>
+<td>JPN 56</td>
+<td>YRed</td>
+<td>BSYC</td>
+<td>Peter Gilmour</td>
+<td>Yasuhiro  Yaji</td>
+<td>Sam Gilmour</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 219</td>
+<td>TBD</td>
+<td>Kinsale YC</td>
+<td>James Matthews</td>
+<td>David  Good</td>
+<td>Fergal O'Hanlon</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 833</td>
+<td>Louise Racing</td>
+<td>Royal Yacht Squadron</td>
+<td>Grant Gordon</td>
+<td>Luke  Patience</td>
+<td>James Taylor</td>
+<td>Faye Chatterton</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="TUR" src="http://www.sailwave.com/flags/small/TUR.jpg"><br><span class="nattext">TUR</span></td>
+<td>TUR 12</td>
+<td>Provezza</td>
+<td>BAYK</td>
+<td>Andy Beadsworth</td>
+<td>Enes  ‚aylak</td>
+<td>Simon Fry</td>
+<td>&nbsp;</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 82</td>
+<td>Herbie</td>
+<td>Royal North Sea YC</td>
+<td>Xavier Vanneste</td>
+<td>Gustavo  Lima</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 192</td>
+<td>Bluebottle</td>
+<td>Royal Yacht Squadron</td>
+<td>Graham Bailey</td>
+<td>Julia  Bailey</td>
+<td>Will Bedford</td>
+<td>Killian Boag</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 402</td>
+<td>Meteor</td>
+<td>Royal Forth YC</td>
+<td>Pete Cooke</td>
+<td>Torvar  Mirsky</td>
+<td>Pete Nicholas</td>
+<td>Harry Durcan</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 753</td>
+<td>Fit Chick</td>
+<td>Medway YC</td>
+<td>Jono Brown</td>
+<td>Chris  Grosscurth</td>
+<td>Andrew Norden</td>
+<td>&nbsp;</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 393</td>
+<td>Cobweb</td>
+<td>KNZ&RV</td>
+<td>Richard Blickman</td>
+<td>Remco van dem Berg</td>
+<td>Koen de Smedt</td>
+<td>&nbsp;</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 832</td>
+<td>Storich</td>
+<td>Royal Motor YC</td>
+<td>David Tabb</td>
+<td>John  Maddocks</td>
+<td>Oliver Spensley-Corfield</td>
+<td>&nbsp;</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 34</td>
+<td>WS 1637</td>
+<td>Clube Naval de Cascais</td>
+<td>Vasco Empis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="ESP" src="http://www.sailwave.com/flags/small/ESP.jpg"><br><span class="nattext">ESP</span></td>
+<td>ESP 9</td>
+<td>Dr. Chacártegui</td>
+<td>Club Nautico Arenal</td>
+<td>Javier Chacártegui</td>
+<td>Leonardo Armas</td>
+<td>Ian Walker</td>
+<td>Javier Vilarino</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>AUS 211</td>
+<td>French Connection</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Grant Alderson</td>
+<td>Emma  Shand</td>
+<td>Mike Hart</td>
+<td>Sally Hart</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 181</td>
+<td>Ghost</td>
+<td>Kinsale YC</td>
+<td>Colm Dunne</td>
+<td>Colm  Daly</td>
+<td>Daniel McCloskey</td>
+<td>&nbsp;</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 428</td>
+<td>Bande a part</td>
+<td>Royal Yacht Squadron</td>
+<td>Gery Trentesaux</td>
+<td>jean Queveau</td>
+<td>Morgan Riou</td>
+<td>Sofian Bouvet</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 211</td>
+<td>Little Fella</td>
+<td>Kinsale YC</td>
+<td>Cameron Good</td>
+<td>Henry  Kingston</td>
+<td>Sam Hunt</td>
+<td>&nbsp;</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 161</td>
+<td>Sir Ossis of the River</td>
+<td>Royal Irish YC</td>
+<td>Denis Bergin</td>
+<td>Denis Joseph  Bergin</td>
+<td>Rory Byrne</td>
+<td>&nbsp;</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="DEN" src="http://www.sailwave.com/flags/small/DEN.jpg"><br><span class="nattext">DEN</span></td>
+<td>DEN 423</td>
+<td>Deja vu ver. 2,0</td>
+<td>Hornbaek</td>
+<td>Bo sejr Johansen</td>
+<td>Theis  Palm</td>
+<td>Lars Hendriksen</td>
+<td>&nbsp;</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 831</td>
+<td>Jerboa</td>
+<td>Royal Torbay YC</td>
+<td>Gavia Wilkinson-Cox</td>
+<td>Mark  Hart</td>
+<td>Jake Hardman</td>
+<td>Benedict Brown</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 313</td>
+<td>Free</td>
+<td>SNST, BYC</td>
+<td>Dirk Oldenburg</td>
+<td>Ian  Ainslie</td>
+<td>Dominik Zycki</td>
+<td>&nbsp;</td>
+<td>23</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 145</td>
+<td>Jee</td>
+<td>Glandore Harbour YC</td>
+<td>Diarmuid O Donovan</td>
+<td>Harry  Dineen</td>
+<td>Ava Scarlett</td>
+<td>Fionn Brennan</td>
+<td>24</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 1075</td>
+<td>Grace</td>
+<td>NRV</td>
+<td>Hannes Hollaender</td>
+<td>Arne  Hubregtse</td>
+<td>Johannes Berg</td>
+<td>&nbsp;</td>
+<td>25</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 309</td>
+<td>Furie</td>
+<td>KWV de Kaag</td>
+<td>Guus de Groot</td>
+<td>Hay Winters</td>
+<td>Richard van Rij</td>
+<td>&nbsp;</td>
+<td>26</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 418</td>
+<td>Eizh</td>
+<td>SRD YC</td>
+<td>Rene Bideau</td>
+<td>Sterenn Bideau</td>
+<td>Matthieu Bideau</td>
+<td>&nbsp;</td>
+<td>27</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 225</td>
+<td>Phantom</td>
+<td>Royal St George YC</td>
+<td>Neil Hegarty</td>
+<td>Peter  Bowring</td>
+<td>David Williams</td>
+<td>&nbsp;</td>
+<td>28</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 62</td>
+<td>Desert Holly</td>
+<td>Bayerischer YC</td>
+<td>Stephan Link</td>
+<td>Frank Butzman</td>
+<td>Ingo Borkowski</td>
+<td>&nbsp;</td>
+<td>29</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 201</td>
+<td>Jaguar Sailing Team</td>
+<td>Yacht Club de Cannes</td>
+<td>Martin Byrne</td>
+<td>Adam  Winkelmann</td>
+<td>John Simms</td>
+<td>&nbsp;</td>
+<td>30</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 777</td>
+<td>Furious</td>
+<td>Cowes Corinthian YC</td>
+<td>Owen Pay</td>
+<td>Jonathan  Mortimer</td>
+<td>Dave Ross</td>
+<td>&nbsp;</td>
+<td>31</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 401</td>
+<td>Grinta</td>
+<td>SRD YC</td>
+<td>Herve Chauvin</td>
+<td>Olivier Gaches</td>
+<td>Laurent Beaurin</td>
+<td>&nbsp;</td>
+<td>32</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 702</td>
+<td>Moonshine</td>
+<td>Glandore Harbour YC</td>
+<td>Jamie Frame</td>
+<td>Tim  Forde</td>
+<td>Austin McKenna</td>
+<td>&nbsp;</td>
+<td>33</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 110</td>
+<td>Aphrodite</td>
+<td>Glandore Harbour YC</td>
+<td>John Wyles</td>
+<td>Killian  Murphy</td>
+<td>Tiarnan Brown</td>
+<td>&nbsp;</td>
+<td>34</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 610</td>
+<td>Rackham</td>
+<td>Chew Valley SC</td>
+<td>Mark Dicker</td>
+<td>James  Campbell</td>
+<td>Ben Simpson</td>
+<td>&nbsp;</td>
+<td>35</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 395</td>
+<td>Ar Prim</td>
+<td>SRD YC</td>
+<td>Cyrille Vernes</td>
+<td>Loic Le Garrec</td>
+<td>Thomas Bacchini</td>
+<td>&nbsp;</td>
+<td>36</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 188</td>
+<td>Grey Hare</td>
+<td>Kinsale YC</td>
+<td>Shawn Kingston</td>
+<td>Matt Beecher</td>
+<td>Tony Kingston</td>
+<td>&nbsp;</td>
+<td>37</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 127</td>
+<td>Zinzan</td>
+<td>Royal Irish YC</td>
+<td>Tim Carpenter</td>
+<td>Orlaith Carr</td>
+<td>Adrian Masterson</td>
+<td>&nbsp;</td>
+<td>38</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 213</td>
+<td>Whisper</td>
+<td>Kinsale YC</td>
+<td>Brian Goggin</td>
+<td>Daniel  Murphy</td>
+<td>Sean Murphy</td>
+<td>&nbsp;</td>
+<td>39</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 180</td>
+<td>Serafina</td>
+<td>Royal St George YC</td>
+<td>Ronan  Murphy</td>
+<td>Harvey Matthews</td>
+<td>Peter O'Reilly</td>
+<td>&nbsp;</td>
+<td>40</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 157</td>
+<td>Tenacious</td>
+<td>Kinsale YC</td>
+<td>Anthony O'Neill</td>
+<td>Arthur  Mehigan</td>
+<td>Eoghan O'Neill</td>
+<td>&nbsp;</td>
+<td>41</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 695</td>
+<td>Magic</td>
+<td>Glandore Harbour YC</td>
+<td>Warren Brown</td>
+<td>Ruairi  Brown</td>
+<td>Kevin Hayes</td>
+<td>Mia Scarlett</td>
+<td>42</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 352</td>
+<td>Hestia</td>
+<td>Royal Muiden YC</td>
+<td>Frank Van Beuningen</td>
+<td>Dries  van der Laan</td>
+<td>Arno Twigt</td>
+<td>&nbsp;</td>
+<td>43</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 334</td>
+<td>Avel Dro</td>
+<td>SRD YC</td>
+<td>Virginie Prost</td>
+<td>Francois Prost</td>
+<td>Tanguy Ravach</td>
+<td>&nbsp;</td>
+<td>44</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 731</td>
+<td>Kestra</td>
+<td>Royal Forth YC</td>
+<td>Richard Leask</td>
+<td>Donald  Milne</td>
+<td>Nigel Cole</td>
+<td>&nbsp;</td>
+<td>45</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 230</td>
+<td>Resilience</td>
+<td>Kinsale YC</td>
+<td>Ciaran Fitzgerald</td>
+<td>Sinead Crowley</td>
+<td>Clive O'Shea</td>
+<td>John O'Connor</td>
+<td>46</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 83</td>
+<td>Cogito</td>
+<td>RNSYC</td>
+<td>Bert Janssen</td>
+<td>Patrick  De Gryse</td>
+<td>Cyrile De Gryse</td>
+<td>&nbsp;</td>
+<td>47</td>
+<td>47.0</td>
+</tr>
+<tr class="even racerow">
+<td>48</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>GBR 8</td>
+<td>True Story</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Ian Malley</td>
+<td>Gerard  Mcgann</td>
+<td>Sandy Anderson</td>
+<td>Tanit Cabau</td>
+<td>48</td>
+<td>48.0</td>
+</tr>
+<tr class="odd racerow">
+<td>49</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 767</td>
+<td>Firefly</td>
+<td>BOSHAM SC</td>
+<td>Stewart Reed</td>
+<td>Richard Glen</td>
+<td>Lottie Johns</td>
+<td>&nbsp;</td>
+<td>49</td>
+<td>49.0</td>
+</tr>
+<tr class="even racerow">
+<td>50</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 227</td>
+<td>Leia</td>
+<td>Glandore Harbour YC</td>
+<td>Rui Ferreira</td>
+<td>Charlie  Bolger</td>
+<td>Conor O'Beirne</td>
+<td>&nbsp;</td>
+<td>50</td>
+<td>50.0</td>
+</tr>
+<tr class="odd racerow">
+<td>51</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 768</td>
+<td>Glaurung</td>
+<td>Cowes Corinthian YC</td>
+<td>Andrew Millband</td>
+<td>Rob  Goddard</td>
+<td>Tony Hastings</td>
+<td>&nbsp;</td>
+<td>51</td>
+<td>51.0</td>
+</tr>
+<tr class="even racerow">
+<td>52</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>SWE 407</td>
+<td>Wild Iris</td>
+<td>Glandore Harbour YC</td>
+<td>Iain Woolward</td>
+<td>Eolann  Miles</td>
+<td>Lee Miles</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>52</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 318</td>
+<td>1quick1</td>
+<td>Royal Southern YC(RSrnYC)</td>
+<td>Wolf Waschkuhn</td>
+<td>Joao  Vidinha</td>
+<td>Charles Nankin</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>52</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 829</td>
+<td>Electra Superglide</td>
+<td>Royal Thames YC</td>
+<td>Cian O'Carroll</td>
+<td>Cressida Robson</td>
+<td>Eoin K</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4">Race 4&nbsp;-&nbsp;11/09/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="notes" />
+<col class="nat" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="helmnotes" />
+<col class="crewnotes" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Corinthian</th>
+<th>Nationality</th>
+<th>Sail Number</th>
+<th>Boat Name</th>
+<th>Yacht Club</th>
+<th>Helm Name</th>
+<th>Crew Name 1</th>
+<th>Crew Name 2</th>
+<th>Crew Name 3</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="TUR" src="http://www.sailwave.com/flags/small/TUR.jpg"><br><span class="nattext">TUR</span></td>
+<td>TUR 12</td>
+<td>Provezza</td>
+<td>BAYK</td>
+<td>Andy Beadsworth</td>
+<td>Enes  ‚aylak</td>
+<td>Simon Fry</td>
+<td>&nbsp;</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="JPN" src="http://www.sailwave.com/flags/small/JPN.jpg"><br><span class="nattext">JPN</span></td>
+<td>JPN 56</td>
+<td>YRed</td>
+<td>BSYC</td>
+<td>Peter Gilmour</td>
+<td>Yasuhiro  Yaji</td>
+<td>Sam Gilmour</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>AUS 211</td>
+<td>French Connection</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Grant Alderson</td>
+<td>Emma  Shand</td>
+<td>Mike Hart</td>
+<td>Sally Hart</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 89</td>
+<td>First Things First</td>
+<td>Capable Planet</td>
+<td>Pedro Rebelo de Andrade</td>
+<td>Jose Leitmann</td>
+<td>Jamie Lea</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 82</td>
+<td>Herbie</td>
+<td>Royal North Sea YC</td>
+<td>Xavier Vanneste</td>
+<td>Gustavo  Lima</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 815</td>
+<td>Alfie</td>
+<td>Glandore Harbour YC</td>
+<td>Lawrie Smith</td>
+<td>Ruairidh  Scott</td>
+<td>Goncalo Ribeiro</td>
+<td>Martin Wrigley</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 192</td>
+<td>Bluebottle</td>
+<td>Royal Yacht Squadron</td>
+<td>Graham Bailey</td>
+<td>Julia  Bailey</td>
+<td>Will Bedford</td>
+<td>Killian Boag</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>POR 90</td>
+<td>Easy</td>
+<td>CNC Cascais</td>
+<td>Michael Zankel</td>
+<td>Diogo Peteira</td>
+<td>Jaoa Matos Rosa</td>
+<td>&nbsp;</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="DEN" src="http://www.sailwave.com/flags/small/DEN.jpg"><br><span class="nattext">DEN</span></td>
+<td>DEN 423</td>
+<td>Deja vu ver. 2,0</td>
+<td>Hornbaek</td>
+<td>Bo sejr Johansen</td>
+<td>Theis  Palm</td>
+<td>Lars Hendriksen</td>
+<td>&nbsp;</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 833</td>
+<td>Louise Racing</td>
+<td>Royal Yacht Squadron</td>
+<td>Grant Gordon</td>
+<td>Luke  Patience</td>
+<td>James Taylor</td>
+<td>Faye Chatterton</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>10</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 211</td>
+<td>Little Fella</td>
+<td>Kinsale YC</td>
+<td>Cameron Good</td>
+<td>Henry  Kingston</td>
+<td>Sam Hunt</td>
+<td>&nbsp;</td>
+<td>RDG</td>
+<td>10.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 181</td>
+<td>Ghost</td>
+<td>Kinsale YC</td>
+<td>Colm Dunne</td>
+<td>Colm  Daly</td>
+<td>Daniel McCloskey</td>
+<td>&nbsp;</td>
+<td>RDG</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="ESP" src="http://www.sailwave.com/flags/small/ESP.jpg"><br><span class="nattext">ESP</span></td>
+<td>ESP 9</td>
+<td>Dr. Chacártegui</td>
+<td>Club Nautico Arenal</td>
+<td>Javier Chacártegui</td>
+<td>Leonardo Armas</td>
+<td>Ian Walker</td>
+<td>Javier Vilarino</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 753</td>
+<td>Fit Chick</td>
+<td>Medway YC</td>
+<td>Jono Brown</td>
+<td>Chris  Grosscurth</td>
+<td>Andrew Norden</td>
+<td>&nbsp;</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 62</td>
+<td>Desert Holly</td>
+<td>Bayerischer YC</td>
+<td>Stephan Link</td>
+<td>Frank Butzman</td>
+<td>Ingo Borkowski</td>
+<td>&nbsp;</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 225</td>
+<td>Phantom</td>
+<td>Royal St George YC</td>
+<td>Neil Hegarty</td>
+<td>Peter  Bowring</td>
+<td>David Williams</td>
+<td>&nbsp;</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 402</td>
+<td>Meteor</td>
+<td>Royal Forth YC</td>
+<td>Pete Cooke</td>
+<td>Torvar  Mirsky</td>
+<td>Pete Nicholas</td>
+<td>Harry Durcan</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 309</td>
+<td>Furie</td>
+<td>KWV de Kaag</td>
+<td>Guus de Groot</td>
+<td>Hay Winters</td>
+<td>Richard van Rij</td>
+<td>&nbsp;</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 201</td>
+<td>Jaguar Sailing Team</td>
+<td>Yacht Club de Cannes</td>
+<td>Martin Byrne</td>
+<td>Adam  Winkelmann</td>
+<td>John Simms</td>
+<td>&nbsp;</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 777</td>
+<td>Furious</td>
+<td>Cowes Corinthian YC</td>
+<td>Owen Pay</td>
+<td>Jonathan  Mortimer</td>
+<td>Dave Ross</td>
+<td>&nbsp;</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 393</td>
+<td>Cobweb</td>
+<td>KNZ&RV</td>
+<td>Richard Blickman</td>
+<td>Remco van dem Berg</td>
+<td>Koen de Smedt</td>
+<td>&nbsp;</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 34</td>
+<td>WS 1637</td>
+<td>Clube Naval de Cascais</td>
+<td>Vasco Empis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 832</td>
+<td>Storich</td>
+<td>Royal Motor YC</td>
+<td>David Tabb</td>
+<td>John  Maddocks</td>
+<td>Oliver Spensley-Corfield</td>
+<td>&nbsp;</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 831</td>
+<td>Jerboa</td>
+<td>Royal Torbay YC</td>
+<td>Gavia Wilkinson-Cox</td>
+<td>Mark  Hart</td>
+<td>Jake Hardman</td>
+<td>Benedict Brown</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 767</td>
+<td>Firefly</td>
+<td>BOSHAM SC</td>
+<td>Stewart Reed</td>
+<td>Richard Glen</td>
+<td>Lottie Johns</td>
+<td>&nbsp;</td>
+<td>23</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 219</td>
+<td>TBD</td>
+<td>Kinsale YC</td>
+<td>James Matthews</td>
+<td>David  Good</td>
+<td>Fergal O'Hanlon</td>
+<td>&nbsp;</td>
+<td>24</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 213</td>
+<td>Whisper</td>
+<td>Kinsale YC</td>
+<td>Brian Goggin</td>
+<td>Daniel  Murphy</td>
+<td>Sean Murphy</td>
+<td>&nbsp;</td>
+<td>25</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 395</td>
+<td>Ar Prim</td>
+<td>SRD YC</td>
+<td>Cyrille Vernes</td>
+<td>Loic Le Garrec</td>
+<td>Thomas Bacchini</td>
+<td>&nbsp;</td>
+<td>26</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 1075</td>
+<td>Grace</td>
+<td>NRV</td>
+<td>Hannes Hollaender</td>
+<td>Arne  Hubregtse</td>
+<td>Johannes Berg</td>
+<td>&nbsp;</td>
+<td>27</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 610</td>
+<td>Rackham</td>
+<td>Chew Valley SC</td>
+<td>Mark Dicker</td>
+<td>James  Campbell</td>
+<td>Ben Simpson</td>
+<td>&nbsp;</td>
+<td>28</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 127</td>
+<td>Zinzan</td>
+<td>Royal Irish YC</td>
+<td>Tim Carpenter</td>
+<td>Orlaith Carr</td>
+<td>Adrian Masterson</td>
+<td>&nbsp;</td>
+<td>29</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 145</td>
+<td>Jee</td>
+<td>Glandore Harbour YC</td>
+<td>Diarmuid O Donovan</td>
+<td>Harry  Dineen</td>
+<td>Ava Scarlett</td>
+<td>Fionn Brennan</td>
+<td>30</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 161</td>
+<td>Sir Ossis of the River</td>
+<td>Royal Irish YC</td>
+<td>Denis Bergin</td>
+<td>Denis Joseph  Bergin</td>
+<td>Rory Byrne</td>
+<td>&nbsp;</td>
+<td>31</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>SWE 407</td>
+<td>Wild Iris</td>
+<td>Glandore Harbour YC</td>
+<td>Iain Woolward</td>
+<td>Eolann  Miles</td>
+<td>Lee Miles</td>
+<td>&nbsp;</td>
+<td>32</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 418</td>
+<td>Eizh</td>
+<td>SRD YC</td>
+<td>Rene Bideau</td>
+<td>Sterenn Bideau</td>
+<td>Matthieu Bideau</td>
+<td>&nbsp;</td>
+<td>33</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 110</td>
+<td>Aphrodite</td>
+<td>Glandore Harbour YC</td>
+<td>John Wyles</td>
+<td>Killian  Murphy</td>
+<td>Tiarnan Brown</td>
+<td>&nbsp;</td>
+<td>34</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 731</td>
+<td>Kestra</td>
+<td>Royal Forth YC</td>
+<td>Richard Leask</td>
+<td>Donald  Milne</td>
+<td>Nigel Cole</td>
+<td>&nbsp;</td>
+<td>35</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 45</td>
+<td>Titan</td>
+<td>Royal St George YC</td>
+<td>Ben Cooke</td>
+<td>Dan Rabins</td>
+<td>Jim Baker</td>
+<td>Jim Griffiths</td>
+<td>36</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 410</td>
+<td>sprindrift</td>
+<td>SRD YC</td>
+<td>Renaud Acker</td>
+<td>Jean Francois Legoff</td>
+<td>Tanguy Trellu</td>
+<td>&nbsp;</td>
+<td>37</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 352</td>
+<td>Hestia</td>
+<td>Royal Muiden YC</td>
+<td>Frank Van Beuningen</td>
+<td>Dries  van der Laan</td>
+<td>Arno Twigt</td>
+<td>&nbsp;</td>
+<td>38</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>GBR 8</td>
+<td>True Story</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Ian Malley</td>
+<td>Gerard  Mcgann</td>
+<td>Sandy Anderson</td>
+<td>Tanit Cabau</td>
+<td>39</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 702</td>
+<td>Moonshine</td>
+<td>Glandore Harbour YC</td>
+<td>Jamie Frame</td>
+<td>Tim  Forde</td>
+<td>Austin McKenna</td>
+<td>&nbsp;</td>
+<td>40</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 83</td>
+<td>Cogito</td>
+<td>RNSYC</td>
+<td>Bert Janssen</td>
+<td>Patrick  De Gryse</td>
+<td>Cyrile De Gryse</td>
+<td>&nbsp;</td>
+<td>41</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 334</td>
+<td>Avel Dro</td>
+<td>SRD YC</td>
+<td>Virginie Prost</td>
+<td>Francois Prost</td>
+<td>Tanguy Ravach</td>
+<td>&nbsp;</td>
+<td>42</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 230</td>
+<td>Resilience</td>
+<td>Kinsale YC</td>
+<td>Ciaran Fitzgerald</td>
+<td>Sinead Crowley</td>
+<td>Clive O'Shea</td>
+<td>John O'Connor</td>
+<td>43</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 188</td>
+<td>Grey Hare</td>
+<td>Kinsale YC</td>
+<td>Shawn Kingston</td>
+<td>Matt Beecher</td>
+<td>Tony Kingston</td>
+<td>&nbsp;</td>
+<td>44</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 157</td>
+<td>Tenacious</td>
+<td>Kinsale YC</td>
+<td>Anthony O'Neill</td>
+<td>Arthur  Mehigan</td>
+<td>Eoghan O'Neill</td>
+<td>&nbsp;</td>
+<td>45</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>48</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 195</td>
+<td>D-cision</td>
+<td>Royal St George YC</td>
+<td>Tim Pearson</td>
+<td>Joey  Mason</td>
+<td>Conor Grimley</td>
+<td>Declan Hayes</td>
+<td>46</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>49</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 401</td>
+<td>Grinta</td>
+<td>SRD YC</td>
+<td>Herve Chauvin</td>
+<td>Olivier Gaches</td>
+<td>Laurent Beaurin</td>
+<td>&nbsp;</td>
+<td>47</td>
+<td>47.0</td>
+</tr>
+<tr class="even racerow">
+<td>50</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 227</td>
+<td>Leia</td>
+<td>Glandore Harbour YC</td>
+<td>Rui Ferreira</td>
+<td>Charlie  Bolger</td>
+<td>Conor O'Beirne</td>
+<td>&nbsp;</td>
+<td>48</td>
+<td>48.0</td>
+</tr>
+<tr class="odd racerow">
+<td>51</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 768</td>
+<td>Glaurung</td>
+<td>Cowes Corinthian YC</td>
+<td>Andrew Millband</td>
+<td>Rob  Goddard</td>
+<td>Tony Hastings</td>
+<td>&nbsp;</td>
+<td>49</td>
+<td>49.0</td>
+</tr>
+<tr class="even racerow">
+<td>52</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 221</td>
+<td>Leah</td>
+<td>Glandore Harbour YC</td>
+<td>Mark Barrett</td>
+<td>Joseph  Barrett</td>
+<td>Emma Barrett</td>
+<td>&nbsp;</td>
+<td>50</td>
+<td>50.0</td>
+</tr>
+<tr class="odd racerow">
+<td>53</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 159</td>
+<td>Zu</td>
+<td>Glandore Harbour YC</td>
+<td>Vincent Tubb</td>
+<td>Ben Perez</td>
+<td>Frances Lynch</td>
+<td>Max Tubb</td>
+<td>51</td>
+<td>51.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 313</td>
+<td>Free</td>
+<td>SNST, BYC</td>
+<td>Dirk Oldenburg</td>
+<td>Ian  Ainslie</td>
+<td>Dominik Zycki</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>54</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 428</td>
+<td>Bande a part</td>
+<td>Royal Yacht Squadron</td>
+<td>Gery Trentesaux</td>
+<td>jean Queveau</td>
+<td>Morgan Riou</td>
+<td>Sofian Bouvet</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 22</td>
+<td>Missfire</td>
+<td>Glandore Harbour YC</td>
+<td>Peter Hayes</td>
+<td>Michelle  Hayes</td>
+<td>Jess Tubb</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5">Race 5&nbsp;-&nbsp;12/09/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="notes" />
+<col class="nat" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="helmnotes" />
+<col class="crewnotes" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Corinthian</th>
+<th>Nationality</th>
+<th>Sail Number</th>
+<th>Boat Name</th>
+<th>Yacht Club</th>
+<th>Helm Name</th>
+<th>Crew Name 1</th>
+<th>Crew Name 2</th>
+<th>Crew Name 3</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 192</td>
+<td>Bluebottle</td>
+<td>Royal Yacht Squadron</td>
+<td>Graham Bailey</td>
+<td>Julia  Bailey</td>
+<td>Will Bedford</td>
+<td>Killian Boag</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 402</td>
+<td>Meteor</td>
+<td>Royal Forth YC</td>
+<td>Pete Cooke</td>
+<td>Torvar  Mirsky</td>
+<td>Pete Nicholas</td>
+<td>Harry Durcan</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 89</td>
+<td>First Things First</td>
+<td>Capable Planet</td>
+<td>Pedro Rebelo de Andrade</td>
+<td>Jose Leitmann</td>
+<td>Jamie Lea</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="DEN" src="http://www.sailwave.com/flags/small/DEN.jpg"><br><span class="nattext">DEN</span></td>
+<td>DEN 423</td>
+<td>Deja vu ver. 2,0</td>
+<td>Hornbaek</td>
+<td>Bo sejr Johansen</td>
+<td>Theis  Palm</td>
+<td>Lars Hendriksen</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 428</td>
+<td>Bande a part</td>
+<td>Royal Yacht Squadron</td>
+<td>Gery Trentesaux</td>
+<td>jean Queveau</td>
+<td>Morgan Riou</td>
+<td>Sofian Bouvet</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 1075</td>
+<td>Grace</td>
+<td>NRV</td>
+<td>Hannes Hollaender</td>
+<td>Arne  Hubregtse</td>
+<td>Johannes Berg</td>
+<td>&nbsp;</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>AUS 211</td>
+<td>French Connection</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Grant Alderson</td>
+<td>Emma  Shand</td>
+<td>Mike Hart</td>
+<td>Sally Hart</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 313</td>
+<td>Free</td>
+<td>SNST, BYC</td>
+<td>Dirk Oldenburg</td>
+<td>Ian  Ainslie</td>
+<td>Dominik Zycki</td>
+<td>&nbsp;</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 815</td>
+<td>Alfie</td>
+<td>Glandore Harbour YC</td>
+<td>Lawrie Smith</td>
+<td>Ruairidh  Scott</td>
+<td>Goncalo Ribeiro</td>
+<td>Martin Wrigley</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 831</td>
+<td>Jerboa</td>
+<td>Royal Torbay YC</td>
+<td>Gavia Wilkinson-Cox</td>
+<td>Mark  Hart</td>
+<td>Jake Hardman</td>
+<td>Benedict Brown</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="TUR" src="http://www.sailwave.com/flags/small/TUR.jpg"><br><span class="nattext">TUR</span></td>
+<td>TUR 12</td>
+<td>Provezza</td>
+<td>BAYK</td>
+<td>Andy Beadsworth</td>
+<td>Enes  ‚aylak</td>
+<td>Simon Fry</td>
+<td>&nbsp;</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="JPN" src="http://www.sailwave.com/flags/small/JPN.jpg"><br><span class="nattext">JPN</span></td>
+<td>JPN 56</td>
+<td>YRed</td>
+<td>BSYC</td>
+<td>Peter Gilmour</td>
+<td>Yasuhiro  Yaji</td>
+<td>Sam Gilmour</td>
+<td>&nbsp;</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="ESP" src="http://www.sailwave.com/flags/small/ESP.jpg"><br><span class="nattext">ESP</span></td>
+<td>ESP 9</td>
+<td>Dr. Chacártegui</td>
+<td>Club Nautico Arenal</td>
+<td>Javier Chacártegui</td>
+<td>Leonardo Armas</td>
+<td>Ian Walker</td>
+<td>Javier Vilarino</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 418</td>
+<td>Eizh</td>
+<td>SRD YC</td>
+<td>Rene Bideau</td>
+<td>Sterenn Bideau</td>
+<td>Matthieu Bideau</td>
+<td>&nbsp;</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 213</td>
+<td>Whisper</td>
+<td>Kinsale YC</td>
+<td>Brian Goggin</td>
+<td>Daniel  Murphy</td>
+<td>Sean Murphy</td>
+<td>&nbsp;</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 225</td>
+<td>Phantom</td>
+<td>Royal St George YC</td>
+<td>Neil Hegarty</td>
+<td>Peter  Bowring</td>
+<td>David Williams</td>
+<td>&nbsp;</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 753</td>
+<td>Fit Chick</td>
+<td>Medway YC</td>
+<td>Jono Brown</td>
+<td>Chris  Grosscurth</td>
+<td>Andrew Norden</td>
+<td>&nbsp;</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 309</td>
+<td>Furie</td>
+<td>KWV de Kaag</td>
+<td>Guus de Groot</td>
+<td>Hay Winters</td>
+<td>Richard van Rij</td>
+<td>&nbsp;</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 62</td>
+<td>Desert Holly</td>
+<td>Bayerischer YC</td>
+<td>Stephan Link</td>
+<td>Frank Butzman</td>
+<td>Ingo Borkowski</td>
+<td>&nbsp;</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 393</td>
+<td>Cobweb</td>
+<td>KNZ&RV</td>
+<td>Richard Blickman</td>
+<td>Remco van dem Berg</td>
+<td>Koen de Smedt</td>
+<td>&nbsp;</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 211</td>
+<td>Little Fella</td>
+<td>Kinsale YC</td>
+<td>Cameron Good</td>
+<td>Henry  Kingston</td>
+<td>Sam Hunt</td>
+<td>&nbsp;</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 352</td>
+<td>Hestia</td>
+<td>Royal Muiden YC</td>
+<td>Frank Van Beuningen</td>
+<td>Dries  van der Laan</td>
+<td>Arno Twigt</td>
+<td>&nbsp;</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 731</td>
+<td>Kestra</td>
+<td>Royal Forth YC</td>
+<td>Richard Leask</td>
+<td>Donald  Milne</td>
+<td>Nigel Cole</td>
+<td>&nbsp;</td>
+<td>23</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 610</td>
+<td>Rackham</td>
+<td>Chew Valley SC</td>
+<td>Mark Dicker</td>
+<td>James  Campbell</td>
+<td>Ben Simpson</td>
+<td>&nbsp;</td>
+<td>24</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 410</td>
+<td>sprindrift</td>
+<td>SRD YC</td>
+<td>Renaud Acker</td>
+<td>Jean Francois Legoff</td>
+<td>Tanguy Trellu</td>
+<td>&nbsp;</td>
+<td>25</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 777</td>
+<td>Furious</td>
+<td>Cowes Corinthian YC</td>
+<td>Owen Pay</td>
+<td>Jonathan  Mortimer</td>
+<td>Dave Ross</td>
+<td>&nbsp;</td>
+<td>26</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 82</td>
+<td>Herbie</td>
+<td>Royal North Sea YC</td>
+<td>Xavier Vanneste</td>
+<td>Gustavo  Lima</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>27</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 832</td>
+<td>Storich</td>
+<td>Royal Motor YC</td>
+<td>David Tabb</td>
+<td>John  Maddocks</td>
+<td>Oliver Spensley-Corfield</td>
+<td>&nbsp;</td>
+<td>28</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 181</td>
+<td>Ghost</td>
+<td>Kinsale YC</td>
+<td>Colm Dunne</td>
+<td>Colm  Daly</td>
+<td>Daniel McCloskey</td>
+<td>&nbsp;</td>
+<td>29</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 45</td>
+<td>Titan</td>
+<td>Royal St George YC</td>
+<td>Ben Cooke</td>
+<td>Dan Rabins</td>
+<td>Jim Baker</td>
+<td>Jim Griffiths</td>
+<td>30</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 334</td>
+<td>Avel Dro</td>
+<td>SRD YC</td>
+<td>Virginie Prost</td>
+<td>Francois Prost</td>
+<td>Tanguy Ravach</td>
+<td>&nbsp;</td>
+<td>31</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 219</td>
+<td>TBD</td>
+<td>Kinsale YC</td>
+<td>James Matthews</td>
+<td>David  Good</td>
+<td>Fergal O'Hanlon</td>
+<td>&nbsp;</td>
+<td>32</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>POR 90</td>
+<td>Easy</td>
+<td>CNC Cascais</td>
+<td>Michael Zankel</td>
+<td>Diogo Peteira</td>
+<td>Jaoa Matos Rosa</td>
+<td>&nbsp;</td>
+<td>33</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 201</td>
+<td>Jaguar Sailing Team</td>
+<td>Yacht Club de Cannes</td>
+<td>Martin Byrne</td>
+<td>Adam  Winkelmann</td>
+<td>John Simms</td>
+<td>&nbsp;</td>
+<td>34</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 833</td>
+<td>Louise Racing</td>
+<td>Royal Yacht Squadron</td>
+<td>Grant Gordon</td>
+<td>Luke  Patience</td>
+<td>James Taylor</td>
+<td>Faye Chatterton</td>
+<td>35</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 180</td>
+<td>Serafina</td>
+<td>Royal St George YC</td>
+<td>Ronan  Murphy</td>
+<td>Harvey Matthews</td>
+<td>Peter O'Reilly</td>
+<td>&nbsp;</td>
+<td>36</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 145</td>
+<td>Jee</td>
+<td>Glandore Harbour YC</td>
+<td>Diarmuid O Donovan</td>
+<td>Harry  Dineen</td>
+<td>Ava Scarlett</td>
+<td>Fionn Brennan</td>
+<td>37</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 395</td>
+<td>Ar Prim</td>
+<td>SRD YC</td>
+<td>Cyrille Vernes</td>
+<td>Loic Le Garrec</td>
+<td>Thomas Bacchini</td>
+<td>&nbsp;</td>
+<td>38</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 34</td>
+<td>WS 1637</td>
+<td>Clube Naval de Cascais</td>
+<td>Vasco Empis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>39</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 195</td>
+<td>D-cision</td>
+<td>Royal St George YC</td>
+<td>Tim Pearson</td>
+<td>Joey  Mason</td>
+<td>Conor Grimley</td>
+<td>Declan Hayes</td>
+<td>40</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 127</td>
+<td>Zinzan</td>
+<td>Royal Irish YC</td>
+<td>Tim Carpenter</td>
+<td>Orlaith Carr</td>
+<td>Adrian Masterson</td>
+<td>&nbsp;</td>
+<td>41</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 161</td>
+<td>Sir Ossis of the River</td>
+<td>Royal Irish YC</td>
+<td>Denis Bergin</td>
+<td>Denis Joseph  Bergin</td>
+<td>Rory Byrne</td>
+<td>&nbsp;</td>
+<td>42</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 22</td>
+<td>Missfire</td>
+<td>Glandore Harbour YC</td>
+<td>Peter Hayes</td>
+<td>Michelle  Hayes</td>
+<td>Jess Tubb</td>
+<td>&nbsp;</td>
+<td>43</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 110</td>
+<td>Aphrodite</td>
+<td>Glandore Harbour YC</td>
+<td>John Wyles</td>
+<td>Killian  Murphy</td>
+<td>Tiarnan Brown</td>
+<td>&nbsp;</td>
+<td>44</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 83</td>
+<td>Cogito</td>
+<td>RNSYC</td>
+<td>Bert Janssen</td>
+<td>Patrick  De Gryse</td>
+<td>Cyrile De Gryse</td>
+<td>&nbsp;</td>
+<td>45</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 188</td>
+<td>Grey Hare</td>
+<td>Kinsale YC</td>
+<td>Shawn Kingston</td>
+<td>Matt Beecher</td>
+<td>Tony Kingston</td>
+<td>&nbsp;</td>
+<td>46</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 768</td>
+<td>Glaurung</td>
+<td>Cowes Corinthian YC</td>
+<td>Andrew Millband</td>
+<td>Rob  Goddard</td>
+<td>Tony Hastings</td>
+<td>&nbsp;</td>
+<td>47</td>
+<td>47.0</td>
+</tr>
+<tr class="even racerow">
+<td>48</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 767</td>
+<td>Firefly</td>
+<td>BOSHAM SC</td>
+<td>Stewart Reed</td>
+<td>Richard Glen</td>
+<td>Lottie Johns</td>
+<td>&nbsp;</td>
+<td>48</td>
+<td>48.0</td>
+</tr>
+<tr class="odd racerow">
+<td>49</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 159</td>
+<td>Zu</td>
+<td>Glandore Harbour YC</td>
+<td>Vincent Tubb</td>
+<td>Ben Perez</td>
+<td>Frances Lynch</td>
+<td>Max Tubb</td>
+<td>49</td>
+<td>49.0</td>
+</tr>
+<tr class="even racerow">
+<td>50</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 702</td>
+<td>Moonshine</td>
+<td>Glandore Harbour YC</td>
+<td>Jamie Frame</td>
+<td>Tim  Forde</td>
+<td>Austin McKenna</td>
+<td>&nbsp;</td>
+<td>50</td>
+<td>50.0</td>
+</tr>
+<tr class="odd racerow">
+<td>51</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 695</td>
+<td>Magic</td>
+<td>Glandore Harbour YC</td>
+<td>Warren Brown</td>
+<td>Ruairi  Brown</td>
+<td>Kevin Hayes</td>
+<td>Mia Scarlett</td>
+<td>51</td>
+<td>51.0</td>
+</tr>
+<tr class="even racerow">
+<td>52</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>GBR 8</td>
+<td>True Story</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Ian Malley</td>
+<td>Gerard  Mcgann</td>
+<td>Sandy Anderson</td>
+<td>Tanit Cabau</td>
+<td>52</td>
+<td>52.0</td>
+</tr>
+<tr class="odd racerow">
+<td>53</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 227</td>
+<td>Leia</td>
+<td>Glandore Harbour YC</td>
+<td>Rui Ferreira</td>
+<td>Charlie  Bolger</td>
+<td>Conor O'Beirne</td>
+<td>&nbsp;</td>
+<td>53</td>
+<td>53.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 829</td>
+<td>Electra Superglide</td>
+<td>Royal Thames YC</td>
+<td>Cian O'Carroll</td>
+<td>Cressida Robson</td>
+<td>Eoin K</td>
+<td>&nbsp;</td>
+<td>54</td>
+<td>54.0</td>
+</tr>
+<tr class="odd racerow">
+<td>55</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 230</td>
+<td>Resilience</td>
+<td>Kinsale YC</td>
+<td>Ciaran Fitzgerald</td>
+<td>Sinead Crowley</td>
+<td>Clive O'Shea</td>
+<td>John O'Connor</td>
+<td>55</td>
+<td>55.0</td>
+</tr>
+<tr class="even racerow">
+<td>56</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 221</td>
+<td>Leah</td>
+<td>Glandore Harbour YC</td>
+<td>Mark Barrett</td>
+<td>Joseph  Barrett</td>
+<td>Emma Barrett</td>
+<td>&nbsp;</td>
+<td>56</td>
+<td>56.0</td>
+</tr>
+<tr class="odd racerow">
+<td>57</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 157</td>
+<td>Tenacious</td>
+<td>Kinsale YC</td>
+<td>Anthony O'Neill</td>
+<td>Arthur  Mehigan</td>
+<td>Eoghan O'Neill</td>
+<td>&nbsp;</td>
+<td>57</td>
+<td>57.0</td>
+</tr>
+<tr class="even racerow">
+<td>58</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 401</td>
+<td>Grinta</td>
+<td>SRD YC</td>
+<td>Herve Chauvin</td>
+<td>Olivier Gaches</td>
+<td>Laurent Beaurin</td>
+<td>&nbsp;</td>
+<td>58</td>
+<td>58.0</td>
+</tr>
+<tr class="odd racerow">
+<td>59</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>SWE 407</td>
+<td>Wild Iris</td>
+<td>Glandore Harbour YC</td>
+<td>Iain Woolward</td>
+<td>Eolann  Miles</td>
+<td>Lee Miles</td>
+<td>&nbsp;</td>
+<td>59</td>
+<td>59.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r6">Race 6&nbsp;-&nbsp;13/09/2024</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="notes" />
+<col class="nat" />
+<col class="sailno" />
+<col class="boat" />
+<col class="club" />
+<col class="helmname" />
+<col class="crewname" />
+<col class="helmnotes" />
+<col class="crewnotes" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Corinthian</th>
+<th>Nationality</th>
+<th>Sail Number</th>
+<th>Boat Name</th>
+<th>Yacht Club</th>
+<th>Helm Name</th>
+<th>Crew Name 1</th>
+<th>Crew Name 2</th>
+<th>Crew Name 3</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>POR 90</td>
+<td>Easy</td>
+<td>CNC Cascais</td>
+<td>Michael Zankel</td>
+<td>Diogo Peteira</td>
+<td>Jaoa Matos Rosa</td>
+<td>&nbsp;</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 89</td>
+<td>First Things First</td>
+<td>Capable Planet</td>
+<td>Pedro Rebelo de Andrade</td>
+<td>Jose Leitmann</td>
+<td>Jamie Lea</td>
+<td>&nbsp;</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="TUR" src="http://www.sailwave.com/flags/small/TUR.jpg"><br><span class="nattext">TUR</span></td>
+<td>TUR 12</td>
+<td>Provezza</td>
+<td>BAYK</td>
+<td>Andy Beadsworth</td>
+<td>Enes  ‚aylak</td>
+<td>Simon Fry</td>
+<td>&nbsp;</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 62</td>
+<td>Desert Holly</td>
+<td>Bayerischer YC</td>
+<td>Stephan Link</td>
+<td>Frank Butzman</td>
+<td>Ingo Borkowski</td>
+<td>&nbsp;</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 82</td>
+<td>Herbie</td>
+<td>Royal North Sea YC</td>
+<td>Xavier Vanneste</td>
+<td>Gustavo  Lima</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 815</td>
+<td>Alfie</td>
+<td>Glandore Harbour YC</td>
+<td>Lawrie Smith</td>
+<td>Ruairidh  Scott</td>
+<td>Goncalo Ribeiro</td>
+<td>Martin Wrigley</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 192</td>
+<td>Bluebottle</td>
+<td>Royal Yacht Squadron</td>
+<td>Graham Bailey</td>
+<td>Julia  Bailey</td>
+<td>Will Bedford</td>
+<td>Killian Boag</td>
+<td>7</td>
+<td>7.5</td>
+</tr>
+<tr class="even racerow">
+<td>7</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 393</td>
+<td>Cobweb</td>
+<td>KNZ&RV</td>
+<td>Richard Blickman</td>
+<td>Remco van dem Berg</td>
+<td>Koen de Smedt</td>
+<td>&nbsp;</td>
+<td>7</td>
+<td>7.5</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="JPN" src="http://www.sailwave.com/flags/small/JPN.jpg"><br><span class="nattext">JPN</span></td>
+<td>JPN 56</td>
+<td>YRed</td>
+<td>BSYC</td>
+<td>Peter Gilmour</td>
+<td>Yasuhiro  Yaji</td>
+<td>Sam Gilmour</td>
+<td>&nbsp;</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 831</td>
+<td>Jerboa</td>
+<td>Royal Torbay YC</td>
+<td>Gavia Wilkinson-Cox</td>
+<td>Mark  Hart</td>
+<td>Jake Hardman</td>
+<td>Benedict Brown</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="DEN" src="http://www.sailwave.com/flags/small/DEN.jpg"><br><span class="nattext">DEN</span></td>
+<td>DEN 423</td>
+<td>Deja vu ver. 2,0</td>
+<td>Hornbaek</td>
+<td>Bo sejr Johansen</td>
+<td>Theis  Palm</td>
+<td>Lars Hendriksen</td>
+<td>&nbsp;</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 201</td>
+<td>Jaguar Sailing Team</td>
+<td>Yacht Club de Cannes</td>
+<td>Martin Byrne</td>
+<td>Adam  Winkelmann</td>
+<td>John Simms</td>
+<td>&nbsp;</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 402</td>
+<td>Meteor</td>
+<td>Royal Forth YC</td>
+<td>Pete Cooke</td>
+<td>Torvar  Mirsky</td>
+<td>Pete Nicholas</td>
+<td>Harry Durcan</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 833</td>
+<td>Louise Racing</td>
+<td>Royal Yacht Squadron</td>
+<td>Grant Gordon</td>
+<td>Luke  Patience</td>
+<td>James Taylor</td>
+<td>Faye Chatterton</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="SUI" src="http://www.sailwave.com/flags/small/SUI.jpg"><br><span class="nattext">SUI</span></td>
+<td>SUI 313</td>
+<td>Free</td>
+<td>SNST, BYC</td>
+<td>Dirk Oldenburg</td>
+<td>Ian  Ainslie</td>
+<td>Dominik Zycki</td>
+<td>&nbsp;</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 225</td>
+<td>Phantom</td>
+<td>Royal St George YC</td>
+<td>Neil Hegarty</td>
+<td>Peter  Bowring</td>
+<td>David Williams</td>
+<td>&nbsp;</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="ESP" src="http://www.sailwave.com/flags/small/ESP.jpg"><br><span class="nattext">ESP</span></td>
+<td>ESP 9</td>
+<td>Dr. Chacártegui</td>
+<td>Club Nautico Arenal</td>
+<td>Javier Chacártegui</td>
+<td>Leonardo Armas</td>
+<td>Ian Walker</td>
+<td>Javier Vilarino</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>AUS 211</td>
+<td>French Connection</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Grant Alderson</td>
+<td>Emma  Shand</td>
+<td>Mike Hart</td>
+<td>Sally Hart</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GER" src="http://www.sailwave.com/flags/small/GER.jpg"><br><span class="nattext">GER</span></td>
+<td>GER 1075</td>
+<td>Grace</td>
+<td>NRV</td>
+<td>Hannes Hollaender</td>
+<td>Arne  Hubregtse</td>
+<td>Johannes Berg</td>
+<td>&nbsp;</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 211</td>
+<td>Little Fella</td>
+<td>Kinsale YC</td>
+<td>Cameron Good</td>
+<td>Henry  Kingston</td>
+<td>Sam Hunt</td>
+<td>&nbsp;</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 777</td>
+<td>Furious</td>
+<td>Cowes Corinthian YC</td>
+<td>Owen Pay</td>
+<td>Jonathan  Mortimer</td>
+<td>Dave Ross</td>
+<td>&nbsp;</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="POR" src="http://www.sailwave.com/flags/small/POR.jpg"><br><span class="nattext">POR</span></td>
+<td>POR 34</td>
+<td>WS 1637</td>
+<td>Clube Naval de Cascais</td>
+<td>Vasco Empis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="NED" src="http://www.sailwave.com/flags/small/NED.jpg"><br><span class="nattext">NED</span></td>
+<td>NED 352</td>
+<td>Hestia</td>
+<td>Royal Muiden YC</td>
+<td>Frank Van Beuningen</td>
+<td>Dries  van der Laan</td>
+<td>Arno Twigt</td>
+<td>&nbsp;</td>
+<td>23</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 161</td>
+<td>Sir Ossis of the River</td>
+<td>Royal Irish YC</td>
+<td>Denis Bergin</td>
+<td>Denis Joseph  Bergin</td>
+<td>Rory Byrne</td>
+<td>&nbsp;</td>
+<td>24</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 832</td>
+<td>Storich</td>
+<td>Royal Motor YC</td>
+<td>David Tabb</td>
+<td>John  Maddocks</td>
+<td>Oliver Spensley-Corfield</td>
+<td>&nbsp;</td>
+<td>25</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 395</td>
+<td>Ar Prim</td>
+<td>SRD YC</td>
+<td>Cyrille Vernes</td>
+<td>Loic Le Garrec</td>
+<td>Thomas Bacchini</td>
+<td>&nbsp;</td>
+<td>26</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 410</td>
+<td>sprindrift</td>
+<td>SRD YC</td>
+<td>Renaud Acker</td>
+<td>Jean Francois Legoff</td>
+<td>Tanguy Trellu</td>
+<td>&nbsp;</td>
+<td>27</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 702</td>
+<td>Moonshine</td>
+<td>Glandore Harbour YC</td>
+<td>Jamie Frame</td>
+<td>Tim  Forde</td>
+<td>Austin McKenna</td>
+<td>&nbsp;</td>
+<td>28</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 219</td>
+<td>TBD</td>
+<td>Kinsale YC</td>
+<td>James Matthews</td>
+<td>David  Good</td>
+<td>Fergal O'Hanlon</td>
+<td>&nbsp;</td>
+<td>29</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 731</td>
+<td>Kestra</td>
+<td>Royal Forth YC</td>
+<td>Richard Leask</td>
+<td>Donald  Milne</td>
+<td>Nigel Cole</td>
+<td>&nbsp;</td>
+<td>30</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 418</td>
+<td>Eizh</td>
+<td>SRD YC</td>
+<td>Rene Bideau</td>
+<td>Sterenn Bideau</td>
+<td>Matthieu Bideau</td>
+<td>&nbsp;</td>
+<td>31</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 213</td>
+<td>Whisper</td>
+<td>Kinsale YC</td>
+<td>Brian Goggin</td>
+<td>Daniel  Murphy</td>
+<td>Sean Murphy</td>
+<td>&nbsp;</td>
+<td>32</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 181</td>
+<td>Ghost</td>
+<td>Kinsale YC</td>
+<td>Colm Dunne</td>
+<td>Colm  Daly</td>
+<td>Daniel McCloskey</td>
+<td>&nbsp;</td>
+<td>33</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 753</td>
+<td>Fit Chick</td>
+<td>Medway YC</td>
+<td>Jono Brown</td>
+<td>Chris  Grosscurth</td>
+<td>Andrew Norden</td>
+<td>&nbsp;</td>
+<td>34</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 401</td>
+<td>Grinta</td>
+<td>SRD YC</td>
+<td>Herve Chauvin</td>
+<td>Olivier Gaches</td>
+<td>Laurent Beaurin</td>
+<td>&nbsp;</td>
+<td>35</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 180</td>
+<td>Serafina</td>
+<td>Royal St George YC</td>
+<td>Ronan  Murphy</td>
+<td>Harvey Matthews</td>
+<td>Peter O'Reilly</td>
+<td>&nbsp;</td>
+<td>36</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="BEL" src="http://www.sailwave.com/flags/small/BEL.jpg"><br><span class="nattext">BEL</span></td>
+<td>BEL 83</td>
+<td>Cogito</td>
+<td>RNSYC</td>
+<td>Bert Janssen</td>
+<td>Patrick  De Gryse</td>
+<td>Cyrile De Gryse</td>
+<td>&nbsp;</td>
+<td>37</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>SWE 407</td>
+<td>Wild Iris</td>
+<td>Glandore Harbour YC</td>
+<td>Iain Woolward</td>
+<td>Eolann  Miles</td>
+<td>Lee Miles</td>
+<td>&nbsp;</td>
+<td>38</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 110</td>
+<td>Aphrodite</td>
+<td>Glandore Harbour YC</td>
+<td>John Wyles</td>
+<td>Killian  Murphy</td>
+<td>Tiarnan Brown</td>
+<td>&nbsp;</td>
+<td>39</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="AUS" src="http://www.sailwave.com/flags/small/AUS.jpg"><br><span class="nattext">AUS</span></td>
+<td>GBR 8</td>
+<td>True Story</td>
+<td>Royal Freshwater Bay YC</td>
+<td>Ian Malley</td>
+<td>Gerard  Mcgann</td>
+<td>Sandy Anderson</td>
+<td>Tanit Cabau</td>
+<td>40</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 610</td>
+<td>Rackham</td>
+<td>Chew Valley SC</td>
+<td>Mark Dicker</td>
+<td>James  Campbell</td>
+<td>Ben Simpson</td>
+<td>&nbsp;</td>
+<td>41</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 227</td>
+<td>Leia</td>
+<td>Glandore Harbour YC</td>
+<td>Rui Ferreira</td>
+<td>Charlie  Bolger</td>
+<td>Conor O'Beirne</td>
+<td>&nbsp;</td>
+<td>42</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 768</td>
+<td>Glaurung</td>
+<td>Cowes Corinthian YC</td>
+<td>Andrew Millband</td>
+<td>Rob  Goddard</td>
+<td>Tony Hastings</td>
+<td>&nbsp;</td>
+<td>43</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 188</td>
+<td>Grey Hare</td>
+<td>Kinsale YC</td>
+<td>Shawn Kingston</td>
+<td>Matt Beecher</td>
+<td>Tony Kingston</td>
+<td>&nbsp;</td>
+<td>44</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 145</td>
+<td>Jee</td>
+<td>Glandore Harbour YC</td>
+<td>Diarmuid O Donovan</td>
+<td>Harry  Dineen</td>
+<td>Ava Scarlett</td>
+<td>Fionn Brennan</td>
+<td>45</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 159</td>
+<td>Zu</td>
+<td>Glandore Harbour YC</td>
+<td>Vincent Tubb</td>
+<td>Ben Perez</td>
+<td>Frances Lynch</td>
+<td>Max Tubb</td>
+<td>46</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 695</td>
+<td>Magic</td>
+<td>Glandore Harbour YC</td>
+<td>Warren Brown</td>
+<td>Ruairi  Brown</td>
+<td>Kevin Hayes</td>
+<td>Mia Scarlett</td>
+<td>47</td>
+<td>47.0</td>
+</tr>
+<tr class="even racerow">
+<td>48</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="FRA" src="http://www.sailwave.com/flags/small/FRA.jpg"><br><span class="nattext">FRA</span></td>
+<td>FRA 334</td>
+<td>Avel Dro</td>
+<td>SRD YC</td>
+<td>Virginie Prost</td>
+<td>Francois Prost</td>
+<td>Tanguy Ravach</td>
+<td>&nbsp;</td>
+<td>48</td>
+<td>48.0</td>
+</tr>
+<tr class="odd racerow">
+<td>49</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 195</td>
+<td>D-cision</td>
+<td>Royal St George YC</td>
+<td>Tim Pearson</td>
+<td>Joey  Mason</td>
+<td>Conor Grimley</td>
+<td>Declan Hayes</td>
+<td>49</td>
+<td>49.0</td>
+</tr>
+<tr class="even racerow">
+<td>50</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 767</td>
+<td>Firefly</td>
+<td>BOSHAM SC</td>
+<td>Stewart Reed</td>
+<td>Richard Glen</td>
+<td>Lottie Johns</td>
+<td>&nbsp;</td>
+<td>50</td>
+<td>50.0</td>
+</tr>
+<tr class="odd racerow">
+<td>51</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 230</td>
+<td>Resilience</td>
+<td>Kinsale YC</td>
+<td>Ciaran Fitzgerald</td>
+<td>Sinead Crowley</td>
+<td>Clive O'Shea</td>
+<td>John O'Connor</td>
+<td>51</td>
+<td>51.0</td>
+</tr>
+<tr class="even racerow">
+<td>52</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 157</td>
+<td>Tenacious</td>
+<td>Kinsale YC</td>
+<td>Anthony O'Neill</td>
+<td>Arthur  Mehigan</td>
+<td>Eoghan O'Neill</td>
+<td>&nbsp;</td>
+<td>52</td>
+<td>52.0</td>
+</tr>
+<tr class="odd racerow">
+<td>53</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 22</td>
+<td>Missfire</td>
+<td>Glandore Harbour YC</td>
+<td>Peter Hayes</td>
+<td>Michelle  Hayes</td>
+<td>Jess Tubb</td>
+<td>&nbsp;</td>
+<td>53</td>
+<td>53.0</td>
+</tr>
+<tr class="even racerow">
+<td>54</td>
+<td>Corinthian</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>IRL 221</td>
+<td>Leah</td>
+<td>Glandore Harbour YC</td>
+<td>Mark Barrett</td>
+<td>Joseph  Barrett</td>
+<td>Emma Barrett</td>
+<td>&nbsp;</td>
+<td>54</td>
+<td>54.0</td>
+</tr>
+<tr class="odd racerow">
+<td>55</td>
+<td>&nbsp;</td>
+<td><img class="natflag" title="GBR" src="http://www.sailwave.com/flags/small/GBR.jpg"><br><span class="nattext">GBR</span></td>
+<td>GBR 829</td>
+<td>Electra Superglide</td>
+<td>Royal Thames YC</td>
+<td>Cian O'Carroll</td>
+<td>Cressida Robson</td>
+<td>Eoin K</td>
+<td>&nbsp;</td>
+<td>55</td>
+<td>55.0</td>
+</tr>
+</tbody>
+</table>
+<!-- Code commented out - Dragon Gold Cup
+<p class="hardleft"><a href="https://"></a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.33.00<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+gg
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+End of commented code -->
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for Dragon Gold Cup 2024 at Kinsale Yacht Club 2024</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+<style>
+.auto-style1 {
+        text-align: center;
+}
+
+</style>
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+
+<tr>
+<td width="100%">
+<img style="display:block; height:125px; float: centre;" src=" https://www.kyc.ie/wp-content/uploads/2024/09/long_logo.jpg" alt="event burgee" >
+</td>
+
+</tr>
+
+</tbody>
+</table>
+
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+
+
+</tbody>
+</table>
+<div style="clear:both;"></div>
+
+
+

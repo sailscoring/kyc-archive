@@ -1,0 +1,1436 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for Sovereigns Cup 2021 - White Fleet at Kinsale Yacht Club 2021</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=ScoredSeperatelyMatrix.js
+//  dependencies=
+//  description=Shows the result tables as a matrix if they have been scored separately.
+//  author=Colin Jenkins
+//  version=1.0
+//  date=2015-07-27
+//  url=http://op12no2.me
+//  email=op12no2@gmail.com
+//  twitter=@op12no2
+//
+//  Please note that this effect only works when more then one or more
+//  group (e.g. fleet) has been scored separately.  There may be some
+//  other limitations.  Footers and notes are removed.  Burgees are
+//  consolidated.
+//
+
+$.fn.exists = function () {
+    return this.length !== 0;
+}
+
+function showcodes () {
+  $('h3.codestitle').fadeIn('slow');
+  $('table.codestable').fadeIn('slow');
+}
+
+function showprizes () {
+  $('h3.prizestitle').show();
+  $('table.prizestable').show();
+}
+
+function showsummary (f) {
+  hideall();
+  $(d.sum[f].title).show();
+  $(d.sum[f].caption).show();
+  $(d.sum[f].table).fadeIn('slow');
+  showcodes()
+}
+
+function showrace (f,r) {
+  hideall();
+  showcodes()
+  $(d.sum[f].races[r].title).show();
+  $(d.sum[f].races[r].caption).show();
+  $(d.sum[f].races[r].table).fadeIn('slow');
+}
+
+function hideall () {
+  $('h3.prizestitle').hide();
+  $('table.prizestable').hide();
+  hideinit();
+}
+function hideinit () {
+  $('h3.codestitle').hide();
+  $('table.codestable').hide();
+  $('h3.summarytitle').hide();
+  $('div.summarycaption').hide();
+  $('table.summarytable').hide();
+  $('h3.racetitle').hide();
+  $('div.racecaption').hide();
+  $('table.racetable').hide();
+}
+
+$(function() {
+  $('img').removeClass('hardleft');
+  $('img').removeClass('hardright');
+  $('img.hardright').remove();
+  $('p.hardright').remove();
+  $('p.hardleft').remove();
+  $('div.contents').remove();
+  $('p.seriesnotes').remove();
+  $('p.racenotes').remove();
+
+  d = {};
+
+  d.sum = [];
+  $('h3.summarytitle').each(function(index) {
+    if (!d.sum[index])
+      d.sum[index] = {};
+    d.sum[index].title = this;
+    console.log($(d.sum[index].title).text());
+    if ($(this).attr('id'))
+      d.sum[index].id = $(this).attr('id').replace(/summary/gi,'');
+    else
+      d.sum[index].id = 'overall';
+    //console.log($(this).attr('id'));
+    //console.log(d.sum[index].id);
+    d.sum[index].caption = $(this).next();
+    d.sum[index].table   = $(this).next().next();
+    maxraces = 100; //hack $('h3.racetitle').size();
+    minr = 10000;
+    maxr = 0;
+    //console.log(maxraces);
+    d.sum[index].races = [];
+    for (var i=0; i<maxraces; i++) {
+      var r = i + 1;
+      var id = '#r' + r + d.sum[index].id;
+      //console.log(id);
+      if ($(id).exists()) {
+        if (r > maxr)
+          maxr = r;
+        if (r < minr)
+          minr = r;
+        d.sum[index].races[r] = {};
+        d.sum[index].races[r].raceno = r;
+        d.sum[index].races[r].title = $(id);
+        d.sum[index].races[r].caption = $(id).next();
+        d.sum[index].races[r].table = $(id).next().next();
+      }
+    }
+  });
+  $('a.racelink').each(function(index) {
+    $(this).parent().html($(this).text());
+  });
+
+  hideinit();
+
+  h = '<div style="margin: 40px auto 20px; auto;" id="dynamic"><table>';
+
+  for (var f=0; f<d.sum.length; f++) {
+    var fleet = d.sum[f];
+    var races = d.sum[f].races;
+    h += '<tr><td>' + $(fleet.title).text() + '</td>';
+    var linktitle = 'Overall';
+    h += '<td><a href="#" onclick="showsummary(' + f + ');">' + linktitle + '</a></td>';
+    for (var r=minr; r<=maxr; r++) {
+      var linktitle = $.trim(($(races[r].title).text().split('-'))[0]);
+      h += '<td>';
+      if (races[r])
+        h += '<a href="#" onclick="showrace(' + f + ',' + r + ');">' + linktitle + '</a>';
+      else
+        h += '&nbsp;';
+      h += '</td>';
+    }
+    h += '</tr>';
+  }
+
+  //h += '<tr><td><a href="#" onclick="showcodes();">Scoring codes</a></td></tr>';
+  //h += '<tr><td><a href="#" onclick="showprizes();">Prizes</a></td></tr>';
+  h += '</table></div>';
+
+  $('h3.seriestitle').append(h);
+
+});
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+
+<div id="wrap">
+
+<img class="hardright" src="https://www.kyc.ie/wp-content/uploads/2021/06/Sovs_Banner_v1.png" alt="event burgee" />
+
+<h1>Sovereigns Cup 2021 - White Fleet</h1>
+<h2>Kinsale Yacht Club</h2>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 17:02 on June 26, 2021</h3>
+<h3 class="summarytitle" id="summarywhite_sails_1_echo">White Sails 1 Echo Fleet</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Rating system: NHC3, Entries: 11, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="boat" />
+<col class="notes" />
+<col class="rating" />
+<col class="club" />
+<col class="helmname" />
+<col class="newrating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>SailNo</th>
+<th>Boat Name</th>
+<th>Type</th>
+<th>Handicap</th>
+<th>Club</th>
+<th>Owner</th>
+<th>Next Race Handicap</th>
+<th><a class="racelink" href="#r1white_sails_1_echo">Race 1</a></th>
+<th><a class="racelink" href="#r2white_sails_1_echo">Race 2</a></th>
+<th><a class="racelink" href="#r3white_sails_1_echo">Race 3</a></th>
+<th><a class="racelink" href="#r4white_sails_1_echo">Race 4</a></th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1971</td>
+<td>Fiscala</td>
+<td>Jeanneau 49 sun odyssey</td>
+<td>1.040</td>
+<td>Kinsale YC</td>
+<td>Matthews, James</td>
+<td>1.060</td>
+<td>(8.0)</td>
+<td class="rank3">3.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>13.0</td>
+<td>5.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3707</td>
+<td>Capella of Kinsale</td>
+<td>Elan 37</td>
+<td>0.920</td>
+<td>Kinsale YC</td>
+<td>Vickers, Graham</td>
+<td>1.005</td>
+<td class="rank2">2.0</td>
+<td>5.0</td>
+<td class="rank2">2.0</td>
+<td>(7.0)</td>
+<td>16.0</td>
+<td>9.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>White Sails 1 Echo</td>
+<td>IRL15455</td>
+<td>Prince of tides</td>
+<td>Grand Soleil 37B</td>
+<td>1.000</td>
+<td>Royal Cork YC</td>
+<td>Caul, Frank</td>
+<td>1.035</td>
+<td class="rank1">1.0</td>
+<td>(9.0)</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>19.0</td>
+<td>10.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3706</td>
+<td>Hansemer</td>
+<td>Hanse 370</td>
+<td>0.930</td>
+<td>Kinsale YC</td>
+<td>Scannell, Anthony</td>
+<td>0.968</td>
+<td>7.0</td>
+<td class="rank1">1.0</td>
+<td class="rank3">3.0</td>
+<td>(8.0)</td>
+<td>19.0</td>
+<td>11.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4170</td>
+<td>Slack Alice</td>
+<td>GK Westerly 34</td>
+<td>0.990</td>
+<td>Waterford Harbour SC</td>
+<td>Shane Statham</td>
+<td>1.029</td>
+<td class="rank3">3.0</td>
+<td>6.0</td>
+<td>(8.0)</td>
+<td class="rank2">2.0</td>
+<td>19.0</td>
+<td>11.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1173</td>
+<td>Cirrus</td>
+<td>Elan</td>
+<td>0.930</td>
+<td>Kinsale YC</td>
+<td>Campbell, Gerard</td>
+<td>0.963</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>(7.0)</td>
+<td>5.0</td>
+<td>21.0</td>
+<td>14.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4297</td>
+<td>Valfreya</td>
+<td>Sigma 33</td>
+<td>0.930</td>
+<td>Kinsale YC</td>
+<td>Riome/Leonard, David/Mark</td>
+<td>0.932</td>
+<td>4.0</td>
+<td class="rank2">2.0</td>
+<td>9.0</td>
+<td>(10.0)</td>
+<td>25.0</td>
+<td>15.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3450</td>
+<td>Val Kriss</td>
+<td>Beneteau First 345</td>
+<td>0.935</td>
+<td>Kinsale YC</td>
+<td>Nigel Dann, Vincent Murphy</td>
+<td>0.946</td>
+<td>6.0</td>
+<td>(7.0)</td>
+<td>6.0</td>
+<td class="rank3">3.0</td>
+<td>22.0</td>
+<td>15.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1616</td>
+<td>Edelweiss</td>
+<td>Beneteau 423</td>
+<td>0.955</td>
+<td>Royal Irish YC</td>
+<td>Monaghan, Jim</td>
+<td>0.849</td>
+<td>(9.0)</td>
+<td>8.0</td>
+<td>4.0</td>
+<td>9.0</td>
+<td>30.0</td>
+<td>21.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>10th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1384</td>
+<td>Oddball</td>
+<td>Jeanneau Sun Odd 39i</td>
+<td>0.990</td>
+<td>Kinsale YC</td>
+<td>Donal Kavanagh</td>
+<td>0.831</td>
+<td>10.0</td>
+<td>10.0</td>
+<td>(12.0 RET)</td>
+<td>6.0</td>
+<td>38.0</td>
+<td>26.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>11th</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1613</td>
+<td>Nadie</td>
+<td>XC 45</td>
+<td>1.025</td>
+<td>Kinsale YC</td>
+<td>Mc Carthy, Stephen</td>
+<td>1.025</td>
+<td>(12.0 DNC)</td>
+<td>12.0 DNC</td>
+<td>12.0 DNC</td>
+<td>12.0 DNC</td>
+<td>48.0</td>
+<td>36.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1white_sails_1_echo">Race 1 - White Sails 1 Echo Fleet&nbsp;-&nbsp;23/06/2021</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="boat" />
+<col class="notes" />
+<col class="rating" />
+<col class="club" />
+<col class="helmname" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>SailNo</th>
+<th>Boat Name</th>
+<th>Type</th>
+<th>Handicap</th>
+<th>Club</th>
+<th>Owner</th>
+<th>Next Race Handicap</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>White Sails 1 Echo</td>
+<td>IRL15455</td>
+<td>Prince of tides</td>
+<td>Grand Soleil 37B</td>
+<td>1.000</td>
+<td>Royal Cork YC</td>
+<td>Caul, Frank</td>
+<td>1.071</td>
+<td>12:30:00</td>
+<td>14:40:25</td>
+<td>2:10:25</td>
+<td>2:10:25</td>
+<td>0:00:00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3707</td>
+<td>Capella of Kinsale</td>
+<td>Elan 37</td>
+<td>0.920</td>
+<td>Kinsale YC</td>
+<td>Vickers, Graham</td>
+<td>0.970</td>
+<td>12:30:00</td>
+<td>14:55:23</td>
+<td>2:25:23</td>
+<td>2:13:45</td>
+<td>0:03:38</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4170</td>
+<td>Slack Alice</td>
+<td>GK Westerly 34</td>
+<td>0.990</td>
+<td>Waterford Harbour SC</td>
+<td>Shane Statham</td>
+<td>1.036</td>
+<td>12:30:00</td>
+<td>14:46:42</td>
+<td>2:16:42</td>
+<td>2:15:20</td>
+<td>0:04:58</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4297</td>
+<td>Valfreya</td>
+<td>Sigma 33</td>
+<td>0.930</td>
+<td>Kinsale YC</td>
+<td>Riome/Leonard, David/Mark</td>
+<td>0.972</td>
+<td>12:30:00</td>
+<td>14:55:56</td>
+<td>2:25:56</td>
+<td>2:15:43</td>
+<td>0:05:42</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1173</td>
+<td>Cirrus</td>
+<td>Elan</td>
+<td>0.930</td>
+<td>Kinsale YC</td>
+<td>Campbell, Gerard</td>
+<td>0.959</td>
+<td>12:30:00</td>
+<td>14:58:57</td>
+<td>2:28:57</td>
+<td>2:18:31</td>
+<td>0:08:43</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3450</td>
+<td>Val Kriss</td>
+<td>Beneteau First 345</td>
+<td>0.935</td>
+<td>Kinsale YC</td>
+<td>Nigel Dann, Vincent Murphy</td>
+<td>0.955</td>
+<td>12:30:00</td>
+<td>15:00:30</td>
+<td>2:30:30</td>
+<td>2:20:43</td>
+<td>0:11:01</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3706</td>
+<td>Hansemer</td>
+<td>Hanse 370</td>
+<td>0.930</td>
+<td>Kinsale YC</td>
+<td>Scannell, Anthony</td>
+<td>0.929</td>
+<td>12:30:00</td>
+<td>15:07:00</td>
+<td>2:37:00</td>
+<td>2:26:01</td>
+<td>0:16:46</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1971</td>
+<td>Fiscala</td>
+<td>Jeanneau 49 sun odyssey</td>
+<td>1.040</td>
+<td>Kinsale YC</td>
+<td>Matthews, James</td>
+<td>0.962</td>
+<td>12:30:00</td>
+<td>15:10:16</td>
+<td>2:40:16</td>
+<td>2:46:41</td>
+<td>0:34:52</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1616</td>
+<td>Edelweiss</td>
+<td>Beneteau 423</td>
+<td>0.955</td>
+<td>Royal Irish YC</td>
+<td>Monaghan, Jim</td>
+<td>0.872</td>
+<td>12:30:00</td>
+<td>15:28:24</td>
+<td>2:58:24</td>
+<td>2:50:22</td>
+<td>0:41:50</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1384</td>
+<td>Oddball</td>
+<td>Jeanneau Sun Odd 39i</td>
+<td>0.990</td>
+<td>Kinsale YC</td>
+<td>Donal Kavanagh</td>
+<td>0.893</td>
+<td>12:30:00</td>
+<td>15:25:54</td>
+<td>2:55:54</td>
+<td>2:54:08</td>
+<td>0:44:10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1613</td>
+<td>Nadie</td>
+<td>XC 45</td>
+<td>1.025</td>
+<td>Kinsale YC</td>
+<td>Mc Carthy, Stephen</td>
+<td>1.025</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2white_sails_1_echo">Race 2 - White Sails 1 Echo Fleet&nbsp;-&nbsp;24/06/2021</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="boat" />
+<col class="notes" />
+<col class="rating" />
+<col class="club" />
+<col class="helmname" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>SailNo</th>
+<th>Boat Name</th>
+<th>Type</th>
+<th>Handicap</th>
+<th>Club</th>
+<th>Owner</th>
+<th>Next Race Handicap</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3706</td>
+<td>Hansemer</td>
+<td>Hanse 370</td>
+<td>0.929</td>
+<td>Kinsale YC</td>
+<td>Scannell, Anthony</td>
+<td>0.967</td>
+<td>12:30:00</td>
+<td>15:41:28</td>
+<td>3:11:28</td>
+<td>2:57:52</td>
+<td>0:00:00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4297</td>
+<td>Valfreya</td>
+<td>Sigma 33</td>
+<td>0.972</td>
+<td>Kinsale YC</td>
+<td>Riome/Leonard, David/Mark</td>
+<td>1.002</td>
+<td>12:30:00</td>
+<td>15:35:51</td>
+<td>3:05:51</td>
+<td>3:00:39</td>
+<td>0:02:51</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1971</td>
+<td>Fiscala</td>
+<td>Jeanneau 49 sun odyssey</td>
+<td>0.962</td>
+<td>Kinsale YC</td>
+<td>Matthews, James</td>
+<td>0.984</td>
+<td>12:30:00</td>
+<td>15:40:15</td>
+<td>3:10:15</td>
+<td>3:03:01</td>
+<td>0:05:21</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1173</td>
+<td>Cirrus</td>
+<td>Elan</td>
+<td>0.959</td>
+<td>Kinsale YC</td>
+<td>Campbell, Gerard</td>
+<td>0.971</td>
+<td>12:30:00</td>
+<td>15:44:16</td>
+<td>3:14:16</td>
+<td>3:06:18</td>
+<td>0:08:47</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3707</td>
+<td>Capella of Kinsale</td>
+<td>Elan 37</td>
+<td>0.970</td>
+<td>Kinsale YC</td>
+<td>Vickers, Graham</td>
+<td>0.979</td>
+<td>12:30:00</td>
+<td>15:42:52</td>
+<td>3:12:52</td>
+<td>3:07:05</td>
+<td>0:09:30</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4170</td>
+<td>Slack Alice</td>
+<td>GK Westerly 34</td>
+<td>1.036</td>
+<td>Waterford Harbour SC</td>
+<td>Shane Statham</td>
+<td>1.035</td>
+<td>12:30:00</td>
+<td>15:33:46</td>
+<td>3:03:46</td>
+<td>3:10:23</td>
+<td>0:12:05</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3450</td>
+<td>Val Kriss</td>
+<td>Beneteau First 345</td>
+<td>0.955</td>
+<td>Kinsale YC</td>
+<td>Nigel Dann, Vincent Murphy</td>
+<td>0.948</td>
+<td>12:30:00</td>
+<td>15:51:22</td>
+<td>3:21:22</td>
+<td>3:12:18</td>
+<td>0:15:07</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1616</td>
+<td>Edelweiss</td>
+<td>Beneteau 423</td>
+<td>0.872</td>
+<td>Royal Irish YC</td>
+<td>Monaghan, Jim</td>
+<td>0.864</td>
+<td>12:30:00</td>
+<td>16:11:22</td>
+<td>3:41:22</td>
+<td>3:13:02</td>
+<td>0:17:23</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>White Sails 1 Echo</td>
+<td>IRL15455</td>
+<td>Prince of tides</td>
+<td>Grand Soleil 37B</td>
+<td>1.071</td>
+<td>Royal Cork YC</td>
+<td>Caul, Frank</td>
+<td>1.037</td>
+<td>12:30:00</td>
+<td>15:37:21</td>
+<td>3:07:21</td>
+<td>3:20:39</td>
+<td>0:21:16</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1384</td>
+<td>Oddball</td>
+<td>Jeanneau Sun Odd 39i</td>
+<td>0.893</td>
+<td>Kinsale YC</td>
+<td>Donal Kavanagh</td>
+<td>0.831</td>
+<td>12:30:00</td>
+<td>16:30:27</td>
+<td>4:00:27</td>
+<td>3:34:43</td>
+<td>0:41:16</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1613</td>
+<td>Nadie</td>
+<td>XC 45</td>
+<td>1.025</td>
+<td>Kinsale YC</td>
+<td>Mc Carthy, Stephen</td>
+<td>1.025</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3white_sails_1_echo">Race 3 - White Sails 1 Echo Fleet&nbsp;-&nbsp;25/06/2021</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="boat" />
+<col class="notes" />
+<col class="rating" />
+<col class="club" />
+<col class="helmname" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>SailNo</th>
+<th>Boat Name</th>
+<th>Type</th>
+<th>Handicap</th>
+<th>Club</th>
+<th>Owner</th>
+<th>Next Race Handicap</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1971</td>
+<td>Fiscala</td>
+<td>Jeanneau 49 sun odyssey</td>
+<td>0.984</td>
+<td>Kinsale YC</td>
+<td>Matthews, James</td>
+<td>1.033</td>
+<td>12:30:00</td>
+<td>15:25:30</td>
+<td>2:55:30</td>
+<td>2:52:42</td>
+<td>0:00:00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3707</td>
+<td>Capella of Kinsale</td>
+<td>Elan 37</td>
+<td>0.979</td>
+<td>Kinsale YC</td>
+<td>Vickers, Graham</td>
+<td>1.010</td>
+<td>12:30:00</td>
+<td>15:31:29</td>
+<td>3:01:29</td>
+<td>2:57:40</td>
+<td>0:05:05</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3706</td>
+<td>Hansemer</td>
+<td>Hanse 370</td>
+<td>0.967</td>
+<td>Kinsale YC</td>
+<td>Scannell, Anthony</td>
+<td>0.978</td>
+<td>12:30:00</td>
+<td>15:39:36</td>
+<td>3:09:36</td>
+<td>3:03:21</td>
+<td>0:11:01</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1616</td>
+<td>Edelweiss</td>
+<td>Beneteau 423</td>
+<td>0.864</td>
+<td>Royal Irish YC</td>
+<td>Monaghan, Jim</td>
+<td>0.870</td>
+<td>12:30:00</td>
+<td>16:04:01</td>
+<td>3:34:01</td>
+<td>3:04:55</td>
+<td>0:14:08</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>White Sails 1 Echo</td>
+<td>IRL15455</td>
+<td>Prince of tides</td>
+<td>Grand Soleil 37B</td>
+<td>1.037</td>
+<td>Royal Cork YC</td>
+<td>Caul, Frank</td>
+<td>1.030</td>
+<td>12:30:00</td>
+<td>15:32:17</td>
+<td>3:02:17</td>
+<td>3:09:02</td>
+<td>0:15:45</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3450</td>
+<td>Val Kriss</td>
+<td>Beneteau First 345</td>
+<td>0.948</td>
+<td>Kinsale YC</td>
+<td>Nigel Dann, Vincent Murphy</td>
+<td>0.939</td>
+<td>12:30:00</td>
+<td>15:50:13</td>
+<td>3:20:13</td>
+<td>3:09:48</td>
+<td>0:18:03</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1173</td>
+<td>Cirrus</td>
+<td>Elan</td>
+<td>0.971</td>
+<td>Kinsale YC</td>
+<td>Campbell, Gerard</td>
+<td>0.960</td>
+<td>12:30:00</td>
+<td>15:46:12</td>
+<td>3:16:12</td>
+<td>3:10:31</td>
+<td>0:18:21</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4170</td>
+<td>Slack Alice</td>
+<td>GK Westerly 34</td>
+<td>1.035</td>
+<td>Waterford Harbour SC</td>
+<td>Shane Statham</td>
+<td>1.008</td>
+<td>12:30:00</td>
+<td>15:38:52</td>
+<td>3:08:52</td>
+<td>3:15:29</td>
+<td>0:22:01</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4297</td>
+<td>Valfreya</td>
+<td>Sigma 33</td>
+<td>1.002</td>
+<td>Kinsale YC</td>
+<td>Riome/Leonard, David/Mark</td>
+<td>0.959</td>
+<td>12:30:00</td>
+<td>15:50:59</td>
+<td>3:20:59</td>
+<td>3:21:23</td>
+<td>0:28:38</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1384</td>
+<td>Oddball</td>
+<td>Jeanneau Sun Odd 39i</td>
+<td>0.831</td>
+<td>Kinsale YC</td>
+<td>Donal Kavanagh</td>
+<td>0.831</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>10</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1613</td>
+<td>Nadie</td>
+<td>XC 45</td>
+<td>1.025</td>
+<td>Kinsale YC</td>
+<td>Mc Carthy, Stephen</td>
+<td>1.025</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4white_sails_1_echo">Race 4 - White Sails 1 Echo Fleet&nbsp;-&nbsp;26/06/2021</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="boat" />
+<col class="notes" />
+<col class="rating" />
+<col class="club" />
+<col class="helmname" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>SailNo</th>
+<th>Boat Name</th>
+<th>Type</th>
+<th>Handicap</th>
+<th>Club</th>
+<th>Owner</th>
+<th>Next Race Handicap</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1971</td>
+<td>Fiscala</td>
+<td>Jeanneau 49 sun odyssey</td>
+<td>1.033</td>
+<td>Kinsale YC</td>
+<td>Matthews, James</td>
+<td>1.060</td>
+<td>12:30:00</td>
+<td>14:58:28</td>
+<td>2:28:28</td>
+<td>2:33:22</td>
+<td>0:00:00</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4170</td>
+<td>Slack Alice</td>
+<td>GK Westerly 34</td>
+<td>1.008</td>
+<td>Waterford Harbour SC</td>
+<td>Shane Statham</td>
+<td>1.029</td>
+<td>12:30:00</td>
+<td>15:03:34</td>
+<td>2:33:34</td>
+<td>2:34:48</td>
+<td>0:01:25</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3450</td>
+<td>Val Kriss</td>
+<td>Beneteau First 345</td>
+<td>0.939</td>
+<td>Kinsale YC</td>
+<td>Nigel Dann, Vincent Murphy</td>
+<td>0.946</td>
+<td>12:30:00</td>
+<td>15:18:18</td>
+<td>2:48:18</td>
+<td>2:38:02</td>
+<td>0:04:58</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>White Sails 1 Echo</td>
+<td>IRL15455</td>
+<td>Prince of tides</td>
+<td>Grand Soleil 37B</td>
+<td>1.030</td>
+<td>Royal Cork YC</td>
+<td>Caul, Frank</td>
+<td>1.035</td>
+<td>12:30:00</td>
+<td>15:04:08</td>
+<td>2:34:08</td>
+<td>2:38:45</td>
+<td>0:05:14</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1173</td>
+<td>Cirrus</td>
+<td>Elan</td>
+<td>0.960</td>
+<td>Kinsale YC</td>
+<td>Campbell, Gerard</td>
+<td>0.963</td>
+<td>12:30:00</td>
+<td>15:16:03</td>
+<td>2:46:03</td>
+<td>2:39:24</td>
+<td>0:06:18</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1384</td>
+<td>Oddball</td>
+<td>Jeanneau Sun Odd 39i</td>
+<td>0.831</td>
+<td>Kinsale YC</td>
+<td>Donal Kavanagh</td>
+<td>0.831</td>
+<td>12:30:00</td>
+<td>15:42:48</td>
+<td>3:12:48</td>
+<td>2:40:13</td>
+<td>0:08:15</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3707</td>
+<td>Capella of Kinsale</td>
+<td>Elan 37</td>
+<td>1.010</td>
+<td>Kinsale YC</td>
+<td>Vickers, Graham</td>
+<td>1.005</td>
+<td>12:30:00</td>
+<td>15:09:57</td>
+<td>2:39:57</td>
+<td>2:41:33</td>
+<td>0:08:06</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>White Sails 1 Echo</td>
+<td>IRL3706</td>
+<td>Hansemer</td>
+<td>Hanse 370</td>
+<td>0.978</td>
+<td>Kinsale YC</td>
+<td>Scannell, Anthony</td>
+<td>0.968</td>
+<td>12:30:00</td>
+<td>15:16:30</td>
+<td>2:46:30</td>
+<td>2:42:50</td>
+<td>0:09:41</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1616</td>
+<td>Edelweiss</td>
+<td>Beneteau 423</td>
+<td>0.870</td>
+<td>Royal Irish YC</td>
+<td>Monaghan, Jim</td>
+<td>0.849</td>
+<td>12:30:00</td>
+<td>15:41:51</td>
+<td>3:11:51</td>
+<td>2:46:55</td>
+<td>0:15:34</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>White Sails 1 Echo</td>
+<td>IRL4297</td>
+<td>Valfreya</td>
+<td>Sigma 33</td>
+<td>0.959</td>
+<td>Kinsale YC</td>
+<td>Riome/Leonard, David/Mark</td>
+<td>0.932</td>
+<td>12:30:00</td>
+<td>15:25:16</td>
+<td>2:55:16</td>
+<td>2:48:05</td>
+<td>0:15:21</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>White Sails 1 Echo</td>
+<td>IRL1613</td>
+<td>Nadie</td>
+<td>XC 45</td>
+<td>1.025</td>
+<td>Kinsale YC</td>
+<td>Mc Carthy, Stephen</td>
+<td>1.025</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="http://www.sovereignscup.com">www.sovereignscup.com</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.29.0<br /><a href="http://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

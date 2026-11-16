@@ -1,0 +1,1369 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for The Simply Blue Group Sovereigns Cup at Kinsale Yacht Club 2023</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img style="display:block; height:100px;"  src="https://www.kyc.ie/wp-content/uploads/2022/09/Sovereigns-Cup-2023-Colour.png "height=100"" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>The Simply Blue Group Sovereigns Cup</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img style="display:block; height:100px;" src="https://www.kyc.ie/wp-content/uploads/2022/09/Simply-Blue.png "height=100"" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 15:56 on June 24, 2023</h3>
+<h3 class="summarytitle" id="summarycruisers_2_irc">Cruisers 2 IRC Class</h3>
+<div class="caption summarycaption">Sailed: 6, Discards: 1, To count: 5, Rating system: TCF, Entries: 8, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="16">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th><a class="racelink" href="#r1cruisers_2_irc">Race 1</a></th>
+<th><a class="racelink" href="#r2cruisers_2_irc">Race 2</a></th>
+<th><a class="racelink" href="#r3cruisers_2_irc">Race 3</a></th>
+<th><a class="racelink" href="#r4cruisers_2_irc">Race 4</a></th>
+<th><a class="racelink" href="#r5cruisers_2_irc">Race 5</a></th>
+<th><a class="racelink" href="#r6cruisers_2_irc">Race 6</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Cruisers 2 IRC</td>
+<td>Swuzzlebubble</td>
+<td>KZ3494</td>
+<td>Royal Cork YC</td>
+<td>James & David Dwyer</td>
+<td>0.960</td>
+<td class="rank1">(1.0)</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>Farr halftonner</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Cruisers 2 IRC</td>
+<td>X-Rated</td>
+<td>IRL7066</td>
+<td>Mayo S.C.</td>
+<td>John Gordon</td>
+<td>0.969</td>
+<td class="rank2">2.0</td>
+<td class="rank3">3.0</td>
+<td class="rank2">2.0</td>
+<td>(4.0)</td>
+<td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td>15.0</td>
+<td>11.0</td>
+<td>X-332</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Cruisers 2 IRC</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale YC</td>
+<td>Stephen Lysaght</td>
+<td>0.956</td>
+<td class="rank3">3.0</td>
+<td class="rank2">2.0</td>
+<td class="rank3">3.0</td>
+<td class="rank2">2.0</td>
+<td>(5.0)</td>
+<td class="rank3">3.0</td>
+<td>18.0</td>
+<td>13.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Cruisers 2 IRC</td>
+<td>Maximus</td>
+<td>IRL7495</td>
+<td>Howth YC</td>
+<td>Paddy Kyne</td>
+<td>0.925</td>
+<td>4.0</td>
+<td>4.0</td>
+<td>(8.0)</td>
+<td>5.0</td>
+<td class="rank3">3.0</td>
+<td>4.0</td>
+<td>28.0</td>
+<td>20.0</td>
+<td>X-302</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Cruisers 2 IRC</td>
+<td>Scenario Encore</td>
+<td>GBR242</td>
+<td>Royal Irish YC</td>
+<td>Fitton/Gould</td>
+<td>0.971</td>
+<td>(8.0)</td>
+<td>8.0</td>
+<td>4.0</td>
+<td class="rank3">3.0</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>34.0</td>
+<td>26.0</td>
+<td>Humphries 3/4 Tonner</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>Cruisers 2 IRC</td>
+<td>Bateleur 88</td>
+<td>IRL5693</td>
+<td>Royal Cork YC</td>
+<td>Pat Tanner</td>
+<td>0.968</td>
+<td>6.0</td>
+<td>(7.0)</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>4.0</td>
+<td>6.0</td>
+<td>35.0</td>
+<td>28.0</td>
+<td>Castro 3/4 ton</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>Cruisers 2 IRC</td>
+<td>No Notions</td>
+<td>IRL3801</td>
+<td>Kinsale YC</td>
+<td>O’Regan & O’Sullivan</td>
+<td>0.943</td>
+<td>(7.0)</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>39.0</td>
+<td>32.0</td>
+<td>J/80</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>Cruisers 2 IRC</td>
+<td>Elysium</td>
+<td>IRL3472</td>
+<td>TBSC</td>
+<td>Liam Lynch</td>
+<td>0.982</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>7.0</td>
+<td>8.0</td>
+<td>(9.0 DNC)</td>
+<td>9.0 DNC</td>
+<td>43.0</td>
+<td>34.0</td>
+<td>Beneteau First 34.7</td>
+</tr>
+</tbody>
+</table>
+<p class="seriesnotes">
+Race 1 Class 2 last boat finish time 13:13:35
+</p>
+<h3 class="racetitle" id="r1cruisers_2_irc">Race 1 - Cruisers 2 IRC Class&nbsp;-&nbsp;21/06/2023&nbsp;at&nbsp;12:08</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:08:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Cruisers 2 IRC</td>
+<td>Swuzzlebubble</td>
+<td>KZ3494</td>
+<td>Royal Cork YC</td>
+<td>James & David Dwyer</td>
+<td>0.960</td>
+<td>12:08:00</td>
+<td>13:05:26</td>
+<td>0:57:26</td>
+<td>0:55:08</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Farr halftonner</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Cruisers 2 IRC</td>
+<td>X-Rated</td>
+<td>IRL7066</td>
+<td>Mayo S.C.</td>
+<td>John Gordon</td>
+<td>0.969</td>
+<td>12:08:00</td>
+<td>13:05:49</td>
+<td>0:57:49</td>
+<td>0:56:01</td>
+<td>0:00:55</td>
+<td>2.0</td>
+<td>X-332</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Cruisers 2 IRC</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale YC</td>
+<td>Stephen Lysaght</td>
+<td>0.956</td>
+<td>12:08:00</td>
+<td>13:07:45</td>
+<td>0:59:45</td>
+<td>0:57:07</td>
+<td>0:02:05</td>
+<td>3.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Cruisers 2 IRC</td>
+<td>Maximus</td>
+<td>IRL7495</td>
+<td>Howth YC</td>
+<td>Paddy Kyne</td>
+<td>0.925</td>
+<td>12:08:00</td>
+<td>13:09:50</td>
+<td>1:01:50</td>
+<td>0:57:12</td>
+<td>0:02:14</td>
+<td>4.0</td>
+<td>X-302</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Cruisers 2 IRC</td>
+<td>Elysium</td>
+<td>IRL3472</td>
+<td>TBSC</td>
+<td>Liam Lynch</td>
+<td>0.982</td>
+<td>12:08:00</td>
+<td>13:07:29</td>
+<td>0:59:29</td>
+<td>0:58:25</td>
+<td>0:03:20</td>
+<td>5.0</td>
+<td>Beneteau First 34.7</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Cruisers 2 IRC</td>
+<td>Bateleur 88</td>
+<td>IRL5693</td>
+<td>Royal Cork YC</td>
+<td>Pat Tanner</td>
+<td>0.968</td>
+<td>12:08:00</td>
+<td>13:09:21</td>
+<td>1:01:21</td>
+<td>0:59:23</td>
+<td>0:04:23</td>
+<td>6.0</td>
+<td>Castro 3/4 ton</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Cruisers 2 IRC</td>
+<td>No Notions</td>
+<td>IRL3801</td>
+<td>Kinsale YC</td>
+<td>O’Regan & O’Sullivan</td>
+<td>0.943</td>
+<td>12:08:00</td>
+<td>13:11:11</td>
+<td>1:03:11</td>
+<td>0:59:35</td>
+<td>0:04:43</td>
+<td>7.0</td>
+<td>J/80</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Cruisers 2 IRC</td>
+<td>Scenario Encore</td>
+<td>GBR242</td>
+<td>Royal Irish YC</td>
+<td>Fitton/Gould</td>
+<td>0.971</td>
+<td>12:08:00</td>
+<td>13:11:00</td>
+<td>1:03:00</td>
+<td>1:01:10</td>
+<td>0:06:13</td>
+<td>8.0</td>
+<td>Humphries 3/4 Tonner</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2cruisers_2_irc">Race 2 - Cruisers 2 IRC Class&nbsp;-&nbsp;21/06/2023</h3>
+<p class="racenotes">
+Time of last finisher race 2 class 2     15:09:24
+</p>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 13:45:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Cruisers 2 IRC</td>
+<td>Swuzzlebubble</td>
+<td>KZ3494</td>
+<td>Royal Cork YC</td>
+<td>James & David Dwyer</td>
+<td>0.960</td>
+<td>13:45:00</td>
+<td>15:01:15</td>
+<td>1:16:15</td>
+<td>1:13:12</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Farr halftonner</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Cruisers 2 IRC</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale YC</td>
+<td>Stephen Lysaght</td>
+<td>0.956</td>
+<td>13:45:00</td>
+<td>15:02:48</td>
+<td>1:17:48</td>
+<td>1:14:23</td>
+<td>0:01:14</td>
+<td>2.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Cruisers 2 IRC</td>
+<td>X-Rated</td>
+<td>IRL7066</td>
+<td>Mayo S.C.</td>
+<td>John Gordon</td>
+<td>0.969</td>
+<td>13:45:00</td>
+<td>15:01:57</td>
+<td>1:16:57</td>
+<td>1:14:34</td>
+<td>0:01:24</td>
+<td>3.0</td>
+<td>X-332</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Cruisers 2 IRC</td>
+<td>Maximus</td>
+<td>IRL7495</td>
+<td>Howth YC</td>
+<td>Paddy Kyne</td>
+<td>0.925</td>
+<td>13:45:00</td>
+<td>15:07:21</td>
+<td>1:22:21</td>
+<td>1:16:10</td>
+<td>0:03:13</td>
+<td>4.0</td>
+<td>X-302</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Cruisers 2 IRC</td>
+<td>Elysium</td>
+<td>IRL3472</td>
+<td>TBSC</td>
+<td>Liam Lynch</td>
+<td>0.982</td>
+<td>13:45:00</td>
+<td>15:03:44</td>
+<td>1:18:44</td>
+<td>1:17:19</td>
+<td>0:04:11</td>
+<td>5.0</td>
+<td>Beneteau First 34.7</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Cruisers 2 IRC</td>
+<td>No Notions</td>
+<td>IRL3801</td>
+<td>Kinsale YC</td>
+<td>O’Regan & O’Sullivan</td>
+<td>0.943</td>
+<td>13:45:00</td>
+<td>15:07:06</td>
+<td>1:22:06</td>
+<td>1:17:25</td>
+<td>0:04:29</td>
+<td>6.0</td>
+<td>J/80</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Cruisers 2 IRC</td>
+<td>Bateleur 88</td>
+<td>IRL5693</td>
+<td>Royal Cork YC</td>
+<td>Pat Tanner</td>
+<td>0.968</td>
+<td>13:45:00</td>
+<td>15:06:15</td>
+<td>1:21:15</td>
+<td>1:18:39</td>
+<td>0:05:38</td>
+<td>7.0</td>
+<td>Castro 3/4 ton</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Cruisers 2 IRC</td>
+<td>Scenario Encore</td>
+<td>GBR242</td>
+<td>Royal Irish YC</td>
+<td>Fitton/Gould</td>
+<td>0.971</td>
+<td>13:45:00</td>
+<td>15:06:48</td>
+<td>1:21:48</td>
+<td>1:19:26</td>
+<td>0:06:25</td>
+<td>8.0</td>
+<td>Humphries 3/4 Tonner</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3cruisers_2_irc">Race 3 - Cruisers 2 IRC Class&nbsp;-&nbsp;22/06/2023</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:19:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Cruisers 2 IRC</td>
+<td>Swuzzlebubble</td>
+<td>KZ3494</td>
+<td>Royal Cork YC</td>
+<td>James & David Dwyer</td>
+<td>0.960</td>
+<td>12:19:00</td>
+<td>13:22:17</td>
+<td>1:03:17</td>
+<td>1:00:45</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Farr halftonner</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Cruisers 2 IRC</td>
+<td>X-Rated</td>
+<td>IRL7066</td>
+<td>Mayo S.C.</td>
+<td>John Gordon</td>
+<td>0.969</td>
+<td>12:19:00</td>
+<td>13:25:45</td>
+<td>1:06:45</td>
+<td>1:04:41</td>
+<td>0:04:03</td>
+<td>2.0</td>
+<td>X-332</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Cruisers 2 IRC</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale YC</td>
+<td>Stephen Lysaght</td>
+<td>0.956</td>
+<td>12:19:00</td>
+<td>13:26:43</td>
+<td>1:07:43</td>
+<td>1:04:44</td>
+<td>0:04:10</td>
+<td>3.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Cruisers 2 IRC</td>
+<td>Scenario Encore</td>
+<td>GBR242</td>
+<td>Royal Irish YC</td>
+<td>Fitton/Gould</td>
+<td>0.971</td>
+<td>12:19:00</td>
+<td>13:26:28</td>
+<td>1:07:28</td>
+<td>1:05:31</td>
+<td>0:04:54</td>
+<td>4.0</td>
+<td>Humphries 3/4 Tonner</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Cruisers 2 IRC</td>
+<td>No Notions</td>
+<td>IRL3801</td>
+<td>Kinsale YC</td>
+<td>O’Regan & O’Sullivan</td>
+<td>0.943</td>
+<td>12:19:00</td>
+<td>13:28:59</td>
+<td>1:09:59</td>
+<td>1:06:00</td>
+<td>0:05:34</td>
+<td>5.0</td>
+<td>J/80</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Cruisers 2 IRC</td>
+<td>Bateleur 88</td>
+<td>IRL5693</td>
+<td>Royal Cork YC</td>
+<td>Pat Tanner</td>
+<td>0.968</td>
+<td>12:19:00</td>
+<td>13:27:19</td>
+<td>1:08:19</td>
+<td>1:06:08</td>
+<td>0:05:33</td>
+<td>6.0</td>
+<td>Castro 3/4 ton</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Cruisers 2 IRC</td>
+<td>Elysium</td>
+<td>IRL3472</td>
+<td>TBSC</td>
+<td>Liam Lynch</td>
+<td>0.982</td>
+<td>12:19:00</td>
+<td>13:28:53</td>
+<td>1:09:53</td>
+<td>1:08:38</td>
+<td>0:08:01</td>
+<td>7.0</td>
+<td>Beneteau First 34.7</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Cruisers 2 IRC</td>
+<td>Maximus</td>
+<td>IRL7495</td>
+<td>Howth YC</td>
+<td>Paddy Kyne</td>
+<td>0.925</td>
+<td>12:19:00</td>
+<td>13:34:00</td>
+<td>1:15:00</td>
+<td>1:09:23</td>
+<td>0:09:19</td>
+<td>8.0</td>
+<td>X-302</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4cruisers_2_irc">Race 4 - Cruisers 2 IRC Class&nbsp;-&nbsp;22/06/2023</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 14:09:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Cruisers 2 IRC</td>
+<td>Swuzzlebubble</td>
+<td>KZ3494</td>
+<td>Royal Cork YC</td>
+<td>James & David Dwyer</td>
+<td>0.960</td>
+<td>14:09:00</td>
+<td>15:58:17</td>
+<td>1:49:17</td>
+<td>1:44:55</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Farr halftonner</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Cruisers 2 IRC</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale YC</td>
+<td>Stephen Lysaght</td>
+<td>0.956</td>
+<td>14:09:00</td>
+<td>16:04:58</td>
+<td>1:55:58</td>
+<td>1:50:52</td>
+<td>0:06:14</td>
+<td>2.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Cruisers 2 IRC</td>
+<td>Scenario Encore</td>
+<td>GBR242</td>
+<td>Royal Irish YC</td>
+<td>Fitton/Gould</td>
+<td>0.971</td>
+<td>14:09:00</td>
+<td>16:04:24</td>
+<td>1:55:24</td>
+<td>1:52:03</td>
+<td>0:07:21</td>
+<td>3.0</td>
+<td>Humphries 3/4 Tonner</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Cruisers 2 IRC</td>
+<td>X-Rated</td>
+<td>IRL7066</td>
+<td>Mayo S.C.</td>
+<td>John Gordon</td>
+<td>0.969</td>
+<td>14:09:00</td>
+<td>16:05:19</td>
+<td>1:56:19</td>
+<td>1:52:43</td>
+<td>0:08:03</td>
+<td>4.0</td>
+<td>X-332</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Cruisers 2 IRC</td>
+<td>Maximus</td>
+<td>IRL7495</td>
+<td>Howth YC</td>
+<td>Paddy Kyne</td>
+<td>0.925</td>
+<td>14:09:00</td>
+<td>16:13:34</td>
+<td>2:04:34</td>
+<td>1:55:13</td>
+<td>0:11:09</td>
+<td>5.0</td>
+<td>X-302</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Cruisers 2 IRC</td>
+<td>Bateleur 88</td>
+<td>IRL5693</td>
+<td>Royal Cork YC</td>
+<td>Pat Tanner</td>
+<td>0.968</td>
+<td>14:09:00</td>
+<td>16:08:36</td>
+<td>1:59:36</td>
+<td>1:55:46</td>
+<td>0:11:13</td>
+<td>6.0</td>
+<td>Castro 3/4 ton</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Cruisers 2 IRC</td>
+<td>No Notions</td>
+<td>IRL3801</td>
+<td>Kinsale YC</td>
+<td>O’Regan & O’Sullivan</td>
+<td>0.943</td>
+<td>14:09:00</td>
+<td>16:12:09</td>
+<td>2:03:09</td>
+<td>1:56:08</td>
+<td>0:11:54</td>
+<td>7.0</td>
+<td>J/80</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Cruisers 2 IRC</td>
+<td>Elysium</td>
+<td>IRL3472</td>
+<td>TBSC</td>
+<td>Liam Lynch</td>
+<td>0.982</td>
+<td>14:09:00</td>
+<td>16:08:33</td>
+<td>1:59:33</td>
+<td>1:57:24</td>
+<td>0:12:43</td>
+<td>8.0</td>
+<td>Beneteau First 34.7</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5cruisers_2_irc">Race 5 - Cruisers 2 IRC Class&nbsp;-&nbsp;24/06/2023</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:07:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Cruisers 2 IRC</td>
+<td>Swuzzlebubble</td>
+<td>KZ3494</td>
+<td>Royal Cork YC</td>
+<td>James & David Dwyer</td>
+<td>0.960</td>
+<td>12:07:00</td>
+<td>13:09:24</td>
+<td>1:02:24</td>
+<td>0:59:54</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Farr halftonner</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Cruisers 2 IRC</td>
+<td>X-Rated</td>
+<td>IRL7066</td>
+<td>Mayo S.C.</td>
+<td>John Gordon</td>
+<td>0.969</td>
+<td>12:07:00</td>
+<td>13:12:46</td>
+<td>1:05:46</td>
+<td>1:03:44</td>
+<td>0:03:57</td>
+<td>2.0</td>
+<td>X-332</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Cruisers 2 IRC</td>
+<td>Maximus</td>
+<td>IRL7495</td>
+<td>Howth YC</td>
+<td>Paddy Kyne</td>
+<td>0.925</td>
+<td>12:07:00</td>
+<td>13:16:23</td>
+<td>1:09:23</td>
+<td>1:04:11</td>
+<td>0:04:37</td>
+<td>3.0</td>
+<td>X-302</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Cruisers 2 IRC</td>
+<td>Bateleur 88</td>
+<td>IRL5693</td>
+<td>Royal Cork YC</td>
+<td>Pat Tanner</td>
+<td>0.968</td>
+<td>12:07:00</td>
+<td>13:13:20</td>
+<td>1:06:20</td>
+<td>1:04:13</td>
+<td>0:04:27</td>
+<td>4.0</td>
+<td>Castro 3/4 ton</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Cruisers 2 IRC</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale YC</td>
+<td>Stephen Lysaght</td>
+<td>0.956</td>
+<td>12:07:00</td>
+<td>13:15:01</td>
+<td>1:08:01</td>
+<td>1:05:01</td>
+<td>0:05:21</td>
+<td>5.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Cruisers 2 IRC</td>
+<td>Scenario Encore</td>
+<td>GBR242</td>
+<td>Royal Irish YC</td>
+<td>Fitton/Gould</td>
+<td>0.971</td>
+<td>12:07:00</td>
+<td>13:15:34</td>
+<td>1:08:34</td>
+<td>1:06:35</td>
+<td>0:06:52</td>
+<td>6.0</td>
+<td>Humphries 3/4 Tonner</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Cruisers 2 IRC</td>
+<td>No Notions</td>
+<td>IRL3801</td>
+<td>Kinsale YC</td>
+<td>O’Regan & O’Sullivan</td>
+<td>0.943</td>
+<td>12:07:00</td>
+<td>13:18:27</td>
+<td>1:11:27</td>
+<td>1:07:23</td>
+<td>0:07:56</td>
+<td>7.0</td>
+<td>J/80</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Cruisers 2 IRC</td>
+<td>Elysium</td>
+<td>IRL3472</td>
+<td>TBSC</td>
+<td>Liam Lynch</td>
+<td>0.982</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>Beneteau First 34.7</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r6cruisers_2_irc">Race 6 - Cruisers 2 IRC Class&nbsp;-&nbsp;24/06/2023</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 13:57:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Cruisers 2 IRC</td>
+<td>Swuzzlebubble</td>
+<td>KZ3494</td>
+<td>Royal Cork YC</td>
+<td>James & David Dwyer</td>
+<td>0.960</td>
+<td>13:57:00</td>
+<td>15:05:59</td>
+<td>1:08:59</td>
+<td>1:06:13</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Farr halftonner</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Cruisers 2 IRC</td>
+<td>X-Rated</td>
+<td>IRL7066</td>
+<td>Mayo S.C.</td>
+<td>John Gordon</td>
+<td>0.969</td>
+<td>13:57:00</td>
+<td>15:05:31</td>
+<td>1:08:31</td>
+<td>1:06:24</td>
+<td>0:00:10</td>
+<td>2.0</td>
+<td>X-332</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Cruisers 2 IRC</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale YC</td>
+<td>Stephen Lysaght</td>
+<td>0.956</td>
+<td>13:57:00</td>
+<td>15:08:00</td>
+<td>1:11:00</td>
+<td>1:07:53</td>
+<td>0:01:44</td>
+<td>3.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Cruisers 2 IRC</td>
+<td>Maximus</td>
+<td>IRL7495</td>
+<td>Howth YC</td>
+<td>Paddy Kyne</td>
+<td>0.925</td>
+<td>13:57:00</td>
+<td>15:10:29</td>
+<td>1:13:29</td>
+<td>1:07:58</td>
+<td>0:01:53</td>
+<td>4.0</td>
+<td>X-302</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Cruisers 2 IRC</td>
+<td>Scenario Encore</td>
+<td>GBR242</td>
+<td>Royal Irish YC</td>
+<td>Fitton/Gould</td>
+<td>0.971</td>
+<td>13:57:00</td>
+<td>15:07:48</td>
+<td>1:10:48</td>
+<td>1:08:45</td>
+<td>0:02:36</td>
+<td>5.0</td>
+<td>Humphries 3/4 Tonner</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Cruisers 2 IRC</td>
+<td>Bateleur 88</td>
+<td>IRL5693</td>
+<td>Royal Cork YC</td>
+<td>Pat Tanner</td>
+<td>0.968</td>
+<td>13:57:00</td>
+<td>15:08:49</td>
+<td>1:11:49</td>
+<td>1:09:31</td>
+<td>0:03:24</td>
+<td>6.0</td>
+<td>Castro 3/4 ton</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Cruisers 2 IRC</td>
+<td>No Notions</td>
+<td>IRL3801</td>
+<td>Kinsale YC</td>
+<td>O’Regan & O’Sullivan</td>
+<td>0.943</td>
+<td>13:57:00</td>
+<td>15:12:49</td>
+<td>1:15:49</td>
+<td>1:11:30</td>
+<td>0:05:35</td>
+<td>7.0</td>
+<td>J/80</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Cruisers 2 IRC</td>
+<td>Elysium</td>
+<td>IRL3472</td>
+<td>TBSC</td>
+<td>Liam Lynch</td>
+<td>0.982</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>Beneteau First 34.7</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:info@kyc.ie">info@kyc.ie</a></p>
+<p class="hardright"><a href="http://www.sovereignscup.com">www.sovereignscup.com</a><br /><a href="mailto:sovereigns@kyc.ie">sovereigns@kyc.ie</a></p>
+<p>Sailwave Scoring Software 2.29.0<br /><a href="http://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

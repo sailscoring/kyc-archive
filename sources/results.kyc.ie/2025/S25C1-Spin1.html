@@ -1,0 +1,5316 @@
+
+
+
+<!doctype html>
+<html lang="en-US">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>Sailwave results for Kildare Innovation Campus Sovereigns Cup at Kinsale Yacht Club 2025</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+//
+//  name=ScoredSeperatelyMatrix.js
+//  dependencies=
+//  description=Shows the result tables as a matrix if they have been scored separately.
+//  Original author=Colin Jenkins
+//  url=http://op12no2.me
+//  email=op12no2@gmail.com
+//  V2 by Jon Eskdale
+//  email=jon@sailwave.com
+//  version=2.0
+//  date=2018-06-15
+
+//
+//  Please note that this effect only works when more then one or more
+//  group (e.g. fleet) has been scored separately.  There may be some
+//  other limitations.  Footers and notes are removed.  Burgees are
+//  consolidated.
+//
+
+$.fn.exists = function () {
+    return this.length !== 0;
+}
+
+function showcodes () {
+  $('h3.codestitle').fadeIn('slow');
+  $('table.codestable').fadeIn('slow');
+}
+
+function showprizes () {
+  $('h3.prizestitle').show();
+  $('table.prizestable').show();
+}
+
+function showsummary (f) {
+  hideall();
+  $(d.sum[f].title).show();
+  $(d.sum[f].caption).show();
+  $(d.sum[f].table).fadeIn('slow');
+  showcodes()
+}
+
+function showrace (f,r) {
+  hideall();
+  showcodes()
+  $(d.sum[f].races[r].title).show();
+  $(d.sum[f].races[r].caption).show();
+  $(d.sum[f].races[r].table).fadeIn('slow');
+}
+
+function hideall () {
+  $('h3.prizestitle').hide();
+  $('table.prizestable').hide();
+  hideinit();
+}
+function hideinit () {
+  $('h3.codestitle').hide();
+  $('table.codestable').hide();
+  $('h3.summarytitle').hide();
+  $('div.summarycaption').hide();
+  $('table.summarytable').hide();
+  $('h3.racetitle').hide();
+  $('div.racecaption').hide();
+  $('table.racetable').hide();
+}
+
+$(function() {
+  $('img').removeClass('hardleft');
+  $('img').removeClass('hardright');
+  $('img.hardright').remove();
+  $('p.hardright').remove();
+  $('p.hardleft').remove();
+  $('div.contents').remove();
+  $('p.seriesnotes').remove();
+  $('p.racenotes').remove();
+
+  d = {};
+
+        minrt = 10000;
+        maxrt = 0;
+        d.sum = [];
+  $('h3.summarytitle').each(function(index) {
+    if (!d.sum[index])
+      d.sum[index] = {};
+    d.sum[index].title = this;
+    console.log($(d.sum[index].title).text());
+    if ($(this).attr('id'))
+      d.sum[index].id = $(this).attr('id').replace(/summary/gi,'');
+    else
+      d.sum[index].id = 'overall';
+    //console.log($(this).attr('id'));
+    //console.log(d.sum[index].id);
+    d.sum[index].caption = $(this).next();
+    d.sum[index].table   = $(this).next().next();
+    maxraces = 100; //hack $('h3.racetitle').size();
+    minr = 10000;
+    maxr = 0;
+    //console.log(maxraces);
+    d.sum[index].races = [];
+    for (var i=0; i<maxraces; i++) {
+      var r = i + 1;
+      var id = '#r' + r + d.sum[index].id;
+      //console.log(id);
+      if ($(id).exists()) {
+        if (r > maxr)
+          maxr = r;
+                  if (r > maxrt)
+                maxrt = r;
+        if (r < minr)
+          minr = r;
+              if (r < minrt)
+                        minrt = r;
+        d.sum[index].races[r] = {};
+        d.sum[index].races[r].raceno = r;
+        d.sum[index].races[r].title = $(id);
+        d.sum[index].races[r].caption = $(id).next();
+        d.sum[index].races[r].table = $(id).next().next();
+      }
+    }
+  });
+  $('a.racelink').each(function(index) {
+    $(this).parent().html($(this).text());
+  });
+
+  hideinit();
+
+  h = '<div style="margin: 40px auto 20px; auto;" id="dynamic"><table>';
+
+  for (var f=0; f<d.sum.length; f++) {
+    var fleet = d.sum[f];
+    var races = d.sum[f].races;
+    h += '<tr><td>' + $(fleet.title).text() + '</td>';
+    var linktitle = 'Overall';
+    h += '<td><a href="#" onclick="showsummary(' + f + ');">' + linktitle + '</a></td>';
+    for (var r=minrt; r<=maxrt; r++) {
+          if (races[r]) {
+      var linktitle = $.trim(($(races[r].title).text().split('-'))[0]);
+      h += '<td>';
+      if (races[r])
+        h += '<a href="#" onclick="showrace(' + f + ',' + r + ');">' + linktitle + '</a>';
+      else
+        h += '&nbsp;';
+      h += '</td>';
+          }
+    }
+    h += '</tr>';
+  }
+
+  //h += '<tr><td><a href="#" onclick="showcodes();">Scoring codes</a></td></tr>';
+  //h += '<tr><td><a href="#" onclick="showprizes();">Prizes</a></td></tr>';
+  h += '</table></div>';
+
+  $('h3.seriestitle').append(h);
+
+});
+</script>
+<link rel="shortcut icon" type="image/ico" href="https://www.sailwave.com/favicon.ico"/>
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img id="venueburgee" style="display:block; height:100px;"  src="https://www.kyc.ie/wp-content/uploads/2025/06/Untitled-2.png "height=120"" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>Kildare Innovation Campus Sovereigns Cup</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img id="eventburgee" style="display:block; height:100px;" src="https://www.kyc.ie/wp-content/uploads/2024/11/KIC.jpg "height=120"" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 13:36 on June 28, 2025</h3>
+<h3 class="summarytitle" id="summaryicra_echo_1">ICRA Echo 1 Fleet</h3>
+<div class="caption summarycaption">Sailed: 8, Discards: 1, To count: 7, Rating system: ECHO, Entries: 8, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="20">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th><a class="racelink" href="#r1icra_echo_1">Race 1</a></th>
+<th><a class="racelink" href="#r2icra_echo_1">Race 2</a></th>
+<th><a class="racelink" href="#r3icra_echo_1">Jeanot Petch 1</a></th>
+<th><a class="racelink" href="#r4icra_echo_1">Jeanot Petch 2</a></th>
+<th><a class="racelink" href="#r5icra_echo_1">Race 5</a></th>
+<th><a class="racelink" href="#r6icra_echo_1">Race 6</a></th>
+<th><a class="racelink" href="#r7icra_echo_1">Race 7</a></th>
+<th><a class="racelink" href="#r8icra_echo_1">Race 8</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.082</td>
+<td>1.023</td>
+<td>J109</td>
+<td>(5.0)</td>
+<td data-rat="1.073">4.0</td>
+<td data-rat="0.892" class="rank1">1.0</td>
+<td data-rat="1.012" class="rank2">2.0</td>
+<td data-rat="1.032" class="rank3">3.0</td>
+<td data-rat="1.034">5.0</td>
+<td data-rat="0.999" class="rank2">2.0</td>
+<td data-rat="1.015" class="rank2">2.0</td>
+<td>24.0</td>
+<td>19.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.085</td>
+<td>1.083</td>
+<td>J109</td>
+<td  class="rank3">4.0</td>
+<td data-rat="1.093" class="rank3">3.0</td>
+<td data-rat="1.109">5.0</td>
+<td data-rat="1.097">4.0</td>
+<td data-rat="1.092">4.0</td>
+<td data-rat="1.078" class="rank2">2.0</td>
+<td data-rat="1.090" class="rank3">3.0</td>
+<td data-rat="1.090">(7.0)</td>
+<td>32.0</td>
+<td>25.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.022</td>
+<td>1.078</td>
+<td>J-109</td>
+<td  class="rank3">4.0 SCP</td>
+<td data-rat="1.059" class="rank1">1.0</td>
+<td data-rat="1.147">6.0</td>
+<td data-rat="1.100">5.0</td>
+<td data-rat="1.089">5.0</td>
+<td data-rat="1.067" class="rank1">1.0</td>
+<td data-rat="1.088">4.0</td>
+<td data-rat="1.087">(8.0)</td>
+<td>34.0</td>
+<td>26.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.109</td>
+<td>1.114</td>
+<td>J 109</td>
+<td  class="rank2">3.0</td>
+<td data-rat="1.120" class="rank2">2.0</td>
+<td data-rat="1.197">(7.0)</td>
+<td data-rat="1.121">7.0</td>
+<td data-rat="1.096" class="rank2">2.0</td>
+<td data-rat="1.121" class="rank3">3.0</td>
+<td data-rat="1.128">6.0</td>
+<td data-rat="1.109" class="rank3">3.0</td>
+<td>33.0</td>
+<td>26.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>0.968</td>
+<td>1.057</td>
+<td>J109</td>
+<td  class="rank1">1.0</td>
+<td data-rat="1.011">(9.0 RET)</td>
+<td data-rat="1.011" class="rank2">2.0</td>
+<td data-rat="1.044" class="rank3">3.0</td>
+<td data-rat="1.057">9.0 DNC</td>
+<td data-rat="1.057">9.0 DNC</td>
+<td data-rat="1.057">5.0</td>
+<td data-rat="1.047" class="rank1">1.0</td>
+<td>39.0</td>
+<td>30.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.094</td>
+<td>1.087</td>
+<td>Dubois 33 Custom</td>
+<td>6.0</td>
+<td data-rat="1.078">(9.0 DNF)</td>
+<td data-rat="1.078" class="rank3">3.0</td>
+<td data-rat="1.069">6.0</td>
+<td data-rat="1.053">6.0</td>
+<td data-rat="1.015">9.0 DNC</td>
+<td data-rat="1.015" class="rank1">1.0</td>
+<td data-rat="1.088">4.5</td>
+<td>44.5</td>
+<td>35.5</td>
+<td>N/A</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.090</td>
+<td>1.053</td>
+<td>J109</td>
+<td>8.0</td>
+<td data-rat="1.038">(9.0 RET)</td>
+<td data-rat="1.038">9.0 RET</td>
+<td data-rat="1.038">9.0 DNC</td>
+<td data-rat="1.038" class="rank1">1.0</td>
+<td data-rat="1.084">4.0</td>
+<td data-rat="1.079">7.0</td>
+<td data-rat="1.054">4.5</td>
+<td>51.5</td>
+<td>42.5</td>
+<td>N/A</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.019</td>
+<td>0.973</td>
+<td>J/109</td>
+<td>7.0</td>
+<td data-rat="0.999">(9.0 RET)</td>
+<td data-rat="0.999">4.0</td>
+<td data-rat="0.990" class="rank1">1.0</td>
+<td data-rat="1.013">9.0 DNC</td>
+<td data-rat="1.013">9.0 DNC</td>
+<td data-rat="1.013">8.0</td>
+<td data-rat="0.979">6.0</td>
+<td>53.0</td>
+<td>44.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="summarytitle" id="summaryicra_irc_1">ICRA IRC 1 Fleet</h3>
+<div class="caption summarycaption">Sailed: 8, Discards: 1, To count: 7, Rating system: TCF, Entries: 8, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="20">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th><a class="racelink" href="#r1icra_irc_1">Race 1</a></th>
+<th><a class="racelink" href="#r2icra_irc_1">Race 2</a></th>
+<th><a class="racelink" href="#r3icra_irc_1">Jeanot Petch 1</a></th>
+<th><a class="racelink" href="#r4icra_irc_1">Jeanot Petch 2</a></th>
+<th><a class="racelink" href="#r5icra_irc_1">Race 5</a></th>
+<th><a class="racelink" href="#r6icra_irc_1">Race 6</a></th>
+<th><a class="racelink" href="#r7icra_irc_1">Race 7</a></th>
+<th><a class="racelink" href="#r8icra_irc_1">Race 8</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td  class="rank1">(1.0)</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td>8.0</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>(5.0 SCP)</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td>23.0</td>
+<td>18.0</td>
+<td>E</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank3">3.0</td>
+<td>(4.0)</td>
+<td  class="rank3">3.0</td>
+<td>23.0</td>
+<td>19.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td  class="rank3">4.0</td>
+<td>4.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>(7.0)</td>
+<td>7.0</td>
+<td>42.0</td>
+<td>35.0</td>
+<td>E</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>5.0</td>
+<td>(9.0 DNF)</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>9.0 DNC</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td>47.0</td>
+<td>38.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>6.0</td>
+<td>(9.0 RET)</td>
+<td>4.0</td>
+<td>4.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>51.0</td>
+<td>42.0</td>
+<td>E</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>7.0</td>
+<td>(9.0 RET)</td>
+<td>9.0 RET</td>
+<td>9.0 DNC</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>52.0</td>
+<td>43.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>8.0</td>
+<td>(9.0 RET)</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>8.0</td>
+<td>8.0</td>
+<td>65.0</td>
+<td>56.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="summarytitle" id="summarysovereigns_irc_1">Sovereigns IRC 1 Fleet</h3>
+<div class="caption summarycaption">Sailed: 8, Discards: 1, To count: 7, Rating system: TCF, Entries: 8, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="20">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th><a class="racelink" href="#r1sovereigns_irc_1">Race 1</a></th>
+<th><a class="racelink" href="#r2sovereigns_irc_1">Race 2</a></th>
+<th><a class="racelink" href="#r3sovereigns_irc_1">Jeanot Petch 1</a></th>
+<th><a class="racelink" href="#r4sovereigns_irc_1">Jeanot Petch 2</a></th>
+<th><a class="racelink" href="#r5sovereigns_irc_1">Race 5</a></th>
+<th><a class="racelink" href="#r6sovereigns_irc_1">Race 6</a></th>
+<th><a class="racelink" href="#r7sovereigns_irc_1">Race 7</a></th>
+<th><a class="racelink" href="#r8sovereigns_irc_1">Race 8</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td  class="rank1">(1.0)</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td>8.0</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>(5.0 SCP)</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td>23.0</td>
+<td>18.0</td>
+<td>E</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank3">3.0</td>
+<td>(4.0)</td>
+<td  class="rank3">3.0</td>
+<td>23.0</td>
+<td>19.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td  class="rank3">4.0</td>
+<td>4.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>(7.0)</td>
+<td>7.0</td>
+<td>42.0</td>
+<td>35.0</td>
+<td>E</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>5.0</td>
+<td>(9.0 DNF)</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>9.0 DNC</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td>47.0</td>
+<td>38.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>6.0</td>
+<td>(9.0 RET)</td>
+<td>4.0</td>
+<td>4.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>51.0</td>
+<td>42.0</td>
+<td>E</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>7.0</td>
+<td>(9.0 RET)</td>
+<td>9.0 RET</td>
+<td>9.0 DNC</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>52.0</td>
+<td>43.0</td>
+<td>E</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>8.0</td>
+<td>(9.0 RET)</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>8.0</td>
+<td>8.0</td>
+<td>65.0</td>
+<td>56.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1icra_echo_1">Race 1 - ICRA Echo 1 Fleet&nbsp;-&nbsp;25/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 14:05:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>0.968</td>
+<td>1.011</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:18:30</td>
+<td>1:13:30</td>
+<td>1:11:09</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.109</td>
+<td>1.120</td>
+<td>J 109</td>
+<td>14:05:00</td>
+<td>15:12:05</td>
+<td>1:07:05</td>
+<td>1:14:24</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.085</td>
+<td>1.093</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:13:48</td>
+<td>1:08:48</td>
+<td>1:14:39</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.022</td>
+<td>1.059</td>
+<td>J-109</td>
+<td>14:05:00</td>
+<td>15:15:19</td>
+<td>SCP</td>
+<td>1:11:52</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.082</td>
+<td>1.073</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:15:27</td>
+<td>1:10:27</td>
+<td>1:16:14</td>
+<td>5.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.094</td>
+<td>1.078</td>
+<td>Dubois 33 Custom</td>
+<td>14:05:00</td>
+<td>15:15:15</td>
+<td>1:10:15</td>
+<td>1:16:51</td>
+<td>6.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.019</td>
+<td>0.999</td>
+<td>J/109</td>
+<td>14:05:00</td>
+<td>15:20:56</td>
+<td>1:15:56</td>
+<td>1:17:23</td>
+<td>7.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.090</td>
+<td>1.038</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:18:51</td>
+<td>1:13:51</td>
+<td>1:20:30</td>
+<td>8.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2icra_echo_1">Race 2 - ICRA Echo 1 Fleet&nbsp;-&nbsp;25/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 15:45:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.059</td>
+<td>1.147</td>
+<td>J-109</td>
+<td>15:45:00</td>
+<td>17:09:34</td>
+<td>1:24:34</td>
+<td>1:29:33</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.120</td>
+<td>1.197</td>
+<td>J 109</td>
+<td>15:45:00</td>
+<td>17:06:21</td>
+<td>1:21:21</td>
+<td>1:31:07</td>
+<td>2.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.093</td>
+<td>1.109</td>
+<td>J109</td>
+<td>15:45:00</td>
+<td>17:14:17</td>
+<td>1:29:17</td>
+<td>1:37:35</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.073</td>
+<td>0.892</td>
+<td>J109</td>
+<td>15:45:00</td>
+<td>17:44:30</td>
+<td>1:59:30</td>
+<td>2:08:13</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.011</td>
+<td>1.011</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.078</td>
+<td>1.078</td>
+<td>Dubois 33 Custom</td>
+<td>15:45:00</td>
+<td>17:45:32</td>
+<td>DNF</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.038</td>
+<td>1.038</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>0.999</td>
+<td>0.999</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3icra_echo_1">Jeanot Petch 1 - ICRA Echo 1 Fleet&nbsp;-&nbsp;26/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>0.892</td>
+<td>1.012</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:23:03</td>
+<td>2:53:03</td>
+<td>2:34:22</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.011</td>
+<td>1.044</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:22:40</td>
+<td>2:52:40</td>
+<td>2:54:34</td>
+<td>2.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.078</td>
+<td>1.069</td>
+<td>Dubois 33 Custom</td>
+<td>10:30:00</td>
+<td>13:20:48</td>
+<td>2:50:48</td>
+<td>3:04:07</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>0.999</td>
+<td>0.990</td>
+<td>J/109</td>
+<td>10:30:00</td>
+<td>13:34:28</td>
+<td>3:04:28</td>
+<td>3:04:17</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.109</td>
+<td>1.097</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:16:38</td>
+<td>2:46:38</td>
+<td>3:04:48</td>
+<td>5.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.147</td>
+<td>1.100</td>
+<td>J-109</td>
+<td>10:30:00</td>
+<td>13:17:50</td>
+<td>2:47:50</td>
+<td>3:12:30</td>
+<td>6.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.197</td>
+<td>1.121</td>
+<td>J 109</td>
+<td>10:30:00</td>
+<td>13:16:04</td>
+<td>2:46:04</td>
+<td>3:18:47</td>
+<td>7.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.038</td>
+<td>1.038</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4icra_echo_1">Jeanot Petch 2 - ICRA Echo 1 Fleet&nbsp;-&nbsp;26/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Elapsed time
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>0.990</td>
+<td>1.013</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:42:03</td>
+<td>3:39:50</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.012</td>
+<td>1.032</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:38:05</td>
+<td>3:40:42</td>
+<td>2.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.044</td>
+<td>1.057</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:33:36</td>
+<td>3:43:00</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.097</td>
+<td>1.092</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:27:48</td>
+<td>3:47:57</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.100</td>
+<td>1.089</td>
+<td>J-109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:28:42</td>
+<td>3:49:34</td>
+<td>5.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.069</td>
+<td>1.053</td>
+<td>Dubois 33 Custom</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:36:20</td>
+<td>3:51:16</td>
+<td>6.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.121</td>
+<td>1.096</td>
+<td>J 109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:28:14</td>
+<td>3:53:26</td>
+<td>7.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.038</td>
+<td>1.038</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5icra_echo_1">Race 5 - ICRA Echo 1 Fleet&nbsp;-&nbsp;27/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:35:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.038</td>
+<td>1.084</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:25:04</td>
+<td>0:50:04</td>
+<td>0:51:58</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.096</td>
+<td>1.121</td>
+<td>J 109</td>
+<td>10:35:00</td>
+<td>11:23:45</td>
+<td>0:48:45</td>
+<td>0:53:26</td>
+<td>2.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.032</td>
+<td>1.034</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:28:12</td>
+<td>0:53:12</td>
+<td>0:54:54</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.092</td>
+<td>1.078</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:26:19</td>
+<td>0:51:19</td>
+<td>0:56:02</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.089</td>
+<td>1.067</td>
+<td>J-109</td>
+<td>10:35:00</td>
+<td>11:26:58</td>
+<td>0:51:58</td>
+<td>0:56:36</td>
+<td>5.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.053</td>
+<td>1.015</td>
+<td>Dubois 33 Custom</td>
+<td>10:35:00</td>
+<td>11:29:54</td>
+<td>0:54:54</td>
+<td>0:57:49</td>
+<td>6.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.057</td>
+<td>1.057</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>7</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.013</td>
+<td>1.013</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r6icra_echo_1">Race 6 - ICRA Echo 1 Fleet&nbsp;-&nbsp;27/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 11:45:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.067</td>
+<td>1.088</td>
+<td>J-109</td>
+<td>11:45:00</td>
+<td>12:35:00</td>
+<td>0:50:00</td>
+<td>0:53:21</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.078</td>
+<td>1.090</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:35:05</td>
+<td>0:50:05</td>
+<td>0:53:59</td>
+<td>2.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.121</td>
+<td>1.128</td>
+<td>J 109</td>
+<td>11:45:00</td>
+<td>12:33:28</td>
+<td>0:48:28</td>
+<td>0:54:20</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.084</td>
+<td>1.079</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:35:50</td>
+<td>0:50:50</td>
+<td>0:55:06</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.034</td>
+<td>0.999</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:40:30</td>
+<td>0:55:30</td>
+<td>0:57:23</td>
+<td>5.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.057</td>
+<td>1.057</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.015</td>
+<td>1.015</td>
+<td>Dubois 33 Custom</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.013</td>
+<td>1.013</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r7icra_echo_1">Race 7 - ICRA Echo 1 Fleet&nbsp;-&nbsp;28/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:35:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.015</td>
+<td>1.088</td>
+<td>Dubois 33 Custom</td>
+<td>10:35:00</td>
+<td>11:29:51</td>
+<td>0:54:51</td>
+<td>0:55:40</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>0.999</td>
+<td>1.015</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:34:51</td>
+<td>0:59:51</td>
+<td>0:59:47</td>
+<td>2.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.090</td>
+<td>1.090</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:30:59</td>
+<td>0:55:59</td>
+<td>1:01:01</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.088</td>
+<td>1.087</td>
+<td>J-109</td>
+<td>10:35:00</td>
+<td>11:31:09</td>
+<td>0:56:09</td>
+<td>1:01:05</td>
+<td>4.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.057</td>
+<td>1.047</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:33:30</td>
+<td>0:58:30</td>
+<td>1:01:50</td>
+<td>5.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.128</td>
+<td>1.109</td>
+<td>J 109</td>
+<td>10:35:00</td>
+<td>11:30:20</td>
+<td>0:55:20</td>
+<td>1:02:25</td>
+<td>6.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.079</td>
+<td>1.054</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:33:24</td>
+<td>0:58:24</td>
+<td>1:03:01</td>
+<td>7.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.013</td>
+<td>0.979</td>
+<td>J/109</td>
+<td>10:35:00</td>
+<td>11:38:05</td>
+<td>1:03:05</td>
+<td>1:03:54</td>
+<td>8.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r8icra_echo_1">Race 8 - ICRA Echo 1 Fleet&nbsp;-&nbsp;28/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 12:05:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA Echo 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.047</td>
+<td>1.057</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:00:22</td>
+<td>0:55:22</td>
+<td>0:57:58</td>
+<td>1.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA Echo 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.015</td>
+<td>1.023</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:02:13</td>
+<td>0:57:13</td>
+<td>0:58:04</td>
+<td>2.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA Echo 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.109</td>
+<td>1.114</td>
+<td>J 109</td>
+<td>12:05:00</td>
+<td>12:57:37</td>
+<td>0:52:37</td>
+<td>0:58:21</td>
+<td>3.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.088</td>
+<td>1.087</td>
+<td>Dubois 33 Custom</td>
+<td>12:05:00</td>
+<td>12:59:04</td>
+<td>0:54:04</td>
+<td>0:58:49</td>
+<td>4.5</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>ICRA Echo 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.054</td>
+<td>1.053</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:00:48</td>
+<td>0:55:48</td>
+<td>0:58:49</td>
+<td>4.5</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA Echo 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>0.979</td>
+<td>0.973</td>
+<td>J/109</td>
+<td>12:05:00</td>
+<td>13:05:28</td>
+<td>1:00:28</td>
+<td>0:59:12</td>
+<td>6.0</td>
+<td>N/A</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA Echo 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.090</td>
+<td>1.083</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>12:59:20</td>
+<td>0:54:20</td>
+<td>0:59:13</td>
+<td>7.0</td>
+<td>N/A</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA Echo 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>1.087</td>
+<td>1.078</td>
+<td>J-109</td>
+<td>12:05:00</td>
+<td>12:59:36</td>
+<td>0:54:36</td>
+<td>0:59:21</td>
+<td>8.0</td>
+<td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1icra_irc_1">Race 1 - ICRA IRC 1 Fleet&nbsp;-&nbsp;25/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 14:05:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>14:05:00</td>
+<td>15:12:05</td>
+<td>1:07:05</td>
+<td>1:07:09</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:13:48</td>
+<td>1:08:48</td>
+<td>1:09:13</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:15:27</td>
+<td>1:10:27</td>
+<td>1:10:40</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>14:05:00</td>
+<td>15:15:19</td>
+<td>SCP</td>
+<td>1:10:15</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>14:05:00</td>
+<td>15:15:15</td>
+<td>1:10:15</td>
+<td>1:11:44</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:18:30</td>
+<td>1:13:30</td>
+<td>1:13:39</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:18:51</td>
+<td>1:13:51</td>
+<td>1:14:09</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>14:05:00</td>
+<td>15:20:56</td>
+<td>1:15:56</td>
+<td>1:16:05</td>
+<td>8.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2icra_irc_1">Race 2 - ICRA IRC 1 Fleet&nbsp;-&nbsp;25/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 15:45:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>15:45:00</td>
+<td>17:06:21</td>
+<td>1:21:21</td>
+<td>1:21:26</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>15:45:00</td>
+<td>17:09:34</td>
+<td>1:24:34</td>
+<td>1:24:29</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>15:45:00</td>
+<td>17:14:17</td>
+<td>1:29:17</td>
+<td>1:29:49</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>15:45:00</td>
+<td>17:44:30</td>
+<td>1:59:30</td>
+<td>1:59:52</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>15:45:00</td>
+<td>17:45:32</td>
+<td>DNF</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3icra_irc_1">Jeanot Petch 1 - ICRA IRC 1 Fleet&nbsp;-&nbsp;26/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>10:30:00</td>
+<td>13:16:04</td>
+<td>2:46:04</td>
+<td>2:46:14</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:16:38</td>
+<td>2:46:38</td>
+<td>2:47:38</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>10:30:00</td>
+<td>13:17:50</td>
+<td>2:47:50</td>
+<td>2:47:40</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:22:40</td>
+<td>2:52:40</td>
+<td>2:53:01</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:23:03</td>
+<td>2:53:03</td>
+<td>2:53:34</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>10:30:00</td>
+<td>13:20:48</td>
+<td>2:50:48</td>
+<td>2:54:23</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>10:30:00</td>
+<td>13:34:28</td>
+<td>3:04:28</td>
+<td>3:04:50</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4icra_irc_1">Jeanot Petch 2 - ICRA IRC 1 Fleet&nbsp;-&nbsp;26/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Elapsed time
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:28:14</td>
+<td>3:28:26</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:28:42</td>
+<td>3:28:29</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:27:48</td>
+<td>3:29:03</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:33:36</td>
+<td>3:34:02</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:38:05</td>
+<td>3:38:44</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:36:20</td>
+<td>3:40:53</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:42:03</td>
+<td>3:42:30</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5icra_irc_1">Race 5 - ICRA IRC 1 Fleet&nbsp;-&nbsp;27/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:35:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>10:35:00</td>
+<td>11:23:45</td>
+<td>0:48:45</td>
+<td>0:48:48</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:25:04</td>
+<td>0:50:04</td>
+<td>0:50:16</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:26:19</td>
+<td>0:51:19</td>
+<td>0:51:37</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>10:35:00</td>
+<td>11:26:58</td>
+<td>0:51:58</td>
+<td>0:51:55</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:28:12</td>
+<td>0:53:12</td>
+<td>0:53:22</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>10:35:00</td>
+<td>11:29:54</td>
+<td>0:54:54</td>
+<td>0:56:03</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>7</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r6icra_irc_1">Race 6 - ICRA IRC 1 Fleet&nbsp;-&nbsp;27/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 11:45:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>11:45:00</td>
+<td>12:33:28</td>
+<td>0:48:28</td>
+<td>0:48:31</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>11:45:00</td>
+<td>12:35:00</td>
+<td>0:50:00</td>
+<td>0:49:57</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:35:05</td>
+<td>0:50:05</td>
+<td>0:50:23</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:35:50</td>
+<td>0:50:50</td>
+<td>0:51:02</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:40:30</td>
+<td>0:55:30</td>
+<td>0:55:40</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r7icra_irc_1">Race 7 - ICRA IRC 1 Fleet&nbsp;-&nbsp;28/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:35:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>10:35:00</td>
+<td>11:30:20</td>
+<td>0:55:20</td>
+<td>0:55:23</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>10:35:00</td>
+<td>11:29:51</td>
+<td>0:54:51</td>
+<td>0:56:00</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>10:35:00</td>
+<td>11:31:09</td>
+<td>0:56:09</td>
+<td>0:56:06</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:30:59</td>
+<td>0:55:59</td>
+<td>0:56:19</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:33:30</td>
+<td>0:58:30</td>
+<td>0:58:37</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:33:24</td>
+<td>0:58:24</td>
+<td>0:58:38</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:34:51</td>
+<td>0:59:51</td>
+<td>1:00:02</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>10:35:00</td>
+<td>11:38:05</td>
+<td>1:03:05</td>
+<td>1:03:13</td>
+<td>8.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r8icra_irc_1">Race 8 - ICRA IRC 1 Fleet&nbsp;-&nbsp;28/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 12:05:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>ICRA IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>12:05:00</td>
+<td>12:57:37</td>
+<td>0:52:37</td>
+<td>0:52:40</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>ICRA IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>12:05:00</td>
+<td>12:59:36</td>
+<td>0:54:36</td>
+<td>0:54:33</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>ICRA IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>12:59:20</td>
+<td>0:54:20</td>
+<td>0:54:40</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>ICRA IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>12:05:00</td>
+<td>12:59:04</td>
+<td>0:54:04</td>
+<td>0:55:12</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>ICRA IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:00:22</td>
+<td>0:55:22</td>
+<td>0:55:29</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>ICRA IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:00:48</td>
+<td>0:55:48</td>
+<td>0:56:01</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>ICRA IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:02:13</td>
+<td>0:57:13</td>
+<td>0:57:23</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>ICRA IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>12:05:00</td>
+<td>13:05:28</td>
+<td>1:00:28</td>
+<td>1:00:35</td>
+<td>8.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1sovereigns_irc_1">Race 1 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;25/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 14:05:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>14:05:00</td>
+<td>15:12:05</td>
+<td>1:07:05</td>
+<td>1:07:09</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:13:48</td>
+<td>1:08:48</td>
+<td>1:09:13</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:15:27</td>
+<td>1:10:27</td>
+<td>1:10:40</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>14:05:00</td>
+<td>15:15:19</td>
+<td>SCP</td>
+<td>1:10:15</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>14:05:00</td>
+<td>15:15:15</td>
+<td>1:10:15</td>
+<td>1:11:44</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:18:30</td>
+<td>1:13:30</td>
+<td>1:13:39</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>14:05:00</td>
+<td>15:18:51</td>
+<td>1:13:51</td>
+<td>1:14:09</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>14:05:00</td>
+<td>15:20:56</td>
+<td>1:15:56</td>
+<td>1:16:05</td>
+<td>8.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2sovereigns_irc_1">Race 2 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;25/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 15:45:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>15:45:00</td>
+<td>17:06:21</td>
+<td>1:21:21</td>
+<td>1:21:26</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>15:45:00</td>
+<td>17:09:34</td>
+<td>1:24:34</td>
+<td>1:24:29</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>15:45:00</td>
+<td>17:14:17</td>
+<td>1:29:17</td>
+<td>1:29:49</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>15:45:00</td>
+<td>17:44:30</td>
+<td>1:59:30</td>
+<td>1:59:52</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>15:45:00</td>
+<td>17:45:32</td>
+<td>DNF</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3sovereigns_irc_1">Jeanot Petch 1 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;26/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>10:30:00</td>
+<td>13:16:04</td>
+<td>2:46:04</td>
+<td>2:46:14</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:16:38</td>
+<td>2:46:38</td>
+<td>2:47:38</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>10:30:00</td>
+<td>13:17:50</td>
+<td>2:47:50</td>
+<td>2:47:40</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:22:40</td>
+<td>2:52:40</td>
+<td>2:53:01</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:30:00</td>
+<td>13:23:03</td>
+<td>2:53:03</td>
+<td>2:53:34</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>10:30:00</td>
+<td>13:20:48</td>
+<td>2:50:48</td>
+<td>2:54:23</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>10:30:00</td>
+<td>13:34:28</td>
+<td>3:04:28</td>
+<td>3:04:50</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4sovereigns_irc_1">Jeanot Petch 2 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;26/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Elapsed time
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:28:14</td>
+<td>3:28:26</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:28:42</td>
+<td>3:28:29</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:27:48</td>
+<td>3:29:03</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:33:36</td>
+<td>3:34:02</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:38:05</td>
+<td>3:38:44</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:36:20</td>
+<td>3:40:53</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>03:42:03</td>
+<td>3:42:30</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5sovereigns_irc_1">Race 5 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;27/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:35:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>10:35:00</td>
+<td>11:23:45</td>
+<td>0:48:45</td>
+<td>0:48:48</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:25:04</td>
+<td>0:50:04</td>
+<td>0:50:16</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:26:19</td>
+<td>0:51:19</td>
+<td>0:51:37</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>10:35:00</td>
+<td>11:26:58</td>
+<td>0:51:58</td>
+<td>0:51:55</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:28:12</td>
+<td>0:53:12</td>
+<td>0:53:22</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>10:35:00</td>
+<td>11:29:54</td>
+<td>0:54:54</td>
+<td>0:56:03</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>7</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r6sovereigns_irc_1">Race 6 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;27/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 11:45:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>11:45:00</td>
+<td>12:33:28</td>
+<td>0:48:28</td>
+<td>0:48:31</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>11:45:00</td>
+<td>12:35:00</td>
+<td>0:50:00</td>
+<td>0:49:57</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:35:05</td>
+<td>0:50:05</td>
+<td>0:50:23</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:35:50</td>
+<td>0:50:50</td>
+<td>0:51:02</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>11:45:00</td>
+<td>12:40:30</td>
+<td>0:55:30</td>
+<td>0:55:40</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r7sovereigns_irc_1">Race 7 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;28/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 10:35:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>10:35:00</td>
+<td>11:30:20</td>
+<td>0:55:20</td>
+<td>0:55:23</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>10:35:00</td>
+<td>11:29:51</td>
+<td>0:54:51</td>
+<td>0:56:00</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>10:35:00</td>
+<td>11:31:09</td>
+<td>0:56:09</td>
+<td>0:56:06</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:30:59</td>
+<td>0:55:59</td>
+<td>0:56:19</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:33:30</td>
+<td>0:58:30</td>
+<td>0:58:37</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:33:24</td>
+<td>0:58:24</td>
+<td>0:58:38</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>10:35:00</td>
+<td>11:34:51</td>
+<td>0:59:51</td>
+<td>1:00:02</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>10:35:00</td>
+<td>11:38:05</td>
+<td>1:03:05</td>
+<td>1:03:13</td>
+<td>8.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r8sovereigns_irc_1">Race 8 - Sovereigns IRC 1 Fleet&nbsp;-&nbsp;28/06/2025</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 12:05:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="crewnotes" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>SailNumber</th>
+<th>Club</th>
+<th>Owner(s)</th>
+<th>Rating</th>
+<th>Next Race Handicap</th>
+<th>Yacht Make & Model</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>Points</th>
+<th>IRC Endorsed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Sovereigns IRC 1</td>
+<td>Outrajeous</td>
+<td>IRL19109</td>
+<td>Howth YC</td>
+<td>John & Suzie Murphy</td>
+<td>1.001</td>
+<td>&nbsp;</td>
+<td>J 109</td>
+<td>12:05:00</td>
+<td>12:57:37</td>
+<td>0:52:37</td>
+<td>0:52:40</td>
+<td>1.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Sovereigns IRC 1</td>
+<td>Artful DodJer</td>
+<td>IRL1713</td>
+<td>Kinsale YC</td>
+<td>O’Regan Family</td>
+<td>0.999</td>
+<td>&nbsp;</td>
+<td>J-109</td>
+<td>12:05:00</td>
+<td>12:59:36</td>
+<td>0:54:36</td>
+<td>0:54:33</td>
+<td>2.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Sovereigns IRC 1</td>
+<td>Chimaera</td>
+<td>IRL2160</td>
+<td>Royal Irish YC</td>
+<td>Barry Cunningham</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>12:59:20</td>
+<td>0:54:20</td>
+<td>0:54:40</td>
+<td>3.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Sovereigns IRC 1</td>
+<td>Victric 3</td>
+<td>IRL9494</td>
+<td>RNIYC / SLYC</td>
+<td>Michael Browne</td>
+<td>1.021</td>
+<td>&nbsp;</td>
+<td>Dubois 33 Custom</td>
+<td>12:05:00</td>
+<td>12:59:04</td>
+<td>0:54:04</td>
+<td>0:55:12</td>
+<td>4.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Sovereigns IRC 1</td>
+<td>Powder Monkey</td>
+<td>IRL28898</td>
+<td>National YC</td>
+<td>Chris Moore, Mark Byrne and friends</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:00:22</td>
+<td>0:55:22</td>
+<td>0:55:29</td>
+<td>5.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Sovereigns IRC 1</td>
+<td>Storm</td>
+<td>IRL1141</td>
+<td>HYC/RSC</td>
+<td>Pat Kelly</td>
+<td>1.004</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:00:48</td>
+<td>0:55:48</td>
+<td>0:56:01</td>
+<td>6.0</td>
+<td>E</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Sovereigns IRC 1</td>
+<td>Karaboudjan</td>
+<td>GBR543R</td>
+<td>RNIYC, JOG</td>
+<td>Peter McConnell and Aaron Goodman-Simpson</td>
+<td>1.003</td>
+<td>&nbsp;</td>
+<td>J109</td>
+<td>12:05:00</td>
+<td>13:02:13</td>
+<td>0:57:13</td>
+<td>0:57:23</td>
+<td>7.0</td>
+<td>E</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Sovereigns IRC 1</td>
+<td>Tighey Boy</td>
+<td>IRL23315</td>
+<td>SHSC</td>
+<td>Tony O'Brien / Paul Coyne</td>
+<td>1.002</td>
+<td>&nbsp;</td>
+<td>J/109</td>
+<td>12:05:00</td>
+<td>13:05:28</td>
+<td>1:00:28</td>
+<td>1:00:35</td>
+<td>8.0</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:info@kyc.ie">info@kyc.ie</a></p>
+<p class="hardright"><a href="https://www.sovereignscup.com">www.sovereignscup.com</a><br /><a href="mailto:sovereigns@kyc.ie">sovereigns@kyc.ie</a></p>
+<p>Sailwave Scoring Software 2.38.02<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

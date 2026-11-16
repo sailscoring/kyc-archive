@@ -1,0 +1,1818 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for The Simply Blue Group Sovereigns Cup at Kinsale Yacht Club 2023</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img style="display:block; height:100px;"  src="https://www.kyc.ie/wp-content/uploads/2022/09/Sovereigns-Cup-2023-Colour.png "height=100"" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>The Simply Blue Group Sovereigns Cup</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img style="display:block; height:100px;" src="https://www.kyc.ie/wp-content/uploads/2022/09/Simply-Blue.png "height=100"" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 15:43 on June 24, 2023</h3>
+<h3 class="summarytitle" id="summarycoastal_irc">Coastal IRC Class / Division</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Rating system: TCF, Entries: 17, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class / Division</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>NewRating</th>
+<th><a class="racelink" href="#r1coastal_irc">Race 1</a></th>
+<th><a class="racelink" href="#r2coastal_irc">Race 2</a></th>
+<th><a class="racelink" href="#r3coastal_irc">Race 3</a></th>
+<th><a class="racelink" href="#r4coastal_irc">Race 4</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Coastal IRC</td>
+<td>Checkmate XX</td>
+<td>IRL66</td>
+<td>Howth YC</td>
+<td>Biggs/Cullen</td>
+<td>1.118</td>
+<td>&nbsp;</td>
+<td class="rank2">(2.0)</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>5.0</td>
+<td>3.0</td>
+<td>First 50</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Coastal IRC</td>
+<td>ValenTina</td>
+<td>IRL3721</td>
+<td>National YC and SHSC</td>
+<td>Johnny Treanor</td>
+<td>1.051</td>
+<td>&nbsp;</td>
+<td class="rank3">3.0</td>
+<td class="rank2">2.0</td>
+<td class="rank3">3.0</td>
+<td>(5.0)</td>
+<td>13.0</td>
+<td>8.0</td>
+<td>J 112E GP</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Coastal IRC</td>
+<td>El Gran Senor</td>
+<td>GBR4822R</td>
+<td>CCC</td>
+<td>Jonathan Anderson</td>
+<td>1.087</td>
+<td>&nbsp;</td>
+<td class="rank1">1.0</td>
+<td class="rank3">3.0</td>
+<td>5.0</td>
+<td>(10.0)</td>
+<td>19.0</td>
+<td>9.0</td>
+<td>J122E</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Coastal IRC</td>
+<td>Samatom</td>
+<td>GBR9244R</td>
+<td>Howth YC</td>
+<td>Robert Rendell</td>
+<td>1.133</td>
+<td>&nbsp;</td>
+<td>(4.0)</td>
+<td>4.0</td>
+<td class="rank2">2.0</td>
+<td>4.0</td>
+<td>14.0</td>
+<td>10.0</td>
+<td>GS44R</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Coastal IRC</td>
+<td>JellyBaby</td>
+<td>IRL9753</td>
+<td>Royal Cork YC</td>
+<td>Hugh Kelly, Simply Blue Group</td>
+<td>1.079</td>
+<td>&nbsp;</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>(7.0)</td>
+<td>21.0</td>
+<td>14.0</td>
+<td>J122</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>Coastal IRC</td>
+<td>Searcher</td>
+<td>IRL2729</td>
+<td>National YC</td>
+<td>Pete Smyth</td>
+<td>1.044</td>
+<td>&nbsp;</td>
+<td>(8.0)</td>
+<td>6.0</td>
+<td>7.0</td>
+<td class="rank2">2.0</td>
+<td>23.0</td>
+<td>15.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>Coastal IRC</td>
+<td>Spirit of Jacana</td>
+<td>IRL1335</td>
+<td>Carrickfergus Sailing Club</td>
+<td>Alan/Bruce/James Douglas</td>
+<td>1.096</td>
+<td>&nbsp;</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>6.0</td>
+<td>(11.0)</td>
+<td>31.0</td>
+<td>20.0</td>
+<td>J133</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>Coastal IRC</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>Kinsale YC</td>
+<td>Carroll Brothers</td>
+<td>1.017</td>
+<td>&nbsp;</td>
+<td>9.0</td>
+<td>(12.0)</td>
+<td>10.0</td>
+<td class="rank3">3.0</td>
+<td>34.0</td>
+<td>22.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>Coastal IRC</td>
+<td>HotCookie</td>
+<td>GBR7536R</td>
+<td>National YC</td>
+<td>John O'Gorman</td>
+<td>1.036</td>
+<td>&nbsp;</td>
+<td>(10.0)</td>
+<td>10.0</td>
+<td>8.0</td>
+<td>6.0</td>
+<td>34.0</td>
+<td>24.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="even summaryrow">
+<td>10th</td>
+<td>Coastal IRC</td>
+<td>Alpaca</td>
+<td>IRL36502</td>
+<td>Royal Cork YC</td>
+<td>Paul and Deirdre Tingle</td>
+<td>1.058</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+<td>9.0</td>
+<td>9.0</td>
+<td>(13.0)</td>
+<td>37.0</td>
+<td>24.0</td>
+<td>X4</td>
+</tr>
+<tr class="odd summaryrow">
+<td>11th</td>
+<td>Coastal IRC</td>
+<td>Justus</td>
+<td>IRL2067</td>
+<td>Kinsale YC</td>
+<td>Dan Buckley</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>(12.0)</td>
+<td>8.0</td>
+<td>12.0</td>
+<td>8.5</td>
+<td>40.5</td>
+<td>28.5</td>
+<td>J109</td>
+</tr>
+<tr class="even summaryrow">
+<td>12th</td>
+<td>Coastal IRC</td>
+<td>indecision</td>
+<td>IRL9898</td>
+<td>Royal Irish YC</td>
+<td>Hayes/Halpenny</td>
+<td>1.007</td>
+<td>&nbsp;</td>
+<td>(11.0)</td>
+<td>11.0</td>
+<td>11.0</td>
+<td>8.5</td>
+<td>41.5</td>
+<td>30.5</td>
+<td>J109</td>
+</tr>
+<tr class="odd summaryrow">
+<td>13th</td>
+<td>Coastal IRC</td>
+<td>Meridian</td>
+<td>IRL4076</td>
+<td>Kinsale YC</td>
+<td>Thomas Roche</td>
+<td>1.092</td>
+<td>&nbsp;</td>
+<td>(15.0)</td>
+<td>14.0</td>
+<td>13.0</td>
+<td>12.0</td>
+<td>54.0</td>
+<td>39.0</td>
+<td>Salona 45</td>
+</tr>
+<tr class="even summaryrow">
+<td>14th</td>
+<td>Coastal IRC</td>
+<td>D-TOX</td>
+<td>IRL13500</td>
+<td>Royal Irish YC</td>
+<td>K McStay, P Sherry & F McSwiney</td>
+<td>1.030</td>
+<td>&nbsp;</td>
+<td>13.0</td>
+<td>13.0</td>
+<td>14.0</td>
+<td>(18.0 RET)</td>
+<td>58.0</td>
+<td>40.0</td>
+<td>X-Yachts</td>
+</tr>
+<tr class="odd summaryrow">
+<td>15th</td>
+<td>Coastal IRC</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>Kinsale YC</td>
+<td>John Godkin</td>
+<td>1.084</td>
+<td>&nbsp;</td>
+<td>14.0</td>
+<td>(15.0)</td>
+<td>15.0</td>
+<td>14.0</td>
+<td>58.0</td>
+<td>43.0</td>
+<td>Dufour 44</td>
+</tr>
+<tr class="even summaryrow">
+<td>16th</td>
+<td>Coastal IRC</td>
+<td>Lisador</td>
+<td>IRl1295</td>
+<td>Garrykennedy Sailing Club</td>
+<td>Henry Hogg</td>
+<td>0.962</td>
+<td>&nbsp;</td>
+<td>(16.0)</td>
+<td>16.0</td>
+<td>16.0</td>
+<td>16.0 RDGA1</td>
+<td>64.0</td>
+<td>48.0</td>
+<td>Dehler 36</td>
+</tr>
+<tr class="odd summaryrow">
+<td>17th</td>
+<td>Coastal IRC</td>
+<td>An Fanai</td>
+<td>IRL1749</td>
+<td>Kinsale YC</td>
+<td>Pat Sparrow</td>
+<td>0.903</td>
+<td>&nbsp;</td>
+<td>(17.0)</td>
+<td>17.0</td>
+<td>17.0</td>
+<td>17.0 RDGA1</td>
+<td>68.0</td>
+<td>51.0</td>
+<td>Maree Haute Django 770</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1coastal_irc">Race 1 - Coastal IRC Class / Division&nbsp;-&nbsp;21/06/2023&nbsp;at&nbsp;12:00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 11:30:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class / Division</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>NewRating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Coastal IRC</td>
+<td>El Gran Senor</td>
+<td>GBR4822R</td>
+<td>CCC</td>
+<td>Jonathan Anderson</td>
+<td>1.087</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>14:47:00</td>
+<td>3:17:00</td>
+<td>3:34:08</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>J122E</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Coastal IRC</td>
+<td>Checkmate XX</td>
+<td>IRL66</td>
+<td>Howth YC</td>
+<td>Biggs/Cullen</td>
+<td>1.118</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>14:42:45</td>
+<td>3:12:45</td>
+<td>3:35:30</td>
+<td>0:01:13</td>
+<td>2.0</td>
+<td>First 50</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Coastal IRC</td>
+<td>ValenTina</td>
+<td>IRL3721</td>
+<td>National YC and SHSC</td>
+<td>Johnny Treanor</td>
+<td>1.051</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>14:56:47</td>
+<td>3:26:47</td>
+<td>3:37:20</td>
+<td>0:03:02</td>
+<td>3.0</td>
+<td>J 112E GP</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Coastal IRC</td>
+<td>Samatom</td>
+<td>GBR9244R</td>
+<td>Howth YC</td>
+<td>Robert Rendell</td>
+<td>1.133</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>14:41:50</td>
+<td>3:11:50</td>
+<td>3:37:21</td>
+<td>0:02:50</td>
+<td>4.0</td>
+<td>GS44R</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Coastal IRC</td>
+<td>JellyBaby</td>
+<td>IRL9753</td>
+<td>Royal Cork YC</td>
+<td>Hugh Kelly, Simply Blue Group</td>
+<td>1.079</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>14:53:21</td>
+<td>3:23:21</td>
+<td>3:39:25</td>
+<td>0:04:53</td>
+<td>5.0</td>
+<td>J122</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Coastal IRC</td>
+<td>Alpaca</td>
+<td>IRL36502</td>
+<td>Royal Cork YC</td>
+<td>Paul and Deirdre Tingle</td>
+<td>1.058</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>14:58:18</td>
+<td>3:28:18</td>
+<td>3:40:23</td>
+<td>0:05:54</td>
+<td>6.0</td>
+<td>X4</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Coastal IRC</td>
+<td>Spirit of Jacana</td>
+<td>IRL1335</td>
+<td>Carrickfergus Sailing Club</td>
+<td>Alan/Bruce/James Douglas</td>
+<td>1.096</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>14:51:34</td>
+<td>3:21:34</td>
+<td>3:40:55</td>
+<td>0:06:11</td>
+<td>7.0</td>
+<td>J133</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Coastal IRC</td>
+<td>Searcher</td>
+<td>IRL2729</td>
+<td>National YC</td>
+<td>Pete Smyth</td>
+<td>1.044</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:03:16</td>
+<td>3:33:16</td>
+<td>3:42:39</td>
+<td>0:08:09</td>
+<td>8.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Coastal IRC</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>Kinsale YC</td>
+<td>Carroll Brothers</td>
+<td>1.017</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:09:19</td>
+<td>3:39:19</td>
+<td>3:43:03</td>
+<td>0:08:45</td>
+<td>9.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Coastal IRC</td>
+<td>HotCookie</td>
+<td>GBR7536R</td>
+<td>National YC</td>
+<td>John O'Gorman</td>
+<td>1.036</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:06:15</td>
+<td>3:36:15</td>
+<td>3:44:02</td>
+<td>0:09:33</td>
+<td>10.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Coastal IRC</td>
+<td>indecision</td>
+<td>IRL9898</td>
+<td>Royal Irish YC</td>
+<td>Hayes/Halpenny</td>
+<td>1.007</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:13:14</td>
+<td>3:43:14</td>
+<td>3:44:48</td>
+<td>0:10:35</td>
+<td>11.0</td>
+<td>J109</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Coastal IRC</td>
+<td>Justus</td>
+<td>IRL2067</td>
+<td>Kinsale YC</td>
+<td>Dan Buckley</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:13:39</td>
+<td>3:43:39</td>
+<td>3:45:00</td>
+<td>0:10:47</td>
+<td>12.0</td>
+<td>J109</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Coastal IRC</td>
+<td>D-TOX</td>
+<td>IRL13500</td>
+<td>Royal Irish YC</td>
+<td>K McStay, P Sherry & F McSwiney</td>
+<td>1.030</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:09:31</td>
+<td>3:39:31</td>
+<td>3:46:06</td>
+<td>0:11:37</td>
+<td>13.0</td>
+<td>X-Yachts</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Coastal IRC</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>Kinsale YC</td>
+<td>John Godkin</td>
+<td>1.084</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:03:49</td>
+<td>3:33:49</td>
+<td>3:51:47</td>
+<td>0:16:16</td>
+<td>14.0</td>
+<td>Dufour 44</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Coastal IRC</td>
+<td>Meridian</td>
+<td>IRL4076</td>
+<td>Kinsale YC</td>
+<td>Thomas Roche</td>
+<td>1.092</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:05:53</td>
+<td>3:35:53</td>
+<td>3:55:45</td>
+<td>0:19:47</td>
+<td>15.0</td>
+<td>Salona 45</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Coastal IRC</td>
+<td>Lisador</td>
+<td>IRl1295</td>
+<td>Garrykennedy Sailing Club</td>
+<td>Henry Hogg</td>
+<td>0.962</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>15:41:42</td>
+<td>4:11:42</td>
+<td>4:02:08</td>
+<td>0:29:06</td>
+<td>16.0</td>
+<td>Dehler 36</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Coastal IRC</td>
+<td>An Fanai</td>
+<td>IRL1749</td>
+<td>Kinsale YC</td>
+<td>Pat Sparrow</td>
+<td>0.903</td>
+<td>&nbsp;</td>
+<td>11:30:00</td>
+<td>16:14:02</td>
+<td>4:44:02</td>
+<td>4:16:29</td>
+<td>0:46:53</td>
+<td>17.0</td>
+<td>Maree Haute Django 770</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2coastal_irc">Race 2 - Coastal IRC Class / Division&nbsp;-&nbsp;22/06/2023</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 11:56:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class / Division</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>NewRating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Coastal IRC</td>
+<td>Checkmate XX</td>
+<td>IRL66</td>
+<td>Howth YC</td>
+<td>Biggs/Cullen</td>
+<td>1.118</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:27:50</td>
+<td>3:31:50</td>
+<td>3:56:50</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>First 50</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Coastal IRC</td>
+<td>ValenTina</td>
+<td>IRL3721</td>
+<td>National YC and SHSC</td>
+<td>Johnny Treanor</td>
+<td>1.051</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:43:47</td>
+<td>3:47:47</td>
+<td>3:59:24</td>
+<td>0:02:27</td>
+<td>2.0</td>
+<td>J 112E GP</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Coastal IRC</td>
+<td>El Gran Senor</td>
+<td>GBR4822R</td>
+<td>CCC</td>
+<td>Jonathan Anderson</td>
+<td>1.087</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:37:01</td>
+<td>3:41:01</td>
+<td>4:00:15</td>
+<td>0:03:09</td>
+<td>3.0</td>
+<td>J122E</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Coastal IRC</td>
+<td>Samatom</td>
+<td>GBR9244R</td>
+<td>Howth YC</td>
+<td>Robert Rendell</td>
+<td>1.133</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:28:23</td>
+<td>3:32:23</td>
+<td>4:00:38</td>
+<td>0:03:21</td>
+<td>4.0</td>
+<td>GS44R</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Coastal IRC</td>
+<td>JellyBaby</td>
+<td>IRL9753</td>
+<td>Royal Cork YC</td>
+<td>Hugh Kelly, Simply Blue Group</td>
+<td>1.079</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:41:37</td>
+<td>3:45:37</td>
+<td>4:03:26</td>
+<td>0:06:08</td>
+<td>5.0</td>
+<td>J122</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Coastal IRC</td>
+<td>Searcher</td>
+<td>IRL2729</td>
+<td>National YC</td>
+<td>Pete Smyth</td>
+<td>1.044</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:49:49</td>
+<td>3:53:49</td>
+<td>4:04:06</td>
+<td>0:06:58</td>
+<td>6.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Coastal IRC</td>
+<td>Spirit of Jacana</td>
+<td>IRL1335</td>
+<td>Carrickfergus Sailing Club</td>
+<td>Alan/Bruce/James Douglas</td>
+<td>1.096</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:40:00</td>
+<td>3:44:00</td>
+<td>4:05:30</td>
+<td>0:07:55</td>
+<td>7.0</td>
+<td>J133</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Coastal IRC</td>
+<td>Justus</td>
+<td>IRL2067</td>
+<td>Kinsale YC</td>
+<td>Dan Buckley</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>16:00:43</td>
+<td>4:04:43</td>
+<td>4:06:11</td>
+<td>0:09:18</td>
+<td>8.0</td>
+<td>J109</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Coastal IRC</td>
+<td>Alpaca</td>
+<td>IRL36502</td>
+<td>Royal Cork YC</td>
+<td>Paul and Deirdre Tingle</td>
+<td>1.058</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:49:06</td>
+<td>3:53:06</td>
+<td>4:06:37</td>
+<td>0:09:15</td>
+<td>9.0</td>
+<td>X4</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Coastal IRC</td>
+<td>HotCookie</td>
+<td>GBR7536R</td>
+<td>National YC</td>
+<td>John O'Gorman</td>
+<td>1.036</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:54:12</td>
+<td>3:58:12</td>
+<td>4:06:47</td>
+<td>0:09:36</td>
+<td>10.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Coastal IRC</td>
+<td>indecision</td>
+<td>IRL9898</td>
+<td>Royal Irish YC</td>
+<td>Hayes/Halpenny</td>
+<td>1.007</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>16:03:34</td>
+<td>4:07:34</td>
+<td>4:09:18</td>
+<td>0:12:23</td>
+<td>11.0</td>
+<td>J109</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Coastal IRC</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>Kinsale YC</td>
+<td>Carroll Brothers</td>
+<td>1.017</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>16:02:01</td>
+<td>4:06:01</td>
+<td>4:10:12</td>
+<td>0:13:09</td>
+<td>12.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Coastal IRC</td>
+<td>D-TOX</td>
+<td>IRL13500</td>
+<td>Royal Irish YC</td>
+<td>K McStay, P Sherry & F McSwiney</td>
+<td>1.030</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>16:03:00</td>
+<td>4:07:00</td>
+<td>4:14:25</td>
+<td>0:17:04</td>
+<td>13.0</td>
+<td>X-Yachts</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Coastal IRC</td>
+<td>Meridian</td>
+<td>IRL4076</td>
+<td>Kinsale YC</td>
+<td>Thomas Roche</td>
+<td>1.092</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:52:03</td>
+<td>3:56:03</td>
+<td>4:17:46</td>
+<td>0:19:10</td>
+<td>14.0</td>
+<td>Salona 45</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Coastal IRC</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>Kinsale YC</td>
+<td>John Godkin</td>
+<td>1.084</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>15:54:01</td>
+<td>3:58:01</td>
+<td>4:18:01</td>
+<td>0:19:32</td>
+<td>15.0</td>
+<td>Dufour 44</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Coastal IRC</td>
+<td>Lisador</td>
+<td>IRl1295</td>
+<td>Garrykennedy Sailing Club</td>
+<td>Henry Hogg</td>
+<td>0.962</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>16:55:50</td>
+<td>4:59:50</td>
+<td>4:48:26</td>
+<td>0:53:39</td>
+<td>16.0</td>
+<td>Dehler 36</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Coastal IRC</td>
+<td>An Fanai</td>
+<td>IRL1749</td>
+<td>Kinsale YC</td>
+<td>Pat Sparrow</td>
+<td>0.903</td>
+<td>&nbsp;</td>
+<td>11:56:00</td>
+<td>17:24:48</td>
+<td>5:28:48</td>
+<td>4:56:54</td>
+<td>1:06:32</td>
+<td>17.0</td>
+<td>Maree Haute Django 770</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3coastal_irc">Race 3 - Coastal IRC Class / Division&nbsp;-&nbsp;24/06/2023</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 10:00:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class / Division</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>NewRating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Coastal IRC</td>
+<td>Checkmate XX</td>
+<td>IRL66</td>
+<td>Howth YC</td>
+<td>Biggs/Cullen</td>
+<td>1.118</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>11:54:28</td>
+<td>1:54:28</td>
+<td>2:07:58</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>First 50</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Coastal IRC</td>
+<td>Samatom</td>
+<td>GBR9244R</td>
+<td>Howth YC</td>
+<td>Robert Rendell</td>
+<td>1.133</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>11:53:35</td>
+<td>1:53:35</td>
+<td>2:08:41</td>
+<td>0:00:38</td>
+<td>2.0</td>
+<td>GS44R</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Coastal IRC</td>
+<td>ValenTina</td>
+<td>IRL3721</td>
+<td>National YC and SHSC</td>
+<td>Johnny Treanor</td>
+<td>1.051</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:02:41</td>
+<td>2:02:41</td>
+<td>2:08:56</td>
+<td>0:00:55</td>
+<td>3.0</td>
+<td>J 112E GP</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Coastal IRC</td>
+<td>JellyBaby</td>
+<td>IRL9753</td>
+<td>Royal Cork YC</td>
+<td>Hugh Kelly, Simply Blue Group</td>
+<td>1.079</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:00:08</td>
+<td>2:00:08</td>
+<td>2:09:37</td>
+<td>0:01:32</td>
+<td>4.0</td>
+<td>J122</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Coastal IRC</td>
+<td>El Gran Senor</td>
+<td>GBR4822R</td>
+<td>CCC</td>
+<td>Jonathan Anderson</td>
+<td>1.087</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>11:59:37</td>
+<td>1:59:37</td>
+<td>2:10:01</td>
+<td>0:01:53</td>
+<td>5.0</td>
+<td>J122E</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Coastal IRC</td>
+<td>Spirit of Jacana</td>
+<td>IRL1335</td>
+<td>Carrickfergus Sailing Club</td>
+<td>Alan/Bruce/James Douglas</td>
+<td>1.096</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>11:58:57</td>
+<td>1:58:57</td>
+<td>2:10:22</td>
+<td>0:02:11</td>
+<td>6.0</td>
+<td>J133</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Coastal IRC</td>
+<td>Searcher</td>
+<td>IRL2729</td>
+<td>National YC</td>
+<td>Pete Smyth</td>
+<td>1.044</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:05:06</td>
+<td>2:05:06</td>
+<td>2:10:36</td>
+<td>0:02:31</td>
+<td>7.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Coastal IRC</td>
+<td>HotCookie</td>
+<td>GBR7536R</td>
+<td>National YC</td>
+<td>John O'Gorman</td>
+<td>1.036</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:06:29</td>
+<td>2:06:29</td>
+<td>2:11:02</td>
+<td>0:02:57</td>
+<td>8.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Coastal IRC</td>
+<td>Alpaca</td>
+<td>IRL36502</td>
+<td>Royal Cork YC</td>
+<td>Paul and Deirdre Tingle</td>
+<td>1.058</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:04:29</td>
+<td>2:04:29</td>
+<td>2:11:42</td>
+<td>0:03:32</td>
+<td>9.0</td>
+<td>X4</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Coastal IRC</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>Kinsale YC</td>
+<td>Carroll Brothers</td>
+<td>1.017</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:10:01</td>
+<td>2:10:01</td>
+<td>2:12:14</td>
+<td>0:04:11</td>
+<td>10.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Coastal IRC</td>
+<td>indecision</td>
+<td>IRL9898</td>
+<td>Royal Irish YC</td>
+<td>Hayes/Halpenny</td>
+<td>1.007</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:11:28</td>
+<td>2:11:28</td>
+<td>2:12:23</td>
+<td>0:04:23</td>
+<td>11.0</td>
+<td>J109</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Coastal IRC</td>
+<td>Justus</td>
+<td>IRL2067</td>
+<td>Kinsale YC</td>
+<td>Dan Buckley</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:11:53</td>
+<td>2:11:53</td>
+<td>2:12:40</td>
+<td>0:04:40</td>
+<td>12.0</td>
+<td>J109</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Coastal IRC</td>
+<td>Meridian</td>
+<td>IRL4076</td>
+<td>Kinsale YC</td>
+<td>Thomas Roche</td>
+<td>1.092</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:02:37</td>
+<td>2:02:37</td>
+<td>2:13:54</td>
+<td>0:05:25</td>
+<td>13.0</td>
+<td>Salona 45</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Coastal IRC</td>
+<td>D-TOX</td>
+<td>IRL13500</td>
+<td>Royal Irish YC</td>
+<td>K McStay, P Sherry & F McSwiney</td>
+<td>1.030</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:10:26</td>
+<td>2:10:26</td>
+<td>2:14:21</td>
+<td>0:06:11</td>
+<td>14.0</td>
+<td>X-Yachts</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Coastal IRC</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>Kinsale YC</td>
+<td>John Godkin</td>
+<td>1.084</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:08:41</td>
+<td>2:08:41</td>
+<td>2:19:30</td>
+<td>0:10:38</td>
+<td>15.0</td>
+<td>Dufour 44</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Coastal IRC</td>
+<td>Lisador</td>
+<td>IRl1295</td>
+<td>Garrykennedy Sailing Club</td>
+<td>Henry Hogg</td>
+<td>0.962</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>12:26:24</td>
+<td>2:26:24</td>
+<td>2:20:50</td>
+<td>0:13:22</td>
+<td>16.0</td>
+<td>Dehler 36</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Coastal IRC</td>
+<td>An Fanai</td>
+<td>IRL1749</td>
+<td>Kinsale YC</td>
+<td>Pat Sparrow</td>
+<td>0.903</td>
+<td>&nbsp;</td>
+<td>10:00:00</td>
+<td>13:09:00</td>
+<td>3:09:00</td>
+<td>2:50:40</td>
+<td>0:47:17</td>
+<td>17.0</td>
+<td>Maree Haute Django 770</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4coastal_irc">Race 4 - Coastal IRC Class / Division&nbsp;-&nbsp;24/06/2023</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 12:20:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Class / Division</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Yacht Club</th>
+<th>Owner/Skipper</th>
+<th>Rating</th>
+<th>NewRating</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Yacht Make & Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Coastal IRC</td>
+<td>Checkmate XX</td>
+<td>IRL66</td>
+<td>Howth YC</td>
+<td>Biggs/Cullen</td>
+<td>1.118</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:41:54</td>
+<td>2:21:54</td>
+<td>2:38:39</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>First 50</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Coastal IRC</td>
+<td>Searcher</td>
+<td>IRL2729</td>
+<td>National YC</td>
+<td>Pete Smyth</td>
+<td>1.044</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:53:00</td>
+<td>2:33:00</td>
+<td>2:39:44</td>
+<td>0:01:03</td>
+<td>2.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Coastal IRC</td>
+<td>Chancer</td>
+<td>IRL1583</td>
+<td>Kinsale YC</td>
+<td>Carroll Brothers</td>
+<td>1.017</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:57:51</td>
+<td>2:37:51</td>
+<td>2:40:32</td>
+<td>0:01:51</td>
+<td>3.0</td>
+<td>Elan 40</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Coastal IRC</td>
+<td>Samatom</td>
+<td>GBR9244R</td>
+<td>Howth YC</td>
+<td>Robert Rendell</td>
+<td>1.133</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:42:02</td>
+<td>2:22:02</td>
+<td>2:40:55</td>
+<td>0:02:01</td>
+<td>4.0</td>
+<td>GS44R</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Coastal IRC</td>
+<td>ValenTina</td>
+<td>IRL3721</td>
+<td>National YC and SHSC</td>
+<td>Johnny Treanor</td>
+<td>1.051</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:53:11</td>
+<td>2:33:11</td>
+<td>2:41:00</td>
+<td>0:02:14</td>
+<td>5.0</td>
+<td>J 112E GP</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Coastal IRC</td>
+<td>HotCookie</td>
+<td>GBR7536R</td>
+<td>National YC</td>
+<td>John O'Gorman</td>
+<td>1.036</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:56:01</td>
+<td>2:36:01</td>
+<td>2:41:38</td>
+<td>0:02:53</td>
+<td>6.0</td>
+<td>Sunfast 3600</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Coastal IRC</td>
+<td>JellyBaby</td>
+<td>IRL9753</td>
+<td>Royal Cork YC</td>
+<td>Hugh Kelly, Simply Blue Group</td>
+<td>1.079</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:49:59</td>
+<td>2:29:59</td>
+<td>2:41:50</td>
+<td>0:02:57</td>
+<td>7.0</td>
+<td>J122</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Coastal IRC</td>
+<td>Justus</td>
+<td>IRL2067</td>
+<td>Kinsale YC</td>
+<td>Dan Buckley</td>
+<td>1.006</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>15:00:55</td>
+<td>2:40:55</td>
+<td>2:41:53</td>
+<td>0:03:13</td>
+<td>8.5</td>
+<td>J109</td>
+</tr>
+<tr class="odd racerow">
+<td>8</td>
+<td>Coastal IRC</td>
+<td>indecision</td>
+<td>IRL9898</td>
+<td>Royal Irish YC</td>
+<td>Hayes/Halpenny</td>
+<td>1.007</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>15:00:45</td>
+<td>2:40:45</td>
+<td>2:41:53</td>
+<td>0:03:13</td>
+<td>8.5</td>
+<td>J109</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Coastal IRC</td>
+<td>El Gran Senor</td>
+<td>GBR4822R</td>
+<td>CCC</td>
+<td>Jonathan Anderson</td>
+<td>1.087</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:50:39</td>
+<td>2:30:39</td>
+<td>2:43:45</td>
+<td>0:04:42</td>
+<td>10.0</td>
+<td>J122E</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Coastal IRC</td>
+<td>Spirit of Jacana</td>
+<td>IRL1335</td>
+<td>Carrickfergus Sailing Club</td>
+<td>Alan/Bruce/James Douglas</td>
+<td>1.096</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:50:24</td>
+<td>2:30:24</td>
+<td>2:44:50</td>
+<td>0:05:39</td>
+<td>11.0</td>
+<td>J133</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Coastal IRC</td>
+<td>Meridian</td>
+<td>IRL4076</td>
+<td>Kinsale YC</td>
+<td>Thomas Roche</td>
+<td>1.092</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:51:48</td>
+<td>2:31:48</td>
+<td>2:45:46</td>
+<td>0:06:31</td>
+<td>12.0</td>
+<td>Salona 45</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Coastal IRC</td>
+<td>Alpaca</td>
+<td>IRL36502</td>
+<td>Royal Cork YC</td>
+<td>Paul and Deirdre Tingle</td>
+<td>1.058</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:56:49</td>
+<td>2:36:49</td>
+<td>2:45:55</td>
+<td>0:06:52</td>
+<td>13.0</td>
+<td>X4</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Coastal IRC</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>Kinsale YC</td>
+<td>John Godkin</td>
+<td>1.084</td>
+<td>&nbsp;</td>
+<td>12:20:00</td>
+<td>14:53:29</td>
+<td>2:33:29</td>
+<td>2:46:23</td>
+<td>0:07:08</td>
+<td>14.0</td>
+<td>Dufour 44</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Coastal IRC</td>
+<td>Lisador</td>
+<td>IRl1295</td>
+<td>Garrykennedy Sailing Club</td>
+<td>Henry Hogg</td>
+<td>0.962</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RDGA1</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>16.0</td>
+<td>Dehler 36</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Coastal IRC</td>
+<td>An Fanai</td>
+<td>IRL1749</td>
+<td>Kinsale YC</td>
+<td>Pat Sparrow</td>
+<td>0.903</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RDGA1</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>17.0</td>
+<td>Maree Haute Django 770</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Coastal IRC</td>
+<td>D-TOX</td>
+<td>IRL13500</td>
+<td>Royal Irish YC</td>
+<td>K McStay, P Sherry & F McSwiney</td>
+<td>1.030</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>RET</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>18.0</td>
+<td>X-Yachts</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:info@kyc.ie">info@kyc.ie</a></p>
+<p class="hardright"><a href="http://www.sovereignscup.com">www.sovereignscup.com</a><br /><a href="mailto:sovereigns@kyc.ie">sovereigns@kyc.ie</a></p>
+<p>Sailwave Scoring Software 2.29.0<br /><a href="http://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

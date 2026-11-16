@@ -1,0 +1,503 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for Bertoletti Trophy Race 2024 at Kinsale Yacht Club 2024</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+</td>
+
+<td width="40%" align="center">
+<h1>Bertoletti Trophy Race 2024</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img style="display:block; height:100px;" src="https://i.imgur.com/oONyyoE.png" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 21:19 on July 26, 2024</h3>
+<p class="seriesnotes">
+RO : Michele Kennelly
+</p>
+<h3 class="racetitle" id="r1echo">Bertoletti Trophy - Echo Fleet&nbsp;-&nbsp;26/07/2024&nbsp;at&nbsp;19.00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="start" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>ECHO Std</th>
+<th>Start</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Echo</td>
+<td>Reavra Too</td>
+<td>IRL3300</td>
+<td>Kinsale Yacht Club</td>
+<td>Stephen Lysaght</td>
+<td>0.955</td>
+<td>19.00</td>
+<td>20:00:09</td>
+<td>1.00.09</td>
+<td>0.57.27</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Elan 333</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Echo</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>Kinsale Yacht Club</td>
+<td>David Riome</td>
+<td>0.905</td>
+<td>19.00</td>
+<td>20:04:55</td>
+<td>1.04.55</td>
+<td>0.58.45</td>
+<td>0.01.27</td>
+<td>2.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Echo</td>
+<td>Flora</td>
+<td>643</td>
+<td>Kinsale Yacht Club</td>
+<td>Bobby Nash</td>
+<td>0.825</td>
+<td>19.00</td>
+<td>20:11:58</td>
+<td>1.11.58</td>
+<td>0.59.22</td>
+<td>0.02.20</td>
+<td>3.0</td>
+<td>Squib</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Echo</td>
+<td>Apache</td>
+<td>1192C</td>
+<td>Kinsale Yacht Club</td>
+<td>Alan Mulcahy</td>
+<td>0.865</td>
+<td>19.00</td>
+<td>20:10:10</td>
+<td>1.10.10</td>
+<td>1.00.42</td>
+<td>0.03.45</td>
+<td>4.0</td>
+<td>Albin Express</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Echo</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>Kinsale Yacht Club</td>
+<td>John Stallard</td>
+<td>0.935</td>
+<td>19.00</td>
+<td>20:05:31</td>
+<td>1.05.31</td>
+<td>1.01.15</td>
+<td>0.04.05</td>
+<td>5.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Echo</td>
+<td>Gunsmoke II</td>
+<td>IRL329</td>
+<td>Kinsale Yacht Club</td>
+<td>Samuel Cohen</td>
+<td>0.905</td>
+<td>19.00</td>
+<td>20:07:50</td>
+<td>1.07.50</td>
+<td>1.01.23</td>
+<td>0.04.22</td>
+<td>6.0</td>
+<td>First 32</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Echo</td>
+<td>Cimarron</td>
+<td>IRL4002</td>
+<td>Kinsale Yacht Club</td>
+<td>David O'Sullivan</td>
+<td>1.035</td>
+<td>19.00</td>
+<td>20:00:10</td>
+<td>1.00.10</td>
+<td>1.02.16</td>
+<td>0.04.40</td>
+<td>7.0</td>
+<td>Xc 42</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Echo</td>
+<td>Nebulette</td>
+<td>98</td>
+<td>Kinsale Yacht Club</td>
+<td>Liz Bond</td>
+<td>0.825</td>
+<td>19.00</td>
+<td>20:15:33</td>
+<td>1.15.33</td>
+<td>1.02.20</td>
+<td>0.05.55</td>
+<td>8.0</td>
+<td>Squib</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Echo</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>Kinsale Yacht Club</td>
+<td>Padraig O'Donovan</td>
+<td>0.890</td>
+<td>19.00</td>
+<td>20:10:34</td>
+<td>1.10.34</td>
+<td>1.02.48</td>
+<td>0.06.01</td>
+<td>9.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Echo</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>Kinsale Yacht Club</td>
+<td>Anthony Scannell</td>
+<td>0.990</td>
+<td>19.00</td>
+<td>20:04:38</td>
+<td>1.04.38</td>
+<td>1.03.59</td>
+<td>0.06.37</td>
+<td>10.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Echo</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>Kinsale Yacht Club</td>
+<td>Patrick Beckett</td>
+<td>0.930</td>
+<td>19.00</td>
+<td>20:10:10</td>
+<td>1.10.10</td>
+<td>1.05.15</td>
+<td>0.08.24</td>
+<td>11.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Echo</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>Kinsale Yacht Club</td>
+<td>Siobhan Ryan</td>
+<td>1.000</td>
+<td>19.00</td>
+<td>20:05:42</td>
+<td>1.05.42</td>
+<td>1.05.42</td>
+<td>0.08.15</td>
+<td>12.0</td>
+<td>Elan 37</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Echo</td>
+<td>Starlet</td>
+<td>IRL6136</td>
+<td>Kinsale Yacht Club</td>
+<td>Albert O'Neill</td>
+<td>0.905</td>
+<td>19.00</td>
+<td>20:13:49</td>
+<td>1.13.49</td>
+<td>1.06.48</td>
+<td>0.10.21</td>
+<td>13.0</td>
+<td>Formula 28</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Echo</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>Kinsale Yacht Club</td>
+<td>Martin Hargrove</td>
+<td>0.885</td>
+<td>19.00</td>
+<td>20:16:59</td>
+<td>1.16.59</td>
+<td>1.08.08</td>
+<td>0.12.05</td>
+<td>14.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Echo</td>
+<td>Arc Angel</td>
+<td>IRL2141</td>
+<td>Kinsale Yacht Club</td>
+<td>William Roberts</td>
+<td>1.030</td>
+<td>19.00</td>
+<td>20:07:07</td>
+<td>1.07.07</td>
+<td>1.09.08</td>
+<td>0.11.21</td>
+<td>15.0</td>
+<td>Arcona 400</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Echo</td>
+<td>Wheels</td>
+<td>IRL2123</td>
+<td>Kinsale Yacht Club</td>
+<td>John Whelan</td>
+<td>1.030</td>
+<td>19.00</td>
+<td>20:09:36</td>
+<td>1.09.36</td>
+<td>1.11.41</td>
+<td>0.13.50</td>
+<td>16.0</td>
+<td>Sun Odyssey 42i</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Echo</td>
+<td>Odie</td>
+<td>IRL370</td>
+<td>Kinsale Yacht Club</td>
+<td>Anthony Griffin</td>
+<td>0.835</td>
+<td>19.00</td>
+<td>20:27:30</td>
+<td>1.27.30</td>
+<td>1.13.04</td>
+<td>0.18.42</td>
+<td>17.0</td>
+<td>Ruffian 23</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Echo</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>Kinsale Yacht Club</td>
+<td>Thomas Davis</td>
+<td>0.925</td>
+<td>19.00</td>
+<td>20:21:40</td>
+<td>1.21.40</td>
+<td>1.15.33</td>
+<td>0.19.34</td>
+<td>18.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Echo</td>
+<td>Tir na nOg</td>
+<td>IRL14774</td>
+<td>Kinsale Yacht Club</td>
+<td>Cathal Buckley</td>
+<td>0.900</td>
+<td>19.00</td>
+<td>20:24:10</td>
+<td>1.24.10</td>
+<td>1.15.45</td>
+<td>0.20.20</td>
+<td>19.0</td>
+<td>First 30 E</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://"></a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.34.00<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

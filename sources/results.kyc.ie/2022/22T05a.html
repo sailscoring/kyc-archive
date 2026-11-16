@@ -1,0 +1,882 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for Topper Traveller at KinsaleYacht Club 2022</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+//
+//  name=SocialShare.js
+//  dependencies=
+//  description=Add facebook and twitter sharing links.
+//  author=Colin Jenkins
+//  edited=Jon Eskdale
+//  version=1.1
+//  date=2020-09-19
+//  url=http://op12no2.me
+//  email=op12no2@gmail.com
+//  twitter=@op12no2
+//
+
+$(function() {
+
+  var fbimage = 'https://www.sailwave.com/media/facebook.png';
+  var fbshare = 'https://www.facebook.com/sharer/sharer.php?u=' + window.location;
+  var fblink  = '<a title="share on facebook" href="' + fbshare + '"><img src="' + fbimage + '"></a>'
+
+  var twimage = 'https://www.sailwave.com/media/twitter.png';
+  var twshare = 'https://twitter.com/intent/tweet?text=' + '%23' + encodeURIComponent($('title').text()) + '&url=' + window.location;
+  var twlink  = '<a title="share on twitter" href="' + twshare + '"><img src="' + twimage + '"></a>'
+
+  $('body').prepend(fblink + ' ' + twlink);
+
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+
+<div id="wrap">
+
+<img class="hardright" src="https://i.imgur.com/oONyyoE.png" alt="event burgee" />
+<img class="hardleft"  src="https://i.imgur.com/oONyyoE.png" alt="venue burgee" />
+
+<h1>Topper Traveller</h1>
+<h2>KinsaleYacht Club</h2>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 12:06 on May 10, 2022</h3>
+<h3 class="summarytitle">Overall</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Entries: 45, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="13">
+<col class="rank" />
+<col class="fleet" />
+<col class="class" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="helmsex" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Rig</th>
+<th>SailNo</th>
+<th>Club</th>
+<th>Helm Name</th>
+<th>Helm Sex</th>
+<th>Race 1</th>
+<th>Race 2</th>
+<th>Race 3</th>
+<th>Race 4</th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48033</td>
+<td>RCYC</td>
+<td>Liam Duggan</td>
+<td>Male</td>
+<td class="rank1">(1.0)</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>4.0</td>
+<td>3.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48674</td>
+<td>NYC / BYC</td>
+<td>Ella Fitzgerald</td>
+<td>Female</td>
+<td class="rank3">3.0</td>
+<td>(9.0)</td>
+<td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td>16.0</td>
+<td>7.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47082</td>
+<td>WHBTC / WHSC</td>
+<td>Peter Kenny</td>
+<td>Male</td>
+<td>(8.0)</td>
+<td class="rank2">2.0</td>
+<td>8.0</td>
+<td>4.0</td>
+<td>22.0</td>
+<td>14.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48455</td>
+<td>RCYC</td>
+<td>Daniel O'Leary</td>
+<td>Male</td>
+<td>4.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>(8.0)</td>
+<td>22.0</td>
+<td>14.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47942</td>
+<td>RCYC / MBSC</td>
+<td>Ellen Bruen</td>
+<td>Female</td>
+<td>5.0</td>
+<td>8.0</td>
+<td class="rank3">3.0</td>
+<td>(12.0)</td>
+<td>28.0</td>
+<td>16.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47804</td>
+<td>RCYC</td>
+<td>Julie O'Neill</td>
+<td>Female</td>
+<td>(16.0)</td>
+<td>12.0</td>
+<td>4.0</td>
+<td class="rank3">3.0</td>
+<td>35.0</td>
+<td>19.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>48365</td>
+<td>RCYC / TBSC</td>
+<td>Riona McMorrow Moriarty</td>
+<td>Female</td>
+<td>6.0</td>
+<td class="rank3">3.0</td>
+<td>17.0</td>
+<td>(21.0)</td>
+<td>47.0</td>
+<td>26.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48873</td>
+<td>RCYC</td>
+<td>Abigail Shorten</td>
+<td>Female</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>12.0</td>
+<td>(29.0)</td>
+<td>55.0</td>
+<td>26.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>48615</td>
+<td>RCYC</td>
+<td>Shane Collins</td>
+<td>Male</td>
+<td>9.0</td>
+<td>(19.0)</td>
+<td>10.0</td>
+<td>7.0</td>
+<td>45.0</td>
+<td>26.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>10th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48867</td>
+<td>WHBTC / WHSC</td>
+<td>Peter Doyle</td>
+<td>Male</td>
+<td>17.0</td>
+<td>4.0</td>
+<td>6.0</td>
+<td>(23.0)</td>
+<td>50.0</td>
+<td>27.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>11th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48119</td>
+<td>RCYC</td>
+<td>Craig Jnr O'Neill</td>
+<td>Male</td>
+<td>11.0</td>
+<td>11.0</td>
+<td>(15.0)</td>
+<td>6.0</td>
+<td>43.0</td>
+<td>28.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>12th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>48460</td>
+<td>WHSC</td>
+<td>Eimear Quinlan</td>
+<td>Female</td>
+<td>10.0</td>
+<td>(46.0 BFD)</td>
+<td>9.0</td>
+<td>9.0</td>
+<td>74.0</td>
+<td>28.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>13th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48603</td>
+<td>WHSC</td>
+<td>Julia McConnell</td>
+<td>Female</td>
+<td>(46.0 UFD)</td>
+<td>6.0</td>
+<td>11.0</td>
+<td>15.0</td>
+<td>78.0</td>
+<td>32.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>14th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>44999</td>
+<td>KYC</td>
+<td>Joseph Gleeson</td>
+<td>Male</td>
+<td>(18.0)</td>
+<td>16.0</td>
+<td>14.0</td>
+<td>5.0</td>
+<td>53.0</td>
+<td>35.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>15th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48872</td>
+<td>RCYC</td>
+<td>Sarah Kiely</td>
+<td>Female</td>
+<td>(46.0 UFD)</td>
+<td>14.0</td>
+<td>7.0</td>
+<td>16.0</td>
+<td>83.0</td>
+<td>37.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>16th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47579</td>
+<td>WHSC</td>
+<td>Sarah Clooney</td>
+<td>Female</td>
+<td>15.0</td>
+<td>10.0</td>
+<td>13.0</td>
+<td>(20.0)</td>
+<td>58.0</td>
+<td>38.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>17th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48187</td>
+<td>RCYC</td>
+<td>Fionn Daly</td>
+<td>Male</td>
+<td>12.0</td>
+<td>13.0</td>
+<td>(24.5)</td>
+<td>14.0</td>
+<td>63.5</td>
+<td>39.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>18th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>47801</td>
+<td>RCYC</td>
+<td>Daisy Walsh</td>
+<td>Female</td>
+<td>14.0</td>
+<td>15.0</td>
+<td>(16.0)</td>
+<td>11.0</td>
+<td>56.0</td>
+<td>40.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>19th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47639</td>
+<td>RCYC</td>
+<td>Muireann Fitzpatrick</td>
+<td>Female</td>
+<td>13.0</td>
+<td>(23.0)</td>
+<td>21.0</td>
+<td>10.0</td>
+<td>67.0</td>
+<td>44.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>20th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>GBR 4730</td>
+<td>RCYC</td>
+<td>Tommy Hiras</td>
+<td>Male</td>
+<td>20.0</td>
+<td>20.0</td>
+<td>(26.5)</td>
+<td>13.0</td>
+<td>79.5</td>
+<td>53.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>21st</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>47839</td>
+<td>WHSC</td>
+<td>Christopher Plant</td>
+<td>Male</td>
+<td>(26.0)</td>
+<td>17.0</td>
+<td>18.0</td>
+<td>18.0</td>
+<td>79.0</td>
+<td>53.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>22nd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47140</td>
+<td>RCYC</td>
+<td>Rebecca Woodroffe</td>
+<td>Female</td>
+<td>19.0</td>
+<td>(25.0)</td>
+<td>19.0</td>
+<td>22.0</td>
+<td>85.0</td>
+<td>60.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>23rd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48016</td>
+<td>RCYC</td>
+<td>Ella O'Neill</td>
+<td>Female</td>
+<td>21.0</td>
+<td>(22.0)</td>
+<td>20.0</td>
+<td>19.0</td>
+<td>82.0</td>
+<td>60.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>24th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>47760</td>
+<td>RCYC</td>
+<td>Ellen McDonagh</td>
+<td>Female</td>
+<td>(31.0)</td>
+<td>18.0</td>
+<td>28.0</td>
+<td>24.0</td>
+<td>101.0</td>
+<td>70.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>25th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>47721</td>
+<td>RCYC</td>
+<td>Zoe Rock</td>
+<td>Female</td>
+<td>24.0</td>
+<td>31.0</td>
+<td>(34.0)</td>
+<td>17.0</td>
+<td>106.0</td>
+<td>72.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>26th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>GBR 47003</td>
+<td>RCYC</td>
+<td>Michael Egan</td>
+<td>Male</td>
+<td>23.0</td>
+<td>(28.0)</td>
+<td>24.5</td>
+<td>28.0</td>
+<td>103.5</td>
+<td>75.5</td>
+</tr>
+<tr class="odd summaryrow">
+<td>27th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>40855</td>
+<td>KYC</td>
+<td>Rowan O'Donohue</td>
+<td>Male</td>
+<td>25.0</td>
+<td>21.0</td>
+<td>(31.0)</td>
+<td>30.0</td>
+<td>107.0</td>
+<td>76.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>28th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>4805</td>
+<td>KYC</td>
+<td>Robert Hughes</td>
+<td>Male</td>
+<td>28.5</td>
+<td>(32.0)</td>
+<td>23.0</td>
+<td>25.0</td>
+<td>108.5</td>
+<td>76.5</td>
+</tr>
+<tr class="odd summaryrow">
+<td>29th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>48032</td>
+<td>LDYC</td>
+<td>Eimear Keogh</td>
+<td>Female</td>
+<td>22.0</td>
+<td>26.0</td>
+<td>29.0</td>
+<td>(32.0)</td>
+<td>109.0</td>
+<td>77.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>30th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>47716</td>
+<td>RCYC</td>
+<td>Gwen Barry</td>
+<td>Female</td>
+<td>(32.0)</td>
+<td>24.0</td>
+<td>26.5</td>
+<td>27.0</td>
+<td>109.5</td>
+<td>77.5</td>
+</tr>
+<tr class="odd summaryrow">
+<td>31st</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>45308</td>
+<td>LDYC</td>
+<td>Anna Furno</td>
+<td>Female</td>
+<td>(46.0 UFD)</td>
+<td>30.0</td>
+<td>22.0</td>
+<td>26.0</td>
+<td>124.0</td>
+<td>78.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>32nd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47635</td>
+<td>KYC</td>
+<td>Lucy Foster</td>
+<td>Female</td>
+<td>27.0</td>
+<td>27.0</td>
+<td>30.0</td>
+<td>(46.0 RET)</td>
+<td>130.0</td>
+<td>84.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>33rd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>46552</td>
+<td>KYC</td>
+<td>Pierce Hanley</td>
+<td>Male</td>
+<td>30.0</td>
+<td>29.0</td>
+<td>(33.0)</td>
+<td>31.0</td>
+<td>123.0</td>
+<td>90.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>34th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>45408</td>
+<td>KYC</td>
+<td>Annabelle Harte</td>
+<td>Female</td>
+<td>28.5</td>
+<td>(36.0)</td>
+<td>32.0</td>
+<td>33.0</td>
+<td>129.5</td>
+<td>93.5</td>
+</tr>
+<tr class="odd summaryrow">
+<td>35th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>GBR 44433</td>
+<td>WHSC</td>
+<td>Isabelle Passberger</td>
+<td>Female</td>
+<td class="rank2">2.0</td>
+<td>(46.0 DNC)</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>140.0</td>
+<td>94.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>36th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>8055</td>
+<td>KYC</td>
+<td>Beau Doyle</td>
+<td>Male</td>
+<td>33.0</td>
+<td>34.0</td>
+<td>35.0</td>
+<td>(46.0 DNC)</td>
+<td>148.0</td>
+<td>102.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>37th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47785</td>
+<td>KYC</td>
+<td>Rachel Bogue</td>
+<td>Female</td>
+<td>(46.0 DNC)</td>
+<td>33.0</td>
+<td>38.0</td>
+<td>34.0</td>
+<td>151.0</td>
+<td>105.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>38th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>44586</td>
+<td>KYC</td>
+<td>Sophie Harte</td>
+<td>Female</td>
+<td>34.0</td>
+<td>35.0</td>
+<td>36.0</td>
+<td>(46.0 DNC)</td>
+<td>151.0</td>
+<td>105.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>39th</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>46096</td>
+<td>WHBTC / WHSC</td>
+<td>Anna Doyle</td>
+<td>Female</td>
+<td>35.0</td>
+<td>(46.0 RET)</td>
+<td>37.0</td>
+<td>35.0</td>
+<td>153.0</td>
+<td>107.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>40th</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47951</td>
+<td>RCYC</td>
+<td>Sami Flannery</td>
+<td>Male</td>
+<td>36.0</td>
+<td>(46.0 DNC)</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>174.0</td>
+<td>128.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>41st</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>48197</td>
+<td>RCYC</td>
+<td>Ruby Foley</td>
+<td>Female</td>
+<td>37.0</td>
+<td>(46.0 DNC)</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>175.0</td>
+<td>129.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>42nd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>47920</td>
+<td>WHSC / RCYC</td>
+<td>Eoin Byrne</td>
+<td>Male</td>
+<td>(46.0 DNC)</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>184.0</td>
+<td>138.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>42nd</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>48017</td>
+<td>&nbsp;</td>
+<td>Robyn Blake</td>
+<td>Female</td>
+<td>(46.0 DNC)</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>184.0</td>
+<td>138.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>42nd</td>
+<td>Youth</td>
+<td>Full Sail</td>
+<td>43991</td>
+<td>RCYC</td>
+<td>Sam Kelleher</td>
+<td>Male</td>
+<td>(46.0 DNC)</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>184.0</td>
+<td>138.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>42nd</td>
+<td>Junior</td>
+<td>Full Sail</td>
+<td>40859</td>
+<td>KYC</td>
+<td>Phelim Hanley</td>
+<td>Male</td>
+<td>(46.0 DNC)</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>46.0 DNC</td>
+<td>184.0</td>
+<td>138.0</td>
+</tr>
+</tbody>
+</table>
+<p class="seriesnotes">
+RO : John Stallard
+</p>
+
+<p class="hardleft"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.29.0<br /><a href="http://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

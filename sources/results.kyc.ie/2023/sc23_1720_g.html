@@ -1,0 +1,683 @@
+
+
+
+<!doctype html>
+
+<head>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-control" content="no-cache">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+
+<title>Sailwave results for The Simply Blue Group Sovereigns Cup at 1720 European Championships 2023</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+//
+//  name=SocialShare.js
+//  dependencies=
+//  description=Add facebook and twitter sharing links.
+//  author=Colin Jenkins
+//  edited=Jon Eskdale
+//  version=1.1
+//  date=2020-09-19
+//  url=http://op12no2.me
+//  email=op12no2@gmail.com
+//  twitter=@op12no2
+//
+
+$(function() {
+
+  var fbimage = 'https://www.sailwave.com/media/facebook.png';
+  var fbshare = 'https://www.facebook.com/sharer/sharer.php?u=' + window.location;
+  var fblink  = '<a title="share on facebook" href="' + fbshare + '"><img src="' + fbimage + '"></a>'
+
+  var twimage = 'https://www.sailwave.com/media/twitter.png';
+  var twshare = 'https://twitter.com/intent/tweet?text=' + '%23' + encodeURIComponent($('title').text()) + '&url=' + window.location;
+  var twlink  = '<a title="share on twitter" href="' + twshare + '"><img src="' + twimage + '"></a>'
+
+  $('body').prepend(fblink + ' ' + twlink);
+
+});
+</script>
+
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img style="display:block; height:100px;"  src="https://www.kyc.ie/wp-content/uploads/2022/09/Sovereigns-Cup-2023-Colour.png "height=100"" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>The Simply Blue Group Sovereigns Cup</h1>
+<h2>1720 European Championships</h2>
+</td>
+
+<td width="30%">
+<img style="display:block; height:100px;" src="https://www.kyc.ie/wp-content/uploads/2022/09/Simply-Blue.png "height=100"" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 17:42 on June 24, 2023</h3>
+<h3 class="summarytitle">Overall</h3>
+<div class="caption summarycaption">Sailed: 9, Discards: 1, To count: 8, Entries: 24, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="17">
+<col class="rank" />
+<col class="boat" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="club" />
+<col class="notes" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Owner/Skipper</th>
+<th>Yacht Club</th>
+<th>Gold / Silver</th>
+<th>Race 1</th>
+<th>Race 2</th>
+<th>R3</th>
+<th>R4</th>
+<th>R5</th>
+<th>R6</th>
+<th>R7</th>
+<th>Race 8</th>
+<th>R9</th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Rope Dock Atara</td>
+<td>IRL2000</td>
+<td>Ross & Robbie McBearla</td>
+<td>Howth YC/Royal Cork YC</td>
+<td>&nbsp;</td>
+<td>(9.0)</td>
+<td>4.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>5.0</td>
+<td class="rank1">1.0</td>
+<td>8.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>31.0</td>
+<td>22.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Root 1</td>
+<td>IRL1848</td>
+<td>Julian Hughes</td>
+<td>WHSC</td>
+<td>&nbsp;</td>
+<td class="rank1">1.0</td>
+<td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td>6.0</td>
+<td>(25.0 OCS)</td>
+<td class="rank2">2.0</td>
+<td>14.0</td>
+<td class="rank2">2.0</td>
+<td>56.0</td>
+<td>31.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Spiced Beef</td>
+<td>IRL1808</td>
+<td>Fionn Lyden</td>
+<td>Baltimore Sailing Club</td>
+<td>&nbsp;</td>
+<td>6.0</td>
+<td class="rank3">3.0</td>
+<td>6.0</td>
+<td>(14.0)</td>
+<td>4.0</td>
+<td class="rank2">2.0</td>
+<td class="rank3">3.0</td>
+<td>5.0</td>
+<td class="rank3">3.0</td>
+<td>46.0</td>
+<td>32.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Dutch Courage</td>
+<td>IRL1771</td>
+<td>Robert O’Leary</td>
+<td>Baltimore Sailing Club</td>
+<td>&nbsp;</td>
+<td>7.0</td>
+<td>8.0</td>
+<td>8.0</td>
+<td>9.0</td>
+<td>(18.0)</td>
+<td>4.0</td>
+<td>4.0</td>
+<td class="rank2">2.0</td>
+<td>6.0</td>
+<td>66.0</td>
+<td>48.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Full Irish</td>
+<td>IRL1748</td>
+<td>Dave Kenefick</td>
+<td>Royal Cork YC</td>
+<td>&nbsp;</td>
+<td>5.0</td>
+<td>16.0</td>
+<td class="rank3">3.0</td>
+<td>(17.0)</td>
+<td>8.0</td>
+<td>9.0</td>
+<td class="rank1">1.0</td>
+<td class="rank3">3.0</td>
+<td>10.0</td>
+<td>72.0</td>
+<td>55.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>After Headcase</td>
+<td>IRL1797</td>
+<td>Dickson, Mulloy, Ryan, Glynn, O’Byrne</td>
+<td>LRYC, MSC, Howth YC</td>
+<td>&nbsp;</td>
+<td>4.0</td>
+<td class="rank1">1.0</td>
+<td>4.0</td>
+<td>10.0</td>
+<td>12.0</td>
+<td>(25.0 OCS)</td>
+<td>6.0</td>
+<td>4.0</td>
+<td>14.0</td>
+<td>80.0</td>
+<td>55.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>Antix</td>
+<td>IRL1807</td>
+<td>Anthony O Leary</td>
+<td>Royal Cork YC</td>
+<td>&nbsp;</td>
+<td>10.0</td>
+<td>13.0</td>
+<td>(25.0 RET)</td>
+<td class="rank3">3.0</td>
+<td class="rank2">2.0</td>
+<td>5.0</td>
+<td>25.0 OCS</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>94.0</td>
+<td>69.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>Fools Gold</td>
+<td>IRL1749</td>
+<td>Rob McConnell</td>
+<td>WHSC</td>
+<td>&nbsp;</td>
+<td class="rank2">2.0</td>
+<td>12.0</td>
+<td>12.0</td>
+<td>(16.0)</td>
+<td>9.0</td>
+<td class="rank3">3.0</td>
+<td>15.0</td>
+<td>12.0</td>
+<td>7.0</td>
+<td>88.0</td>
+<td>72.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>AMR</td>
+<td>IRL1726</td>
+<td>Donagh Good</td>
+<td>Royal Cork YC</td>
+<td>&nbsp;</td>
+<td class="rank3">3.0</td>
+<td>5.0</td>
+<td>13.0</td>
+<td>15.0</td>
+<td>15.0</td>
+<td>12.0</td>
+<td>5.0</td>
+<td>(16.0)</td>
+<td>8.0</td>
+<td>92.0</td>
+<td>76.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>10th</td>
+<td>No Show</td>
+<td>IRL1775</td>
+<td>Kenneth Rumball</td>
+<td>Royal Irish YC</td>
+<td>&nbsp;</td>
+<td>15.0</td>
+<td>11.0</td>
+<td>9.0</td>
+<td>6.0</td>
+<td>13.0</td>
+<td>15.0 SCP30</td>
+<td>11.0</td>
+<td>(17.0)</td>
+<td>4.0</td>
+<td>101.0</td>
+<td>84.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>11th</td>
+<td>Elder Lemon</td>
+<td>IRL2888</td>
+<td>Robert Dix</td>
+<td>Baltimore SC/Howth YC</td>
+<td>&nbsp;</td>
+<td>(18.0)</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>18.0</td>
+<td class="rank1">1.0</td>
+<td>13.0</td>
+<td>13.0</td>
+<td>15.0</td>
+<td>13.0</td>
+<td>103.0</td>
+<td>85.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>12th</td>
+<td>Smile 'n' Wave</td>
+<td>IRL1722</td>
+<td>Ben Cooke</td>
+<td>BSC / Royal St.George YC</td>
+<td>&nbsp;</td>
+<td>17.0</td>
+<td>6.0</td>
+<td>12.1 RDGc</td>
+<td>4.0</td>
+<td>(21.0)</td>
+<td>15.0</td>
+<td>9.0</td>
+<td>10.0</td>
+<td>15.0</td>
+<td>109.1</td>
+<td>88.1</td>
+</tr>
+<tr class="odd summaryrow">
+<td>13th</td>
+<td>Big Bad Wolf</td>
+<td>IRL1793</td>
+<td>Davie Ryan</td>
+<td>Royal Irish YC</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>(18.0)</td>
+<td>14.0</td>
+<td>7.0</td>
+<td>10.0</td>
+<td>8.0</td>
+<td>16.0</td>
+<td>8.0</td>
+<td>16.0</td>
+<td>108.0</td>
+<td>90.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>14th</td>
+<td>El Diablo</td>
+<td>IRL1812</td>
+<td>Ben Scallan</td>
+<td>WHBTC</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>15.0</td>
+<td>11.0</td>
+<td>11.0</td>
+<td>11.0</td>
+<td>14.0</td>
+<td>(25.0 OCS)</td>
+<td>11.0</td>
+<td>9.0</td>
+<td>115.0</td>
+<td>90.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>15th</td>
+<td>ZING</td>
+<td>IRL1792</td>
+<td>Padraig Byrne & Don Wilson</td>
+<td>Royal Cork YC</td>
+<td>&nbsp;</td>
+<td>16.0</td>
+<td>10.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>16.0</td>
+<td>(20.0)</td>
+<td>19.0</td>
+<td>9.0</td>
+<td>11.0</td>
+<td>113.0</td>
+<td>93.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>16th</td>
+<td>MO</td>
+<td>IRL1784</td>
+<td>Aidan Lynch, Rory Lynch</td>
+<td>Baltimore SC</td>
+<td>&nbsp;</td>
+<td>14.0</td>
+<td>20.0</td>
+<td>10.0</td>
+<td>8.0</td>
+<td>14.0</td>
+<td>(21.0)</td>
+<td>7.0</td>
+<td>7.0</td>
+<td>18.0</td>
+<td>119.0</td>
+<td>98.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>17th</td>
+<td>Breaking Bad</td>
+<td>IRL1769</td>
+<td>Walsh/Brownlow</td>
+<td>Royal Cork YC</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>14.0</td>
+<td>17.0</td>
+<td>(24.0)</td>
+<td>7.0</td>
+<td>11.0</td>
+<td>12.0</td>
+<td>13.0</td>
+<td>12.0</td>
+<td>122.0</td>
+<td>98.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>18th</td>
+<td>T-Bone</td>
+<td>IRL1790</td>
+<td>Durcan / O Shea</td>
+<td>Royal Cork YC</td>
+<td>&nbsp;</td>
+<td>13.0</td>
+<td>9.0</td>
+<td>16.0</td>
+<td>12.0</td>
+<td class="rank3">3.0</td>
+<td>19.0</td>
+<td>14.0</td>
+<td>(22.0)</td>
+<td>17.0</td>
+<td>125.0</td>
+<td>103.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>19th</td>
+<td>Dutch Gold</td>
+<td>IRL2020</td>
+<td>Michael O'Sullivan</td>
+<td>Kinsale YC</td>
+<td>&nbsp;</td>
+<td>20.0</td>
+<td>21.0</td>
+<td>18.0</td>
+<td>13.0</td>
+<td>17.0</td>
+<td>6.0</td>
+<td>10.0</td>
+<td>21.0</td>
+<td>(25.0 RET)</td>
+<td>151.0</td>
+<td>126.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>20th</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>B Nash, M Walsh, D Scott & P Murphy</td>
+<td>Kinsale YC</td>
+<td>&nbsp;</td>
+<td>19.0</td>
+<td>17.0</td>
+<td>21.0</td>
+<td>19.0</td>
+<td>(24.0)</td>
+<td>17.0</td>
+<td>18.0</td>
+<td>19.0</td>
+<td>19.0</td>
+<td>173.0</td>
+<td>149.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>21st</td>
+<td>Mini Apple</td>
+<td>IRL1780</td>
+<td>Dave Love</td>
+<td>Royal Cork YC</td>
+<td>&nbsp;</td>
+<td>(23.0)</td>
+<td>22.0</td>
+<td>15.0</td>
+<td>21.0</td>
+<td>19.0</td>
+<td>16.0</td>
+<td>17.0</td>
+<td>20.0</td>
+<td>20.0</td>
+<td>173.0</td>
+<td>150.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>22nd</td>
+<td>Live Wire</td>
+<td>IRL1755</td>
+<td>BSC U25</td>
+<td>Baltimore Sailing Club</td>
+<td>&nbsp;</td>
+<td>21.0</td>
+<td>19.0</td>
+<td>19.0</td>
+<td>(23.0)</td>
+<td>22.0</td>
+<td>10.0</td>
+<td>21.0</td>
+<td>18.0</td>
+<td>22.0</td>
+<td>175.0</td>
+<td>152.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>23rd</td>
+<td>Darkside</td>
+<td>IRL172020</td>
+<td>Hodge & Miller</td>
+<td>SCYC</td>
+<td>&nbsp;</td>
+<td>22.0</td>
+<td>24.0</td>
+<td>20.0</td>
+<td>22.0</td>
+<td>20.0</td>
+<td>18.0</td>
+<td>(25.0 DNC)</td>
+<td>25.0 DNC</td>
+<td>25.0 DNC</td>
+<td>201.0</td>
+<td>176.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>24th</td>
+<td>Rush</td>
+<td>IRL1823</td>
+<td>Niall Power/Ian Kelly</td>
+<td>WHSC</td>
+<td>&nbsp;</td>
+<td>24.0</td>
+<td>23.0</td>
+<td>22.0</td>
+<td>20.0</td>
+<td>23.0</td>
+<td>(25.0 OCS)</td>
+<td>20.0</td>
+<td>23.0</td>
+<td>21.0</td>
+<td>201.0</td>
+<td>176.0</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="http://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:info@kyc.ie">info@kyc.ie</a></p>
+<p class="hardright"><a href="http://www.sovereignscup.com">www.sovereignscup.com</a><br /><a href="mailto:sovereigns@kyc.ie">sovereigns@kyc.ie</a></p>
+<p>Sailwave Scoring Software 2.29.0<br /><a href="http://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

@@ -1,0 +1,5654 @@
+{
+  "series": [
+    {
+      "key": "kyc-2019-2-4mr-open-irish-nationals",
+      "season": "2019",
+      "slug": "2-4mr-open-irish-nationals",
+      "name": "2.4mR Open Irish Nationals 2019",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19SB_24Natos.html",
+          "title": "2.4mR Open Irish Nationals"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-at-home",
+      "season": "2019",
+      "slug": "at-home",
+      "name": "At Home 2019",
+      "pages": [
+        {
+          "name": "Cruisers",
+          "url": "https://results.kyc.ie/2019/19CAtHomeos.html",
+          "title": "KYC At Home - IRC",
+          "raceSections": [
+            {
+              "raceTitle": "KYC At Home - IRC 1 & 2 Fleet - 15/09/2019",
+              "name": "IRC 1 & 2 Fleet"
+            },
+            {
+              "raceTitle": "KYC At Home - IRC 3 Fleet - 15/09/2019",
+              "name": "IRC 3 Fleet"
+            }
+          ],
+          "slug": "cruisers"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2019/19WAtHomeos.html",
+          "title": "At Home",
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-bertoletti-trophy",
+      "season": "2019",
+      "slug": "bertoletti-trophy",
+      "name": "Bertoletti Trophy 2019",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Bertoletti Family",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19A061os.html",
+          "title": "Kinsale Yacht Club - 2019 All In Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-christmas-regatta",
+      "season": "2019",
+      "slug": "christmas-regatta",
+      "name": "Christmas Regatta 2019",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2019/19T121os.html",
+          "title": "Custom Rigging Christmas Regatta",
+          "slug": "toppers"
+        },
+        {
+          "name": "Lasers",
+          "url": "https://results.kyc.ie/2019/19L121os.html",
+          "title": "Custom Rigging Christmas Regatta - Laser",
+          "slug": "lasers"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-craemer-stockford-trophy",
+      "season": "2019",
+      "slug": "craemer-stockford-trophy",
+      "name": "Craemer Stockford 2019",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19A051os.html",
+          "title": "Kinsale Yacht Club - 2019 All In Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-daunt-race",
+      "season": "2019",
+      "slug": "daunt-race",
+      "name": "Daunt Race 2019",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19C09Dos.html",
+          "title": "Daunt Race 2019"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-dragon-early-season-league",
+      "season": "2019",
+      "slug": "dragon-early-season-league",
+      "name": "Dragon Early Season League 2019",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19D051os.html",
+          "title": "Dragons Early Season League"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-fastnet-race",
+      "season": "2019",
+      "slug": "fastnet-race",
+      "name": "Fastnet Race 2019",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19C054os.html",
+          "title": "Kinsale Fastnet Race 2019"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-frostbites",
+      "season": "2019",
+      "slug": "frostbites",
+      "name": "Frostbites 2019",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2019/19F021os.html",
+          "title": "Custom Rigging Frostbites - Mixed Dinghys",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2019/19F022os.html",
+          "title": "Custom Rigging Frostbites - Squibs",
+          "slug": "squibs"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2019/19F023os.html",
+          "title": "Custom Rigging Frostbites - Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Squibs Echo",
+          "url": "https://results.kyc.ie/2019/19F022Eos.html",
+          "title": "Custom Rigging Frostbites - Squibs ECHO",
+          "slug": "squibs-echo"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-globetech-cup",
+      "season": "2019",
+      "slug": "globetech-cup",
+      "name": "Globetech Cup 2019",
+      "sponsors": [
+        {
+          "name": "Globetech"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19S051os.html",
+          "title": "Globetech Cup",
+          "sections": [
+            "Squib One Design Fleet",
+            "Squib Echo Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-gunsmoke-bell",
+      "season": "2019",
+      "slug": "gunsmoke-bell",
+      "name": "Gunsmoke Bell 2019",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Sammy Cohen",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19C1201os.html",
+          "title": "Gunsmoke Bell 2019"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-horse-rock-trophy",
+      "season": "2019",
+      "slug": "horse-rock-trophy",
+      "name": "Horse Rock Trophy Race 2019",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19C053os.html",
+          "title": "Horse Rock Trophy Race 2019"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-keelboat-regatta",
+      "season": "2019",
+      "slug": "keelboat-regatta",
+      "name": "Open Keelboat Regatta 2019",
+      "sponsors": [
+        {
+          "name": "Barry Ryan Civil Engineering"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2019/19CK051os.html",
+          "title": "Kinsale Open Keelboat Regatta 2019",
+          "sections": [
+            "Dragon Fleet"
+          ],
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2019/19CK051os.html",
+          "title": "Kinsale Open Keelboat Regatta 2019",
+          "sections": [
+            "Squib Fleet"
+          ],
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-march-league",
+      "season": "2019",
+      "slug": "march-league",
+      "name": "March League 2019",
+      "sponsors": [
+        {
+          "name": "Frank Godsell"
+        }
+      ],
+      "pages": [
+        {
+          "name": "All In",
+          "url": "https://results.kyc.ie/2019/19C031os.html",
+          "title": "Frank Godsell March League",
+          "sections": [
+            "All In IRC Fleet",
+            "All In ECHO Fleet"
+          ],
+          "slug": "all-in"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2019/19C031os.html",
+          "title": "Frank Godsell March League",
+          "sections": [
+            "White Sails Fleet",
+            "White Sails IRC Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-mary-p-all-in",
+      "season": "2019",
+      "slug": "mary-p-all-in",
+      "name": "Mary P All In 2019",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Neil Prendeville",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19C081os.html",
+          "title": "Kinsale Yacht Club - 2019 All In Series",
+          "raceSections": [
+            {
+              "raceTitle": "Mary P - ECHO Fleet - 31/08/2019 at 09:30",
+              "name": "ECHO Fleet"
+            },
+            {
+              "raceTitle": "Mary P - IRC Fleet - 31/08/2019 at 09:30",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "Mary P - White Sails Fleet - 31/08/2019 at 09:30",
+              "name": "White Sails Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-mid-week-series-1",
+      "season": "2019",
+      "slug": "mid-week-series-1",
+      "name": "Mid Week Series 1 2019",
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2019/19C051aos.html",
+          "title": "Kinsale Yacht Club - 2019 Cruiser Mid Week",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2019/19C051bos.html",
+          "title": "Kinsale Yacht Club - 2019 Cruiser Mid Week",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-mid-week-series-2",
+      "season": "2019",
+      "slug": "mid-week-series-2",
+      "name": "Mid Week Series 2 2019",
+      "sponsors": [
+        {
+          "name": "Stonewell Cider"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2019/19C071aos.html",
+          "title": "Stonewell Cider - Cruiser Mid Week Series 2",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2019/19C071bos.html",
+          "title": "Stonewell Cider - Cruiser Mid Week Series 2",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2019/19C071cos.html",
+          "title": "Stonewell Cider - Cruiser Mid Week Series 2",
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-pery-knox-gore-trophy",
+      "season": "2019",
+      "slug": "pery-knox-gore-trophy",
+      "name": "Major Myles Pery-Knox-Gore Memorial Trophy 2019",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19A072os.html",
+          "title": "Kinsale Yacht Club - 2019 All In Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-sailpower-squib-series",
+      "season": "2019",
+      "slug": "sailpower-squib-series",
+      "name": "Sailpower Squib Series 2019",
+      "sponsors": [
+        {
+          "name": "Sailpower"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19S071os.html",
+          "title": "Stanley Woods Series",
+          "sections": [
+            "Squib One Design Fleet",
+            "Squib Echo Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-sovereigns-cup",
+      "season": "2019",
+      "slug": "sovereigns-cup",
+      "name": "Sovereign's Cup 2019",
+      "sponsors": [
+        {
+          "name": "O'Leary Life"
+        }
+      ],
+      "pages": [
+        {
+          "name": "1720 European Championships",
+          "url": "https://results.kyc.ie/2019/sc19_x_os.html",
+          "title": "Sovereigns Cup - 1720 European Championships",
+          "slug": "1720-european-championships"
+        },
+        {
+          "name": "Echo 0",
+          "url": "https://results.kyc.ie/2019/sc19_0_e_os.html",
+          "title": "Sovereigns Cup 2019 Red Fleet",
+          "slug": "echo-0"
+        },
+        {
+          "name": "IRC 0",
+          "url": "https://results.kyc.ie/2019/sc19_0_i_os.html",
+          "title": "Sovereigns Cup 2019 Red Fleet",
+          "slug": "irc-0"
+        },
+        {
+          "name": "Echo 1",
+          "url": "https://results.kyc.ie/2019/sc19_1_e_os.html",
+          "title": "Sovereigns Cup 2019 Red Fleet",
+          "slug": "echo-1"
+        },
+        {
+          "name": "IRC 1",
+          "url": "https://results.kyc.ie/2019/sc19_1_i_os.html",
+          "title": "Sovereigns Cup 2019 Red Fleet",
+          "slug": "irc-1"
+        },
+        {
+          "name": "Echo 2",
+          "url": "https://results.kyc.ie/2019/sc19_2_e_os.html",
+          "title": "Sovereigns Cup 2019 Red Fleet",
+          "slug": "echo-2"
+        },
+        {
+          "name": "IRC 2",
+          "url": "https://results.kyc.ie/2019/sc19_2_i_os.html",
+          "title": "Sovereigns Cup 2019 Red Fleet",
+          "slug": "irc-2"
+        },
+        {
+          "name": "Coastal Echo",
+          "url": "https://results.kyc.ie/2019/sc19_c_e_os.html",
+          "title": "Sovereigns Cup 2019 Coastal Division",
+          "slug": "coastal-echo"
+        },
+        {
+          "name": "Coastal IRC",
+          "url": "https://results.kyc.ie/2019/sc19_c_i_os.html",
+          "title": "Sovereigns Cup 2019 Coastal Division",
+          "slug": "coastal-irc"
+        },
+        {
+          "name": "Irish National Dragon Championships",
+          "url": "https://results.kyc.ie/2019/sc19_d_os.html",
+          "title": "Sovereigns Cup - Irish National Dragon Championships",
+          "slug": "irish-national-dragon-championships"
+        },
+        {
+          "name": "Half Ton IRC",
+          "url": "https://results.kyc.ie/2019/sc19_h_i_os.html",
+          "title": "Sovereigns Cup 2019 Red Fleet",
+          "slug": "half-ton-irc"
+        },
+        {
+          "name": "White Sails Echo 1",
+          "url": "https://results.kyc.ie/2019/sc19_w1_e_os.html",
+          "title": "Sovereigns Cup 2019 White Sails Division",
+          "slug": "white-sails-echo-1"
+        },
+        {
+          "name": "White Sails IRC 1",
+          "url": "https://results.kyc.ie/2019/sc19_w1_i_os.html",
+          "title": "Sovereigns Cup 2019 White Sails Division",
+          "slug": "white-sails-irc-1"
+        },
+        {
+          "name": "White Sails Echo 2",
+          "url": "https://results.kyc.ie/2019/sc19_w2_e_os.html",
+          "title": "Sovereigns Cup 2019 White Sails Division",
+          "slug": "white-sails-echo-2"
+        },
+        {
+          "name": "White Sails IRC 2",
+          "url": "https://results.kyc.ie/2019/sc19_w2_i_os.html",
+          "title": "Sovereigns Cup 2019 White Sails Division",
+          "slug": "white-sails-irc-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-spalpeen-trophy",
+      "season": "2019",
+      "slug": "spalpeen-trophy",
+      "name": "Spalpeen Trophy 2019",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Draper Family",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19A092os.html",
+          "title": "Kinsale Yacht Club - 2019 All In Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-spring-series",
+      "season": "2019",
+      "slug": "spring-series",
+      "name": "Spring Series 2019",
+      "sponsors": [
+        {
+          "name": "Matthews Helly Hansen"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 0",
+          "url": "https://results.kyc.ie/2019/19C041Aos.html",
+          "title": "Matthews Spring Series",
+          "sections": [
+            "IRC 0 Fleet",
+            "Echo 0 Fleet"
+          ],
+          "slug": "class-0"
+        },
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2019/19C041Bos.html",
+          "title": "Matthews Spring Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2019/19C041Cos.html",
+          "title": "Matthews Spring Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2019/19C041Dos.html",
+          "title": "Matthews Spring Series",
+          "sections": [
+            "Whites Echo Fleet",
+            "Whites IRC Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-squib-south-coast-championships",
+      "season": "2019",
+      "slug": "squib-south-coast-championships",
+      "name": "Squib Southern Championships 2019",
+      "sponsors": [
+        {
+          "name": "Fusco Artisan Bakery"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19S07sos.html",
+          "title": "Squib South Coast Championships"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-stanley-woods-series",
+      "season": "2019",
+      "slug": "stanley-woods-series",
+      "name": "Stanley Woods Series 2019",
+      "sponsors": [
+        {
+          "name": "Stanley Woods"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19S091os.html",
+          "title": "Stanley Woods Series",
+          "sections": [
+            "Squib One Design Fleet",
+            "Squib Echo Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-tgif-series-2",
+      "season": "2019",
+      "slug": "tgif-series-2",
+      "name": "White Sails TGIF Series 2 2019",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19W071os.html",
+          "title": "White Sails TGIF Series 2",
+          "sections": [
+            "ECHO Fleet",
+            "IRC Non-Spinnaker Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-white-sails-october-series",
+      "season": "2019",
+      "slug": "white-sails-october-series",
+      "name": "White Sails October Series 2019",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19W101os.html",
+          "title": "October Series 2019",
+          "sections": [
+            "ECHO Fleet",
+            "IRC Non-Spinnaker Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-white-sails-tgif",
+      "season": "2019",
+      "slug": "white-sails-tgif",
+      "name": "White Sails TGIF 2019",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19W051os.html",
+          "title": "Kinsale Yacht Club - 2019 White Sails TGIF",
+          "sections": [
+            "ECHO Fleet",
+            "IRC Non-Spinnaker Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2019-white-sails-winter-series",
+      "season": "2019",
+      "slug": "white-sails-winter-series",
+      "name": "White Sails Winter Series 2019",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2019/19W111os.html",
+          "title": "Winter Series 2019",
+          "sections": [
+            "ECHO Fleet",
+            "IRC Non-Spinnaker Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-autumn-wednesday-night-cruisers-league",
+      "season": "2020",
+      "slug": "autumn-wednesday-night-cruisers-league",
+      "name": "Autumn Wednesday Night Cruisers League 2020",
+      "sponsors": [
+        {
+          "name": "Riverview Veterinary Group"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2020/20C-081os.html",
+          "title": "Riverview Veteniary Group Autumn Cruisers",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2020/20C-081os.html",
+          "title": "Riverview Veteniary Group Autumn Cruisers",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-craemer-stockford-trophy",
+      "season": "2020",
+      "slug": "craemer-stockford-trophy",
+      "name": "Craemer Stockford All In Cruisers 2020",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2020/20A-071os.html",
+          "title": "Craemer Stockford All In",
+          "raceSections": [
+            {
+              "raceTitle": "Craemer Stockford - ECHO All In Fleet - 01/07/2020 at 19:00",
+              "name": "ECHO All In Fleet"
+            },
+            {
+              "raceTitle": "Craemer Stockford - IRC All In Fleet - 01/07/2020 at 19:00",
+              "name": "IRC All In Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-daunt-race",
+      "season": "2020",
+      "slug": "daunt-race",
+      "name": "Daunt Race 2020",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2020/20C-09Dauntos.html",
+          "title": "Daunt Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-fastnet-race",
+      "season": "2020",
+      "slug": "fastnet-race",
+      "name": "Fastnet SCORA Race 2020",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "UK Sailmakers Ireland"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2020/20Cfastos.html",
+          "title": "Fastnet SCORA 2020",
+          "raceSections": [
+            {
+              "raceTitle": "Fastnet SCORA Race - ECHO All In Fleet - 31/07/2020 at 18:30",
+              "name": "ECHO All In Fleet"
+            },
+            {
+              "raceTitle": "Fastnet SCORA Race - IRC All In Fleet - 31/07/2020 at 18:30",
+              "name": "IRC All In Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-frostbites",
+      "season": "2020",
+      "slug": "frostbites",
+      "name": "Frostbites 2020",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Lasers",
+          "url": "https://results.kyc.ie/2020/20F-L-os.html",
+          "title": "Custom Rigging Frostbite Series - Laser",
+          "slug": "lasers"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2020/20F-S-os.html",
+          "title": "Custom Rigging Frostbites - Squibs",
+          "slug": "squibs"
+        },
+        {
+          "name": "Squibs Echo",
+          "url": "https://results.kyc.ie/2020/20F-SE-os.html",
+          "title": "Custom Rigging Frostbites - Squibs ECHO",
+          "slug": "squibs-echo"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2020/20F-T-os.html",
+          "title": "Custom Rigging Frostbite Series Toppers",
+          "slug": "toppers"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-laser-munster-championships",
+      "season": "2020",
+      "slug": "laser-munster-championships",
+      "name": "Laser Munster Championships 2020",
+      "sponsors": [
+        {
+          "name": "Matthews of Cork"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Laser 4.7",
+          "url": "https://results.kyc.ie/2020/20L10os.html",
+          "title": "Laser Munster Chanpionships",
+          "sections": [
+            "4.7 Fleet"
+          ],
+          "slug": "laser-4-7"
+        },
+        {
+          "name": "Laser Radial",
+          "url": "https://results.kyc.ie/2020/20L10os.html",
+          "title": "Laser Munster Chanpionships",
+          "sections": [
+            "Radial Fleet"
+          ],
+          "slug": "laser-radial"
+        },
+        {
+          "name": "Laser Standard",
+          "url": "https://results.kyc.ie/2020/20L10os.html",
+          "title": "Laser Munster Chanpionships",
+          "sections": [
+            "Standard Fleet"
+          ],
+          "slug": "laser-standard"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-mid-week-series-1",
+      "season": "2020",
+      "slug": "mid-week-series-1",
+      "name": "Cruisers Mid Week Series 1 2020",
+      "sponsors": [
+        {
+          "name": "Carroll Cycles"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2020/20C-071os.html",
+          "title": "Carroll Cycles July 2020 Wednesday Night Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2020/20C-071os.html",
+          "title": "Carroll Cycles July 2020 Wednesday Night Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-pery-knox-gore-trophy",
+      "season": "2020",
+      "slug": "pery-knox-gore-trophy",
+      "name": "Major Myles Pery-Knox-Gore Memorial 2020",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2020/20A-072os.html",
+          "title": "Major Myles Pery-Knox-Gore Memorial Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-september-saturday-series",
+      "season": "2020",
+      "slug": "september-saturday-series",
+      "name": "September Saturday Series 2020",
+      "sponsors": [
+        {
+          "name": "Neil Prendeville"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2020/20C-09Septos.html",
+          "title": "September Saturday Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2020/20C-09Septos.html",
+          "title": "September Saturday Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2020/20C-09Septos.html",
+          "title": "September Saturday Series",
+          "sections": [
+            "White Sails Echo Fleet",
+            "White Sails IRC Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-tgif-series-1",
+      "season": "2020",
+      "slug": "tgif-series-1",
+      "name": "TGIF Series 1 2020",
+      "sponsors": [
+        {
+          "name": "Doyle Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2020/20W-071os.html",
+          "title": "Doyle Solicitors TGIF Series",
+          "sections": [
+            "ECHO All In Fleet",
+            "IRC All In Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2020-tgif-series-2",
+      "season": "2020",
+      "slug": "tgif-series-2",
+      "name": "TGIF Series 2 2020",
+      "sponsors": [
+        {
+          "name": "Doyle Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2020/20W-081os.html",
+          "title": "Doyle Solicitors TGIF Series 2",
+          "sections": [
+            "ECHO All In Fleet",
+            "IRC All In Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-baltimore-race",
+      "season": "2021",
+      "slug": "baltimore-race",
+      "name": "SCORA Kinsale to Baltimore Race 2021",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "SCORA"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21Baltimore.html",
+          "title": "Kinsala SCORA Baltimore Race",
+          "raceSections": [
+            {
+              "raceTitle": "Baltimore Race - IRC Fleet - 31/07/2021 at 11:00",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "Baltimore Race - ECHO Fleet - 31/07/2021 at 11:00",
+              "name": "ECHO Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-bertoletti-trophy",
+      "season": "2021",
+      "slug": "bertoletti-trophy",
+      "name": "Bertoletti Trophy Race 2021",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21Bertoletti.html",
+          "title": "Bertoletti All In Echo Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-cruiser-september-saturday-series",
+      "season": "2021",
+      "slug": "cruiser-september-saturday-series",
+      "name": "Cruiser September Saturday Series 2021",
+      "sponsors": [
+        {
+          "name": "Doyle Solicitors"
+        },
+        {
+          "name": "Sam Cohen"
+        },
+        {
+          "name": "Neil Prendeville"
+        },
+        {
+          "name": "Carroll Cycles"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1 & 2",
+          "url": "https://results.kyc.ie/2021/21C09A.html",
+          "title": "Cruiser September Saturday Series",
+          "sections": [
+            "Echo 1 & 2 Fleet",
+            "IRC 1 & 2 Fleet"
+          ],
+          "slug": "class-1-and-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2021/21C09A.html",
+          "title": "Cruiser September Saturday Series",
+          "sections": [
+            "Echo 3 Fleet",
+            "IRC 3 Fleet"
+          ],
+          "slug": "class-3"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2021/21C09A.html",
+          "title": "Cruiser September Saturday Series",
+          "sections": [
+            "White Sails Fleet",
+            "Whites IRC Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-cruiser-training",
+      "season": "2021",
+      "slug": "cruiser-training",
+      "name": "Cruiser Training 2021",
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2021/21C05A.html",
+          "title": "Cruiser Training May 2021",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2021/21C05A.html",
+          "title": "Cruiser Training May 2021",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2021/21C05A.html",
+          "title": "Cruiser Training May 2021",
+          "sections": [
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-cruisers-mid-week-autumn-series",
+      "season": "2021",
+      "slug": "cruisers-mid-week-autumn-series",
+      "name": "Cruisers Mid Week Autumn Series 2021",
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2021/21C08A.html",
+          "title": "Cruisers Mid Week Autumn Series",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2021/21C08A.html",
+          "title": "Cruisers Mid Week Autumn Series",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2021/21C08A.html",
+          "title": "Cruisers Mid Week Autumn Series",
+          "sections": [
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-cruisers-summer-series",
+      "season": "2021",
+      "slug": "cruisers-summer-series",
+      "name": "Cruisers Summer Series 2021",
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2021/21C07A.html",
+          "title": "July Cruiser Mid Week Series 2021",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2021/21C07A.html",
+          "title": "July Cruiser Mid Week Series 2021",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2021/21C07A.html",
+          "title": "July Cruiser Mid Week Series 2021",
+          "sections": [
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-daunt-race",
+      "season": "2021",
+      "slug": "daunt-race",
+      "name": "Daunt Race 2021",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21CDaunt.html",
+          "title": "Daunt Race 2021",
+          "raceSections": [
+            {
+              "raceTitle": "Daunt Race - ECHO Fleet - 15/08/2021 at 14:00",
+              "name": "ECHO Fleet"
+            },
+            {
+              "raceTitle": "Daunt Race - IRC Fleet - 15/08/2021 at 14:00",
+              "name": "IRC Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-doyle-solicitors-tgif-summer-series",
+      "season": "2021",
+      "slug": "doyle-solicitors-tgif-summer-series",
+      "name": "Doyle Solicitors TGIF Summer Series 2021",
+      "sponsors": [
+        {
+          "name": "Doyle Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21W06A.html",
+          "title": "Doyle Solicitors TGIF Summer Series",
+          "sections": [
+            "Echo Fleet",
+            "IRC Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-dragon-national-championships",
+      "season": "2021",
+      "slug": "dragon-national-championships",
+      "name": "Dragon National Championships 2021",
+      "sponsors": [
+        {
+          "name": "O'Leary Life"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21DNats.html",
+          "title": "Irish Dragon National Championships 2021"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-fastnet-race",
+      "season": "2021",
+      "slug": "fastnet-race",
+      "name": "Kinsale SCORA Fastnet Race 2021",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "UK Sailmakers Ireland"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21Fastnet.html",
+          "title": "Kinsala SCORA Fastnet Race",
+          "raceSections": [
+            {
+              "raceTitle": "Fastnet Race - IRC Fleet - 17/07/2021 at 11:00",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "Fastnet Race - ECHO Fleet - 17/07/2021 at 11:00",
+              "name": "ECHO Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-gunsmoke-bell",
+      "season": "2021",
+      "slug": "gunsmoke-bell",
+      "name": "Gunsmoke Bell 2021",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Sammy Cohen",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21Gunsmoke21.html",
+          "title": "Gunsmoke Bell 2021",
+          "sections": [
+            "All In Echo Fleet",
+            "All In IRC Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-june-cruiser-series",
+      "season": "2021",
+      "slug": "june-cruiser-series",
+      "name": "June Cruiser Series 2021",
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2021/21C06A.html",
+          "title": "June Cruiser Series 2021",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2021/21C06A.html",
+          "title": "June Cruiser Series 2021",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2021/21C06A.html",
+          "title": "June Cruiser Series 2021",
+          "sections": [
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-laser-end-of-season",
+      "season": "2021",
+      "slug": "laser-end-of-season",
+      "name": "Laser End of Season 2021",
+      "sponsors": [
+        {
+          "name": "Matthews"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Laser Standard",
+          "url": "https://results.kyc.ie/2021/21LaserEOS.html",
+          "title": "Laser End of Series",
+          "sections": [
+            "Standard Fleet"
+          ],
+          "slug": "laser-standard"
+        },
+        {
+          "name": "Laser Radial",
+          "url": "https://results.kyc.ie/2021/21LaserEOS.html",
+          "title": "Laser End of Series",
+          "sections": [
+            "Radial Fleet"
+          ],
+          "slug": "laser-radial"
+        },
+        {
+          "name": "Laser 4.7",
+          "url": "https://results.kyc.ie/2021/21LaserEOS.html",
+          "title": "Laser End of Series",
+          "sections": [
+            "4.7 Fleet"
+          ],
+          "slug": "laser-4-7"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-pery-knox-gore-trophy",
+      "season": "2021",
+      "slug": "pery-knox-gore-trophy",
+      "name": "Pery-Knox-Gore Memorial Race 2021",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21C06B.html",
+          "title": "Major Myles Pery-Knox-Gore Memorial Race 2021"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-sovereigns-cup",
+      "season": "2021",
+      "slug": "sovereigns-cup",
+      "name": "Sovereign's Cup 2021",
+      "sponsors": [
+        {
+          "name": "O'Leary Insurance Group"
+        }
+      ],
+      "pages": [
+        {
+          "name": "IRC 1",
+          "url": "https://results.kyc.ie/2021/sovs21_irc_1.html",
+          "title": "Sovereigns Cup 2021 - Red Fleet",
+          "slug": "irc-1"
+        },
+        {
+          "name": "Echo 1",
+          "url": "https://results.kyc.ie/2021/sovs21_echo_1.html",
+          "title": "Sovereigns Cup 2021 - Red Fleet",
+          "slug": "echo-1"
+        },
+        {
+          "name": "IRC 2",
+          "url": "https://results.kyc.ie/2021/sovs21_irc_2.html",
+          "title": "Sovereigns Cup 2021 - Red Fleet",
+          "slug": "irc-2"
+        },
+        {
+          "name": "Echo 2",
+          "url": "https://results.kyc.ie/2021/sovs21_echo_2.html",
+          "title": "Sovereigns Cup 2021 - Red Fleet",
+          "slug": "echo-2"
+        },
+        {
+          "name": "IRC 3",
+          "url": "https://results.kyc.ie/2021/sovs21_irc_3.html",
+          "title": "Sovereigns Cup 2021 - Green Fleet",
+          "slug": "irc-3"
+        },
+        {
+          "name": "Echo 3",
+          "url": "https://results.kyc.ie/2021/sovs21_echo_3.html",
+          "title": "Sovereigns Cup 2021 - Green Fleet",
+          "slug": "echo-3"
+        },
+        {
+          "name": "Coastal IRC",
+          "url": "https://results.kyc.ie/2021/sovs21_irc_coastal.html",
+          "title": "Sovereigns Cup 2021 - Blue Fleet",
+          "slug": "coastal-irc"
+        },
+        {
+          "name": "Coastal Echo",
+          "url": "https://results.kyc.ie/2021/sovs21_echo_coastal.html",
+          "title": "Sovereigns Cup 2021 - Blue Fleet",
+          "slug": "coastal-echo"
+        },
+        {
+          "name": "White Sails 1 IRC",
+          "url": "https://results.kyc.ie/2021/sovs21_irc_ws1.html",
+          "title": "Sovereigns Cup 2021 - White Fleet",
+          "slug": "white-sails-1-irc"
+        },
+        {
+          "name": "White Sails 1 Echo",
+          "url": "https://results.kyc.ie/2021/sovs21_echo_ws1.html",
+          "title": "Sovereigns Cup 2021 - White Fleet",
+          "slug": "white-sails-1-echo"
+        },
+        {
+          "name": "White Sails 2 IRC",
+          "url": "https://results.kyc.ie/2021/sovs21_irc_ws2.html",
+          "title": "Sovereigns Cup 2021 - White Fleet",
+          "slug": "white-sails-2-irc"
+        },
+        {
+          "name": "White Sails 2 Echo",
+          "url": "https://results.kyc.ie/2021/sovs21_echo_ws2.html",
+          "title": "Sovereigns Cup 2021 - White Fleet",
+          "slug": "white-sails-2-echo"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-squib-south-coast-championships",
+      "season": "2021",
+      "slug": "squib-south-coast-championships",
+      "name": "Irish South Coast Squib Championships 2021",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21S07A.html",
+          "title": "Irish South Coast Squib Championship 2021"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-squib-training",
+      "season": "2021",
+      "slug": "squib-training",
+      "name": "Squib Training 2021",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21S05A.html",
+          "title": "Squib Training"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-squibs-autumn-series",
+      "season": "2021",
+      "slug": "squibs-autumn-series",
+      "name": "Squibs Autumn Series 2021",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21S08A.html",
+          "title": "Squibs Autumn Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-squibs-summer-series",
+      "season": "2021",
+      "slug": "squibs-summer-series",
+      "name": "Squibs Summer Series 2021",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21S06A.html",
+          "title": "Squibs Summer Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-tgif-autumn-series-and-spalpeen-trophy",
+      "season": "2021",
+      "slug": "tgif-autumn-series-and-spalpeen-trophy",
+      "name": "TGIF Autumn Series and Spalpeen Trophy 2021",
+      "sponsors": [
+        {
+          "name": "Doyle Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21W08A.html",
+          "title": "Doyle Solicitors TGIF Autumn Series",
+          "sections": [
+            "Echo Fleet",
+            "IRC Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-white-sails-october-november-series",
+      "season": "2021",
+      "slug": "white-sails-october-november-series",
+      "name": "White Sails October / November Series 2021",
+      "sponsors": [
+        {
+          "name": "Doyle Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2021/21W10A.html",
+          "title": "White Sails October / November Series",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2021/21W10A.html",
+          "title": "White Sails October / November Series",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2021-white-sails-training",
+      "season": "2021",
+      "slug": "white-sails-training",
+      "name": "White Sails Training 2021",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2021/21W05A.html",
+          "title": "White Sails Training Races",
+          "sections": [
+            "Echo Fleet",
+            "IRC Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-at-home",
+      "season": "2022",
+      "slug": "at-home",
+      "name": "At Home 2022",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Cruisers",
+          "url": "https://results.kyc.ie/2022/22C09A.html",
+          "title": "Victoria's Antiques At Home Spinnaker Fleet 2022",
+          "slug": "cruisers"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2022/22W09A.html",
+          "title": "Victoria's Antiques At Home White Sail Fleet 2022",
+          "slug": "white-sails"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2022/22MD09A.html",
+          "title": "Victoria's Antiques At Home Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2022/22Toppers09A.html",
+          "title": "Victoria's Antiques At Home Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2022/22Oppies09A.html",
+          "title": "Victoria's Antiques At Home Optimists",
+          "slug": "optimists"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-bertoletti-trophy",
+      "season": "2022",
+      "slug": "bertoletti-trophy",
+      "name": "Bertoletti Trophy 2022",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Bertoletti Family",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22C08D.html",
+          "title": "Bertoletti Trophy Race 2022"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-craemer-stockford-trophy",
+      "season": "2022",
+      "slug": "craemer-stockford-trophy",
+      "name": "Craemer Stockford Trophy Race 2022",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22C07b.html",
+          "title": "Craemer Stockford Trophy Race 2022"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-cruiser-early-summer-series",
+      "season": "2022",
+      "slug": "cruiser-early-summer-series",
+      "name": "Cruiser Early Summer Series 2022",
+      "sponsors": [
+        {
+          "name": "Fastnet Blinds"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2022/22C05a.html",
+          "title": "Fastnet Blinds Cruiser Early Summer Series",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2022/22C05a.html",
+          "title": "Fastnet Blinds Cruiser Early Summer Series",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2022/22C05a.html",
+          "title": "Fastnet Blinds Cruiser Early Summer Series",
+          "sections": [
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-cruiser-late-summer-series",
+      "season": "2022",
+      "slug": "cruiser-late-summer-series",
+      "name": "Cruiser Late Summer Series 2022",
+      "sponsors": [
+        {
+          "name": "Marine Valeting Ireland"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2022/22C08b.html",
+          "title": "Marine Valeting Cork",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2022/22C08b.html",
+          "title": "Marine Valeting Cork",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2022/22C08b.html",
+          "title": "Marine Valeting Cork",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-daunt-race",
+      "season": "2022",
+      "slug": "daunt-race",
+      "name": "Daunt Trophy Race 2022",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22C09B.html",
+          "title": "Daunt Trophy Race 2022"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-fastnet-race",
+      "season": "2022",
+      "slug": "fastnet-race",
+      "name": "KYC Fastnet Race 2022",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "UK Sailmakers Ireland"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22Fastnet.html",
+          "title": "Kinsala SCORA Fastnet Race",
+          "sections": [
+            "IRC Fleet",
+            "ECHO Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-frostbites",
+      "season": "2022",
+      "slug": "frostbites",
+      "name": "Frostbites 2022",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2022/22F_S.html",
+          "title": "Custom Rigging Frostbites - Squibs",
+          "slug": "squibs"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2022/22F_T.html",
+          "title": "Custom Rigging Frostbite Series Toppers",
+          "slug": "toppers"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-glandore-race",
+      "season": "2022",
+      "slug": "glandore-race",
+      "name": "Glandore Cruiser Weekend 2022",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Dave & Michelle Akerlind"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22C06a.html",
+          "title": "Glandore Cruiser Weekend",
+          "raceSections": [
+            {
+              "raceTitle": "Glandore Race - Echo Fleet - 4th June 2022 at 11:00",
+              "name": "Echo Fleet"
+            },
+            {
+              "raceTitle": "Glandore Race - White Sails Fleet - 4th June 2022 at 11:00",
+              "name": "White Sails Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-gunsmoke-bell",
+      "season": "2022",
+      "slug": "gunsmoke-bell",
+      "name": "Gunsmoke Bell Trophy 2022",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Sammy Cohen",
+          "kind": "donor"
+        }
+      ],
+      "seriesNote": "Kinsale Yacht Club re-used the previous year's results file for this race, and the page still dates it 26 December 2021. The date shown here is the one on the club's results index.",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22Gunsmoke22.html",
+          "title": "Gunsmoke Bell 2022"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-horse-rock-trophy",
+      "season": "2022",
+      "slug": "horse-rock-trophy",
+      "name": "Horse Rock Trophy 2022",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22C06d.html",
+          "title": "Horse Rock Trophy Race 2022"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-inishtearaght-race",
+      "season": "2022",
+      "slug": "inishtearaght-race",
+      "name": "Inishtearaght Race 2022",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Matthews"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22Inishtearaght.html",
+          "title": "KYC Inishtearaght Race 2022",
+          "raceSections": [
+            {
+              "raceTitle": "Inishtearaght Race - IRC Fleet - 20th May 2022 at 09:00",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "Inishtearaght Race - ECHO Fleet - 20th May 2022 at 09:00",
+              "name": "ECHO Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-keelboat-regatta",
+      "season": "2022",
+      "slug": "keelboat-regatta",
+      "name": "Open Keelboat Regatta 2022",
+      "sponsors": [
+        {
+          "name": "Robotic Mowers Cork"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2022/22Keelboat.html",
+          "title": "Robotic Mowers Cork Open Keelboat Regatta 2022",
+          "sections": [
+            "Dragon Fleet"
+          ],
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2022/22Keelboat.html",
+          "title": "Robotic Mowers Cork Open Keelboat Regatta 2022",
+          "sections": [
+            "Squib Fleet"
+          ],
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-kinsale-regatta",
+      "season": "2022",
+      "slug": "kinsale-regatta",
+      "name": "Kinsale Regatta 2022",
+      "pages": [
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2022/22O08a.html",
+          "title": "Kinsale Regatta 2022 Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2022/22T08a.html",
+          "title": "Kinsale Regatta 2022 Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2022/22D08a.html",
+          "title": "Kinsale Regatta 2022 Dragons",
+          "slug": "dragons"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2022/22M08a.html",
+          "title": "Kinsale Regatta 2022 Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-march-league",
+      "season": "2022",
+      "slug": "march-league",
+      "name": "March League 2022",
+      "sponsors": [
+        {
+          "name": "Frank Godsell"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Cruisers",
+          "url": "https://results.kyc.ie/2022/22C03a.html",
+          "title": "Frank Godsell March League 2022",
+          "sections": [
+            "Cruisers ECHO Fleet",
+            "Cruisers IRC Fleet"
+          ],
+          "slug": "cruisers"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2022/22C03a.html",
+          "title": "Frank Godsell March League 2022",
+          "sections": [
+            "White Sails ECHO Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-mid-week-series-2",
+      "season": "2022",
+      "slug": "mid-week-series-2",
+      "name": "Cruiser Mid Week Series 2 2022",
+      "sponsors": [
+        {
+          "name": "Barry Ryan Civil Engineering"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2022/22C06b.html",
+          "title": "Barry Ryan Civil Engineering Series",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2022/22C06b.html",
+          "title": "Barry Ryan Civil Engineering Series",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2022/22C06b.html",
+          "title": "Barry Ryan Civil Engineering Series",
+          "sections": [
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-october-november-white-sail-series",
+      "season": "2022",
+      "slug": "october-november-white-sail-series",
+      "name": "October/November White Sail Series 2022",
+      "sponsors": [
+        {
+          "name": "McCarthy Insurances"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2022/22W10a.html",
+          "title": "McCarthy Insurance October White Sails",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2022/22W10a.html",
+          "title": "McCarthy Insurance October White Sails",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-spalpeen-trophy",
+      "season": "2022",
+      "slug": "spalpeen-trophy",
+      "name": "Spalpeen Trophy Race 2022",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Draper Family",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22W08C.html",
+          "title": "Spalpeen Trophy Race 2022"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-spring-series",
+      "season": "2022",
+      "slug": "spring-series",
+      "name": "Spring Series 2022",
+      "sponsors": [
+        {
+          "name": "Axiom Private Clients"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Spinnaker 0 & 1",
+          "url": "https://results.kyc.ie/2022/22C04a1.html",
+          "title": "Axiom Private Clients Spring Series 2022",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "spinnaker-0-and-1"
+        },
+        {
+          "name": "Spinnaker 2",
+          "url": "https://results.kyc.ie/2022/22C04a2.html",
+          "title": "Axiom Private Clients Spring Series 2022",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "spinnaker-2"
+        },
+        {
+          "name": "White Sails 1",
+          "url": "https://results.kyc.ie/2022/22C04aw1.html",
+          "title": "Axiom Private Clients Spring Series 2022",
+          "sections": [
+            "White Sails 1 Echo Fleet",
+            "White Sails 1 IRC Fleet"
+          ],
+          "slug": "white-sails-1"
+        },
+        {
+          "name": "White Sails 2",
+          "url": "https://results.kyc.ie/2022/22C04aw2.html",
+          "title": "Axiom Private Clients Spring Series 2022",
+          "sections": [
+            "White Sails 2 Echo Fleet",
+            "White Sails 2 IRC Fleet"
+          ],
+          "slug": "white-sails-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-squib-national-championships",
+      "season": "2022",
+      "slug": "squib-national-championships",
+      "name": "Squib National Championships 2022",
+      "sponsors": [
+        {
+          "name": "Bandon Co-Op"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Irish Championship",
+          "url": "https://results.kyc.ie/2022/22IrishSquibNat.html",
+          "title": "Irish Squib National Championships",
+          "slug": "irish-championship"
+        },
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22SquibNat.html",
+          "title": "Squib National Championships",
+          "slug": "overall"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-squib-south-coast-championships",
+      "season": "2022",
+      "slug": "squib-south-coast-championships",
+      "name": "Squib South Coast Championships 2022",
+      "sponsors": [
+        {
+          "name": "Frank Clark Ltd"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22SquibSC.html",
+          "title": "Squib South Coast Championships"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-tgif-early-summer-series",
+      "season": "2022",
+      "slug": "tgif-early-summer-series",
+      "name": "TGIF Early Summer Series 2022",
+      "sponsors": [
+        {
+          "name": "Denis & Mary Ryan Citroen"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2022/22W05a.html",
+          "title": "D & M Ryan Citroen Cork TGIF Early Summer Series",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2022/22W05a.html",
+          "title": "D & M Ryan Citroen Cork TGIF Early Summer Series",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-tgif-late-summer-series",
+      "season": "2022",
+      "slug": "tgif-late-summer-series",
+      "name": "TGIF Late Summer Series 2022",
+      "sponsors": [
+        {
+          "name": "Rachel J Fishing Ltd"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2022/22W08b.html",
+          "title": "Rachel Jay Fishing Ltd TGIF Late Summer Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2022/22W08b.html",
+          "title": "Rachel Jay Fishing Ltd TGIF Late Summer Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-tgif-summer-series-2",
+      "season": "2022",
+      "slug": "tgif-summer-series-2",
+      "name": "TGIF Summer Series 2 2022",
+      "sponsors": [
+        {
+          "name": "A J O'Brien Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2022/22W06a.html",
+          "title": "A J O'Brien Solicitors TGIF Mid Summer Series",
+          "sections": [
+            "Echo 1 Fleet",
+            "IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2022/22W06a.html",
+          "title": "A J O'Brien Solicitors TGIF Mid Summer Series",
+          "sections": [
+            "Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2022-topper-traveller",
+      "season": "2022",
+      "slug": "topper-traveller",
+      "name": "Topper Traveller 2022",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2022/22T05a.html",
+          "title": "Topper Traveller"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-420-munster-championships",
+      "season": "2023",
+      "slug": "420-munster-championships",
+      "name": "420 Munster Championships 2023",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23M420.html",
+          "title": "420 Munster Championships"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-at-home",
+      "season": "2023",
+      "slug": "at-home",
+      "name": "At Home 2023",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "seriesNote": "The club re-used the 2022 results files for the cruiser and white sail races, and those pages still date them 18 September 2022 and head both \"Cruiser All In Echo\". The date shown here is the one on the club's results index.",
+      "pages": [
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2023/23T09a.html",
+          "title": "Victoria's Antiques At Home Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Hanses",
+          "url": "https://results.kyc.ie/2023/23sailability.html",
+          "title": "Victoria's Antiques At Home Hanses",
+          "slug": "hanses"
+        },
+        {
+          "name": "420s",
+          "url": "https://results.kyc.ie/2023/23420.html",
+          "title": "Victoria's Antiques At Home 420's",
+          "slug": "420s"
+        },
+        {
+          "name": "Cruisers All In",
+          "url": "https://results.kyc.ie/2023/23C09a.html",
+          "title": "Victoria's Antiques At Home Cruiser All In Echo 2023",
+          "slug": "cruisers-all-in"
+        },
+        {
+          "name": "White Sail All In",
+          "url": "https://results.kyc.ie/2023/23WS09B.html",
+          "title": "Victoria's Antiques At Home Cruiser All In Echo 2023",
+          "slug": "white-sail-all-in"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2023/23MD09.html",
+          "title": "Victoria's Antiques At Home Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-baltimore-race",
+      "season": "2023",
+      "slug": "baltimore-race",
+      "name": "Race To Baltimore 2023",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "SCORA"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23Baltimore.html",
+          "title": "Kinsale SCORA Baltimore Race",
+          "raceSections": [
+            {
+              "raceTitle": "Baltimore Race - ECHO Fleet - 05/08/2023 at 11:00",
+              "name": "ECHO Fleet"
+            },
+            {
+              "raceTitle": "Baltimore Race - IRC Fleet - 05/08/2023 at 11:00",
+              "name": "IRC Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-bertoletti-trophy",
+      "season": "2023",
+      "slug": "bertoletti-trophy",
+      "name": "The Bertoletti Trophy 2023",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Bertoletti Family",
+          "kind": "donor"
+        }
+      ],
+      "seriesNote": "Kinsale Yacht Club re-used the previous year's results file for this race, and the page still dates it 21 July 2022. The date shown here is the one on the club's results index.",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23Bertoletti.html",
+          "title": "Bertoletti Trophy Race 2023"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-daunt-race",
+      "season": "2023",
+      "slug": "daunt-race",
+      "name": "The Daunt Trophy 2023",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23daunt.html",
+          "title": "Daunt Trophy Race 2023"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-dragon-national-championships",
+      "season": "2023",
+      "slug": "dragon-national-championships",
+      "name": "Irish National Dragon Championships 2023",
+      "sponsors": [
+        {
+          "name": "Cantor Fitzgerald"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23D08N.html",
+          "title": "Irish National Dragon Championships 2023"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-dragon-south-coast-championships",
+      "season": "2023",
+      "slug": "dragon-south-coast-championships",
+      "name": "South Coast Dragon Championships 2023",
+      "sponsors": [
+        {
+          "name": "O'Leary Life"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23DSouthCoast.html",
+          "title": "O'Leary Life South Coast Dragon Championships 2023"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-frostbites",
+      "season": "2023",
+      "slug": "frostbites",
+      "name": "Frostbites 2023",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2023/23F_S.html",
+          "title": "Custom Rigging Frostbite Series Squibs",
+          "slug": "squibs"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2023/23F_T.html",
+          "title": "Custom Rigging Frostbite Series Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2023/23F_MD.html",
+          "title": "Custom Rigging Frostbite Series Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-glandore-race",
+      "season": "2023",
+      "slug": "glandore-race",
+      "name": "Race To Glandore 2023",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Dave & Michelle Akerlind"
+        }
+      ],
+      "seriesNote": "The club last regenerated this page on 1 June 2024, a year after the race it is dated with, and its 2024 results index lists no race to Glandore. It is shown as published; whether it holds the 2023 race or the 2024 one is a question for the club.",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23C06a.html",
+          "title": "Dave & Michelle Akerlind Race To Glandore"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-gunsmoke-bell",
+      "season": "2023",
+      "slug": "gunsmoke-bell",
+      "name": "Gunsmoke Bell 2023",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Sammy Cohen",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23W12.html",
+          "title": "Gunsmoke Bell 2023"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-horse-rock-trophy",
+      "season": "2023",
+      "slug": "horse-rock-trophy",
+      "name": "Black Tom Horse Rock Trophy Race 2023",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23C08b.html",
+          "title": "Black Tom Horse Rock Trophy Race 2023"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-ilca-summer-sprint-series",
+      "season": "2023",
+      "slug": "ilca-summer-sprint-series",
+      "name": "ILCA Summer Sprint Series 2023",
+      "pages": [
+        {
+          "name": "ILCA 4",
+          "url": "https://results.kyc.ie/2023/23Lasers1.html",
+          "title": "ILCA Summer Sprint Series 2023",
+          "sections": [
+            "ILCA4 Fleet"
+          ],
+          "slug": "ilca-4"
+        },
+        {
+          "name": "ILCA 6",
+          "url": "https://results.kyc.ie/2023/23Lasers1.html",
+          "title": "ILCA Summer Sprint Series 2023",
+          "sections": [
+            "ILCA6 Fleet"
+          ],
+          "slug": "ilca-6"
+        },
+        {
+          "name": "ILCA 7",
+          "url": "https://results.kyc.ie/2023/23Lasers1.html",
+          "title": "ILCA Summer Sprint Series 2023",
+          "sections": [
+            "ILCA7 Fleet"
+          ],
+          "slug": "ilca-7"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-keelboat-regatta",
+      "season": "2023",
+      "slug": "keelboat-regatta",
+      "name": "Keelboat Regatta 2023",
+      "sponsors": [
+        {
+          "name": "Kingstons Kinsale Boatyard"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2023/23Keelboat.html",
+          "title": "Kingstons Kinsale Boatyard Keelbost Regatta",
+          "sections": [
+            "Dragon Fleet"
+          ],
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2023/23Keelboat.html",
+          "title": "Kingstons Kinsale Boatyard Keelbost Regatta",
+          "sections": [
+            "Squib Fleet"
+          ],
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-kinsale-regatta",
+      "season": "2023",
+      "slug": "kinsale-regatta",
+      "name": "Kinsale Regatta 2023",
+      "seriesNote": "The club's 2023 regatta pages date their races 1 August 2022, carried over from the year before. The dates shown here are the ones on the club's results index.",
+      "pages": [
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2023/23O08a.html",
+          "title": "Kinsale Regatta 2023 Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2023/23T08a.html",
+          "title": "Kinsale Regatta 2023 Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2023/23D08a.html",
+          "title": "Kinsale Regatta 2023 Dragons",
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2023/23Sq08a.html",
+          "title": "Kinsale Regatta 2023 Squibs",
+          "slug": "squibs"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2023/23M08a.html",
+          "title": "Kinsale Regatta 2023 Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "White Sail Cruisers",
+          "url": "https://results.kyc.ie/2023/23WS08a.html",
+          "title": "Kinsale Regatta Cruisers White Sails 2023",
+          "sections": [
+            "IRC Fleet",
+            "ECHO Fleet"
+          ],
+          "slug": "white-sail-cruisers"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-march-league",
+      "season": "2023",
+      "slug": "march-league",
+      "name": "March League 2023",
+      "sponsors": [
+        {
+          "name": "Frank Godsell"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Cruisers",
+          "url": "https://results.kyc.ie/2023/23C03a.html",
+          "title": "Frank Godsell March League 2023",
+          "sections": [
+            "Echo Fleet",
+            "IRC Fleet"
+          ],
+          "slug": "cruisers"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2023/23C03a.html",
+          "title": "Frank Godsell March League 2023",
+          "sections": [
+            "White Sail Echo Fleet",
+            "White Sail IRC Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-mid-week-series-1",
+      "season": "2023",
+      "slug": "mid-week-series-1",
+      "name": "Mid Week Series 1 2023",
+      "sponsors": [
+        {
+          "name": "La Bougie"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2023/23C05A.html",
+          "title": "La Bougie Early Eummer Cruiser Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2023/23C05A.html",
+          "title": "La Bougie Early Eummer Cruiser Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2023/23C05A.html",
+          "title": "La Bougie Early Eummer Cruiser Series",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-mid-week-series-2",
+      "season": "2023",
+      "slug": "mid-week-series-2",
+      "name": "Mid Week Series 2 2023",
+      "sponsors": [
+        {
+          "name": "The Blue Haven Group"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2023/23C06B.html",
+          "title": "The Blue Haven Group Summer Cruiser Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2023/23C06B.html",
+          "title": "The Blue Haven Group Summer Cruiser Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2023/23C06B.html",
+          "title": "The Blue Haven Group Summer Cruiser Series",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-mid-week-series-3",
+      "season": "2023",
+      "slug": "mid-week-series-3",
+      "name": "Cruiser Mid Week Series 3 2023",
+      "sponsors": [
+        {
+          "name": "Eden Capital"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2023/23C08a.html",
+          "title": "Eden Capital Mid Week Series 3",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2023/23C08a.html",
+          "title": "Eden Capital Mid Week Series 3",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2023/23C08a.html",
+          "title": "Eden Capital Mid Week Series 3",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-october-november-series",
+      "season": "2023",
+      "slug": "october-november-series",
+      "name": "October - November Series 2023",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2023/23W10a.html",
+          "title": "Victoria Antiques White Sail Oct - Nov Series 2023",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2023/23W10a.html",
+          "title": "Victoria Antiques White Sail Oct - Nov Series 2023",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-sovereigns-cup",
+      "season": "2023",
+      "slug": "sovereigns-cup",
+      "name": "Sovereign's Cup 2023",
+      "sponsors": [
+        {
+          "name": "Simply Blue Group"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Cruisers 1 IRC",
+          "url": "https://results.kyc.ie/2023/sc23_1_i.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "cruisers-1-irc"
+        },
+        {
+          "name": "Cruisers 1 ECHO",
+          "url": "https://results.kyc.ie/2023/sc23_1_e.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "cruisers-1-echo"
+        },
+        {
+          "name": "Cruisers 2 IRC",
+          "url": "https://results.kyc.ie/2023/sc23_2_i.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "cruisers-2-irc"
+        },
+        {
+          "name": "Cruisers 2 ECHO",
+          "url": "https://results.kyc.ie/2023/sc23_2_e.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "cruisers-2-echo"
+        },
+        {
+          "name": "Cruisers 3 IRC",
+          "url": "https://results.kyc.ie/2023/sc23_3_i.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "cruisers-3-irc"
+        },
+        {
+          "name": "Cruisers 3 ECHO",
+          "url": "https://results.kyc.ie/2023/sc23_3_e.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "cruisers-3-echo"
+        },
+        {
+          "name": "Coastal IRC",
+          "url": "https://results.kyc.ie/2023/sc23_c_i.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "coastal-irc"
+        },
+        {
+          "name": "Coastal ECHO",
+          "url": "https://results.kyc.ie/2023/sc23_c_e.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "coastal-echo"
+        },
+        {
+          "name": "White Sails 1 IRC",
+          "url": "https://results.kyc.ie/2023/sc23_w1_i.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "white-sails-1-irc"
+        },
+        {
+          "name": "White Sails 1 ECHO",
+          "url": "https://results.kyc.ie/2023/sc23_w1_e.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "white-sails-1-echo"
+        },
+        {
+          "name": "White Sails 2 IRC",
+          "url": "https://results.kyc.ie/2023/sc23_w2_i.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "white-sails-2-irc"
+        },
+        {
+          "name": "White Sails 2 ECHO",
+          "url": "https://results.kyc.ie/2023/sc23_w2_e.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "white-sails-2-echo"
+        },
+        {
+          "name": "1720 European Championships",
+          "url": "https://results.kyc.ie/2023/sc23_1720_g.html",
+          "title": "The Simply Blue Group Sovereigns Cup",
+          "slug": "1720-european-championships"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-spalpeen-trophy",
+      "season": "2023",
+      "slug": "spalpeen-trophy",
+      "name": "The Spalpeen Trophy 2023",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Draper Family",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23W09A.html",
+          "title": "Spalpeen Trophy Race 2023"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-spring-series",
+      "season": "2023",
+      "slug": "spring-series",
+      "name": "Spring Series 2023",
+      "sponsors": [
+        {
+          "name": "Axiom Private Clients"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Spinnaker 1",
+          "url": "https://results.kyc.ie/2023/23C04A.html",
+          "title": "Axiom Private Clients Spring Series 2023",
+          "sections": [
+            "Spin 1 - Echo Fleet",
+            "Spin 1 - IRC Fleet"
+          ],
+          "slug": "spinnaker-1"
+        },
+        {
+          "name": "Spinnaker 2",
+          "url": "https://results.kyc.ie/2023/23C04A.html",
+          "title": "Axiom Private Clients Spring Series 2023",
+          "sections": [
+            "Spin 2 - Echo Fleet",
+            "Spin 2 - IRC Fleet"
+          ],
+          "slug": "spinnaker-2"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2023/23C04A.html",
+          "title": "Axiom Private Clients Spring Series 2023",
+          "sections": [
+            "Whites - Echo Fleet",
+            "Whites - IRC Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-squib-and-420-september-sundowner-series",
+      "season": "2023",
+      "slug": "squib-and-420-september-sundowner-series",
+      "name": "Squib & 420 September Sundowner Series 2023",
+      "pages": [
+        {
+          "name": "420",
+          "url": "https://results.kyc.ie/2023/23sundowner.html",
+          "title": "Squib & 420 September Sundowner Series",
+          "sections": [
+            "420 Fleet"
+          ],
+          "slug": "420"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2023/23sundowner.html",
+          "title": "Squib & 420 September Sundowner Series",
+          "sections": [
+            "Squibs Fleet"
+          ],
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-squib-south-coast-championships",
+      "season": "2023",
+      "slug": "squib-south-coast-championships",
+      "name": "Squib South Coast Championships 2023",
+      "sponsors": [
+        {
+          "name": "Frank Clark Ltd"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2023/23Squibs1.html",
+          "title": "The Frank Clark Ltd Squib South Coast Championship"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-tgif-series-1",
+      "season": "2023",
+      "slug": "tgif-series-1",
+      "name": "TGIF Friday Series 1 2023",
+      "sponsors": [
+        {
+          "name": "McCarthy Insurances"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2023/23W05A.html",
+          "title": "McCarthy Insurances TGIF Friday Series 1 2023",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2023/23W05A.html",
+          "title": "McCarthy Insurances TGIF Friday Series 1 2023",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-tgif-series-2",
+      "season": "2023",
+      "slug": "tgif-series-2",
+      "name": "TGIF Friday Series 2 2023",
+      "sponsors": [
+        {
+          "name": "Bio Pharma Technical Consulting"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2023/23W06A.html",
+          "title": "Bio Pharma Technical Consulting Mid Summer TGIF",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2023/23W06A.html",
+          "title": "Bio Pharma Technical Consulting Mid Summer TGIF",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2023-tgif-series-3",
+      "season": "2023",
+      "slug": "tgif-series-3",
+      "name": "TGIF Series 3 2023",
+      "sponsors": [
+        {
+          "name": "O'Brien Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2023/23W08b.html",
+          "title": "O'Brien Solicitors Late Summer TGIF",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2023/23W08b.html",
+          "title": "O'Brien Solicitors Late Summer TGIF",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-420-munster-championships",
+      "season": "2024",
+      "slug": "420-munster-championships",
+      "name": "420 Munster Championships 2024",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24M_420.html",
+          "title": "420 Munster Championships"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-at-home",
+      "season": "2024",
+      "slug": "at-home",
+      "name": "At Home 2024",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2024/24MixAH.html",
+          "title": "Victoria's Antiques At Home Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2024/24OppieAH.html",
+          "title": "Victoria's Antiques At Home Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2024/24SquibAH.html",
+          "title": "Victoria's Antiques At Home Squibs",
+          "slug": "squibs"
+        },
+        {
+          "name": "Spinnaker All In",
+          "url": "https://results.kyc.ie/2024/24SpinAH.html",
+          "title": "Victoria's Antiques At Home Spinnaker Fleet 2024",
+          "slug": "spinnaker-all-in"
+        },
+        {
+          "name": "White Sail All In",
+          "url": "https://results.kyc.ie/2024/24WSAH.html",
+          "title": "Victoria's Antiques At Home White Sail Fleet 2024",
+          "slug": "white-sail-all-in"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-baltimore-race",
+      "season": "2024",
+      "slug": "baltimore-race",
+      "name": "KYC (SCORA) Race to Baltimore 2024",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24Balt.html",
+          "title": "Kinsale SCORA Baltimore Race",
+          "sections": [
+            "Echo Fleet",
+            "IRC Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-bertoletti-trophy",
+      "season": "2024",
+      "slug": "bertoletti-trophy",
+      "name": "Bertoletti All In Trophy Race 2024",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24Ber.html",
+          "title": "Bertoletti Trophy Race 2024"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-christmas-regatta",
+      "season": "2024",
+      "slug": "christmas-regatta",
+      "name": "Christmas Regatta 2024",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2024/24Xmas.html",
+          "title": "Custom Rigging Christmas Regatta",
+          "sections": [
+            "Mixed Dinghy Fleet"
+          ],
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2024/24Xmas.html",
+          "title": "Custom Rigging Christmas Regatta",
+          "sections": [
+            "Optimist Gold Fleet",
+            "Optimist Silver Fleet"
+          ],
+          "slug": "optimists"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-dragon-east-coast-championships",
+      "season": "2024",
+      "slug": "dragon-east-coast-championships",
+      "name": "Dragon East Coast Championships 2024",
+      "sponsors": [
+        {
+          "name": "Zurich"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/DragonEC.html",
+          "title": "Zurich East Coast Championships 2024"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-dragon-gold-cup",
+      "season": "2024",
+      "slug": "dragon-gold-cup",
+      "name": "Dragon Gold Cup 2024",
+      "sponsors": [
+        {
+          "name": "Astra Construction"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24GoldCup.html",
+          "title": "Dragon Gold Cup 2024"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-frostbites",
+      "season": "2024",
+      "slug": "frostbites",
+      "name": "Frostbites 2024",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2024/24Fr_TP.html",
+          "title": "Custom Rigging Frostbite Series Toppers 2024",
+          "slug": "toppers"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2024/24F_MD.html",
+          "title": "Custom Rigging Frostbite Series Mixed Dinghies 2024",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2024/24F_S.html",
+          "title": "Custom Rigging Frostbite Series Squibs",
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-gunsmoke-bell",
+      "season": "2024",
+      "slug": "gunsmoke-bell",
+      "name": "Gunsmoke Bell 2024",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Sammy Cohen",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24W12.html",
+          "title": "Gunsmoke Bell 2024"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-ilca-summer-sprint-series",
+      "season": "2024",
+      "slug": "ilca-summer-sprint-series",
+      "name": "ILCA Summer Sprint Series 2024",
+      "pages": [
+        {
+          "name": "ILCA 4",
+          "url": "https://results.kyc.ie/2024/24lasers.html",
+          "title": "ILCA Summer Sprint Series 2024",
+          "sections": [
+            "ILCA4 Fleet"
+          ],
+          "slug": "ilca-4"
+        },
+        {
+          "name": "ILCA 6",
+          "url": "https://results.kyc.ie/2024/24lasers.html",
+          "title": "ILCA Summer Sprint Series 2024",
+          "sections": [
+            "ILCA6 Fleet"
+          ],
+          "slug": "ilca-6"
+        },
+        {
+          "name": "ILCA 7",
+          "url": "https://results.kyc.ie/2024/24lasers.html",
+          "title": "ILCA Summer Sprint Series 2024",
+          "sections": [
+            "ILCA7 Fleet"
+          ],
+          "slug": "ilca-7"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-junior-summer-league",
+      "season": "2024",
+      "slug": "junior-summer-league",
+      "name": "Junior Summer League 2024",
+      "sponsors": [
+        {
+          "name": "O'Leary Life"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2024/24JnSummer.html",
+          "title": "O'Leary Life Summer Junior League Optimists & Toppers",
+          "sections": [
+            "Optimists Fleet"
+          ],
+          "slug": "optimists"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2024/24JnSummer.html",
+          "title": "O'Leary Life Summer Junior League Optimists & Toppers",
+          "sections": [
+            "Toppers Fleet"
+          ],
+          "slug": "toppers"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-keelboat-regatta",
+      "season": "2024",
+      "slug": "keelboat-regatta",
+      "name": "Kinsale Open Keelboat Regatta 2024",
+      "sponsors": [
+        {
+          "name": "O'Leary Life"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2024/24Keelboat.html",
+          "title": "O'Leary Life Open Keelboat Regatta 2024",
+          "sections": [
+            "Dragon Fleet"
+          ],
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2024/24Keelboat.html",
+          "title": "O'Leary Life Open Keelboat Regatta 2024",
+          "sections": [
+            "Squib Fleet"
+          ],
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-kinsale-regatta",
+      "season": "2024",
+      "slug": "kinsale-regatta",
+      "name": "Kinsale Regatta 2024",
+      "pages": [
+        {
+          "name": "Hanses",
+          "url": "https://results.kyc.ie/2024/24RSail.html",
+          "title": "Kinsale Regatta 2024 Hanses",
+          "slug": "hanses"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2024/24ROp.html",
+          "title": "Kinsale Regatta 2024 Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2024/24RTop.html",
+          "title": "Kinsale Regatta 2024 Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2024/24RDragons.html",
+          "title": "Kinsale Regatta 2024 Dragons",
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2024/24RSq.html",
+          "title": "Kinsale Regatta 2024 Squibs",
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-march-league",
+      "season": "2024",
+      "slug": "march-league",
+      "name": "March League 2024",
+      "sponsors": [
+        {
+          "name": "Frank Godsell"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Cruisers",
+          "url": "https://results.kyc.ie/2024/24C03a.html",
+          "title": "Frank Godsell March League 2024",
+          "sections": [
+            "Echo Fleet",
+            "IRC Fleet"
+          ],
+          "slug": "cruisers"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2024/24C03a.html",
+          "title": "Frank Godsell March League 2024",
+          "sections": [
+            "White Sail Echo Fleet",
+            "White Sail IRC Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-mid-summer-tgif",
+      "season": "2024",
+      "slug": "mid-summer-tgif",
+      "name": "Mid Summer TGIF 2024",
+      "sponsors": [
+        {
+          "name": "Biopharma Technical Consulting"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24WS06.html",
+          "title": "Biopharma Technical Consulting Mid Summer TGIF 2024",
+          "sections": [
+            "WS ECHO 1 Fleet",
+            "WS IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24WS06.html",
+          "title": "Biopharma Technical Consulting Mid Summer TGIF 2024",
+          "sections": [
+            "WS ECHO 2 Fleet",
+            "WS IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-mid-week-series-1",
+      "season": "2024",
+      "slug": "mid-week-series-1",
+      "name": "Mid Week Series 1 2024",
+      "sponsors": [
+        {
+          "name": "La Bougie"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24C05A.html",
+          "title": "La Bougie Early Summer Cruiser Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24C05A.html",
+          "title": "La Bougie Early Summer Cruiser Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2024/24C05A.html",
+          "title": "La Bougie Early Summer Cruiser Series",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-mid-week-series-2",
+      "season": "2024",
+      "slug": "mid-week-series-2",
+      "name": "Mid Week Series 2 2024",
+      "sponsors": [
+        {
+          "name": "The Blue Haven Group"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24C06A.html",
+          "title": "The Blue Haven Group Mid Week Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24C06A.html",
+          "title": "The Blue Haven Group Mid Week Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2024/24C06A.html",
+          "title": "The Blue Haven Group Mid Week Series",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-mid-week-series-3",
+      "season": "2024",
+      "slug": "mid-week-series-3",
+      "name": "Mid Week Series 3 2024",
+      "sponsors": [
+        {
+          "name": "Blacks Of Kinsale Brewery & Distillery"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24MW3.html",
+          "title": "Blacks of Kinsale Cruiser Series 3",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24MW3.html",
+          "title": "Blacks of Kinsale Cruiser Series 3",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2024/24MW3.html",
+          "title": "Blacks of Kinsale Cruiser Series 3",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-pery-knox-gore-trophy",
+      "season": "2024",
+      "slug": "pery-knox-gore-trophy",
+      "name": "Perry Knox Gore All In Trophy Race 2024",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/PKG.html",
+          "title": "Major Perry Knox Gore All In Trophy Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-spalpeen-trophy",
+      "season": "2024",
+      "slug": "spalpeen-trophy",
+      "name": "The Spalpeen Trophy in Memory of Billy Draper 2024",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Draper Family",
+          "kind": "donor"
+        }
+      ],
+      "seriesNote": "Kinsale Yacht Club re-used the previous year's results file for this race, and the page still dates it 8 September 2023. The date shown here is the one on the club's results index.",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24Spalpeen.html",
+          "title": "Spalpeen Trophy Race 2024"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-spring-series",
+      "season": "2024",
+      "slug": "spring-series",
+      "name": "Spring Series 2024",
+      "sponsors": [
+        {
+          "name": "Axiom Private Clients"
+        }
+      ],
+      "pages": [
+        {
+          "name": "1720",
+          "url": "https://results.kyc.ie/2024/24C04.html",
+          "title": "Axiom Private Clients Spring Series 2024",
+          "sections": [
+            "1720 Division"
+          ],
+          "slug": "1720"
+        },
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24C04.html",
+          "title": "Axiom Private Clients Spring Series 2024",
+          "sections": [
+            "IRC Class 1 Division",
+            "Echo Class 1 Division"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24C04.html",
+          "title": "Axiom Private Clients Spring Series 2024",
+          "sections": [
+            "IRC Class 2 Division",
+            "Echo Class 2 Division"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2024/24C04.html",
+          "title": "Axiom Private Clients Spring Series 2024",
+          "sections": [
+            "IRC WS Division",
+            "Echo WS Division"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-squib-series-1",
+      "season": "2024",
+      "slug": "squib-series-1",
+      "name": "Squib Series 1 2024",
+      "sponsors": [
+        {
+          "name": "Ballyhass Adventure Group"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24ODS_S01.html",
+          "title": "Ballyhass Adventure Group Squib Series 1"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-squib-series-2",
+      "season": "2024",
+      "slug": "squib-series-2",
+      "name": "Squib Series 2 2024",
+      "sponsors": [
+        {
+          "name": "EventFalcon"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24ODS_S02.html",
+          "title": "EventFalcon Squib Series 2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-squib-series-3",
+      "season": "2024",
+      "slug": "squib-series-3",
+      "name": "Squib Series 3 2024",
+      "sponsors": [
+        {
+          "name": "Wacki Ceramics"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24ODS_S03.html",
+          "title": "Wacki Ceramics Squib Series 3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-squib-sundowner-series",
+      "season": "2024",
+      "slug": "squib-sundowner-series",
+      "name": "Squib Sundowner Series 2024",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2024/24ODS_S04.html",
+          "title": "Squib Sundowner Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-tgif-series-1",
+      "season": "2024",
+      "slug": "tgif-series-1",
+      "name": "TGIF Series 1 2024",
+      "sponsors": [
+        {
+          "name": "Denis & Mary Ryan Citroen Car Sales"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24WS05.html",
+          "title": "Denis & Mary O'Brien Citroen Car Sales TGIF Series 1",
+          "sections": [
+            "WS ECHO 1 Fleet",
+            "WS IRC 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24WS05.html",
+          "title": "Denis & Mary O'Brien Citroen Car Sales TGIF Series 1",
+          "sections": [
+            "WS ECHO 2 Fleet",
+            "WS IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-tgif-series-3",
+      "season": "2024",
+      "slug": "tgif-series-3",
+      "name": "TGIF Series 3 2024",
+      "sponsors": [
+        {
+          "name": "A. J. O'Brien Solicitors"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24TGIF3.html",
+          "title": "A. J. O'Brien Sols TGIF Series 3",
+          "sections": [
+            "WS IRC 1 Fleet",
+            "WS ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24TGIF3.html",
+          "title": "A. J. O'Brien Sols TGIF Series 3",
+          "sections": [
+            "WS IRC 2 Fleet",
+            "WS ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2024-white-sail-autumn-winter-series",
+      "season": "2024",
+      "slug": "white-sail-autumn-winter-series",
+      "name": "White Sail Autumn/Winter Series 2024",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2024/24WSAut.html",
+          "title": "Victoria Antiques White Sail Oct - Nov Series 2024",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2024/24WSAut.html",
+          "title": "Victoria Antiques White Sail Oct - Nov Series 2024",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-at-home",
+      "season": "2025",
+      "slug": "at-home",
+      "name": "At Home 2025",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Hanses",
+          "slug": "hanses",
+          "url": "https://results.kyc.ie/2025/25HansAH.html",
+          "title": "Victoria's Antiques At Home Hanses"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2025/25MixDAH.html",
+          "title": "Victoria's Antiques At Home Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2025/25OpAH.html",
+          "title": "Victoria's Antiques At Home Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2025/25SqAH.html",
+          "title": "Victoria's Antiques At Home Squibs",
+          "sections": [
+            "Dragon Fleet"
+          ],
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2025/25SqAH.html",
+          "title": "Victoria's Antiques At Home Squibs",
+          "sections": [
+            "Squib Fleet"
+          ],
+          "slug": "squibs"
+        },
+        {
+          "name": "Spinnaker & White Sail All In",
+          "url": "https://results.kyc.ie/2025/25SWSAH.html",
+          "title": "Victoria's Antiques At Home Spinnaker Fleet 2025",
+          "raceSections": [
+            {
+              "raceTitle": "At Home - Echo Spinnaker Fleet - 28/09/2025",
+              "name": "Echo Spinnaker Fleet"
+            },
+            {
+              "raceTitle": "At Home - Echo White Sail Fleet - 28/09/2025",
+              "name": "Echo White Sail Fleet"
+            }
+          ],
+          "slug": "spinnaker-and-white-sail-all-in"
+        }
+      ],
+      "seriesNote": "The club publishes the Hanses result at its 2024 address too, regenerated on the day of this event; it is shown here once, as the 2025 result, and the 2024 Hanses result that address held is no longer published."
+    },
+    {
+      "key": "kyc-2025-baltimore-race",
+      "season": "2025",
+      "slug": "baltimore-race",
+      "name": "KYC (SCORA) Race to Baltimore 2025",
+      "detail": "races",
+      "seriesNote": "Kinsale Yacht Club re-used the previous year's results file for this race, and the page still dates it 3 August 2024. The date shown here is the one on the club's results index.",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25Balt.html",
+          "title": "Kinsale SCORA Baltimore Race",
+          "raceSections": [
+            {
+              "raceTitle": "Baltimore Race - Echo Fleet - 03/08/2024 at 11:00",
+              "name": "Echo Fleet"
+            },
+            {
+              "raceTitle": "Baltimore Race - White Fleet - 03/08/2024 at 11:00",
+              "name": "White Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-bertoletti-trophy",
+      "season": "2025",
+      "slug": "bertoletti-trophy",
+      "name": "Bertoletti All In Trophy Race 2025",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25Bert.html",
+          "title": "Bertoletti Trophy Race 2025"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-craemer-stockford-trophy",
+      "season": "2025",
+      "slug": "craemer-stockford-trophy",
+      "name": "Craemer Stockford Trophy Race 2025",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25CSR.html",
+          "title": "Craemer Stockford Trophy Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-dragon-national-championships",
+      "season": "2025",
+      "slug": "dragon-national-championships",
+      "name": "Irish Dragon National Championships 2025",
+      "sponsors": [
+        {
+          "name": "Zurich"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25DNC.html",
+          "title": "The Zurich Irish National Dragon Championships"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-fastnet-race",
+      "season": "2025",
+      "slug": "fastnet-race",
+      "name": "KYC Fastnet Race 2025",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "UK Sailmakers Ireland"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25Fastnet.html",
+          "title": "UK Sailmakers Ireland Kinsale SCORA Fastnet Race",
+          "raceSections": [
+            {
+              "raceTitle": "Fastnet Race - IRC Fleet - 23/05/2025 at 19:00",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "Fastnet Race - ECHO Fleet - 23/05/2025 at 19:00",
+              "name": "ECHO Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-frostbites",
+      "season": "2025",
+      "slug": "frostbites",
+      "name": "Frostbites 2025",
+      "sponsors": [
+        {
+          "name": "Custom Rigging"
+        }
+      ],
+      "pages": [
+        {
+          "name": "420s",
+          "url": "https://results.kyc.ie/2025/25F420.html",
+          "title": "Custom Rigging Frostbite Series 420's",
+          "slug": "420s"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2025/25FTP.html",
+          "title": "Custom Rigging Frostbite Series Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2025/25FMD.html",
+          "title": "Custom Rigging Frostbite Series Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2025/O25FS.html",
+          "title": "Custom Rigging Frostbite Series Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2025/25FS.html",
+          "title": "Custom Rigging Frostbite Series Squibs",
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-gunsmoke-bell",
+      "season": "2025",
+      "slug": "gunsmoke-bell",
+      "name": "Gunsmoke Bell 2025",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Sammy Cohen",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25GB25.html",
+          "title": "Gunsmoke Bell Trophy Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-horse-rock-trophy",
+      "season": "2025",
+      "slug": "horse-rock-trophy",
+      "name": "Horse Rock Trophy Race to Black Tom 2025",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25BTom.html",
+          "title": "Horse Rock Trophy Race to Black Tom"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-ilca-summer-sprint-series",
+      "season": "2025",
+      "slug": "ilca-summer-sprint-series",
+      "name": "ILCA Summer Sprint Series 2025",
+      "pages": [
+        {
+          "name": "ILCA 4",
+          "url": "https://results.kyc.ie/2025/25lasers.html",
+          "title": "ILCA Summer Sprint Series 2025",
+          "sections": [
+            "ILCA 4 Fleet"
+          ],
+          "slug": "ilca-4"
+        },
+        {
+          "name": "ILCA 6",
+          "url": "https://results.kyc.ie/2025/25lasers.html",
+          "title": "ILCA Summer Sprint Series 2025",
+          "sections": [
+            "ILCA 6 Fleet"
+          ],
+          "slug": "ilca-6"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-iodai-munster-championships",
+      "season": "2025",
+      "slug": "iodai-munster-championships",
+      "name": "IODAI Munster Championships 2025",
+      "sponsors": [
+        {
+          "name": "Axiom Private Clients"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Junior",
+          "url": "https://results.kyc.ie/2025/25IODAIMunJR.html",
+          "title": "Munsters 2025",
+          "slug": "junior"
+        },
+        {
+          "name": "Senior",
+          "url": "https://results.kyc.ie/2025/25IODAIMCMain.html",
+          "title": "Munsters 2025",
+          "slug": "senior"
+        },
+        {
+          "name": "Regatta Racing",
+          "url": "https://results.kyc.ie/2025/25IODAIMCRR.html",
+          "title": "IODAI 2025 Munsters",
+          "slug": "regatta-racing"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-kinsale-regatta",
+      "season": "2025",
+      "slug": "kinsale-regatta",
+      "name": "Kinsale Regatta 2025",
+      "seriesNote": "The club built its 2025 regatta pages from the year before's: the Optimists, Squibs and Mixed Dinghies pages are still headed \"Kinsale Regatta 2024\", and the Hanses and Mixed Dinghies pages date their race 5 August 2024. The dates shown here are the ones on the club's results index. The Mixed Dinghies result is also at the club's 2024 address, regenerated two days after this regatta; it is shown here once, as the 2025 result, and the 2024 result that address held is no longer published.",
+      "pages": [
+        {
+          "name": "Hanses",
+          "url": "https://results.kyc.ie/2025/25Sailability.html",
+          "title": "Kinsale Regatta 2025 Hanses",
+          "slug": "hanses"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "slug": "mixed-dinghies",
+          "url": "https://results.kyc.ie/2025/25MixedD.html",
+          "title": "Kinsale Regatta 2024 Mixed Dinghies"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2025/25Optimist.html",
+          "title": "Kinsale Regatta 2024 Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2025/25Topper.html",
+          "title": "Kinsale Regatta 2025 Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2025/25Dragons.html",
+          "title": "Kinsale Regatta 2025 Dragons",
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2025/25Squibs.html",
+          "title": "Kinsale Regatta 2024 Squibs",
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-march-league",
+      "season": "2025",
+      "slug": "march-league",
+      "name": "March League 2025",
+      "sponsors": [
+        {
+          "name": "Frank Godsell"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Cruisers",
+          "url": "https://results.kyc.ie/2025/25CMar.html",
+          "title": "Frank Godsell March Series",
+          "sections": [
+            "IRC Fleet",
+            "ECHO Fleet"
+          ],
+          "slug": "cruisers"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2025/25CMar.html",
+          "title": "Frank Godsell March Series",
+          "sections": [
+            "WS IRC Fleet",
+            "WS ECHO Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-mid-late-summer-tgif",
+      "season": "2025",
+      "slug": "mid-late-summer-tgif",
+      "name": "Mid/Late Summer TGIF 2025",
+      "sponsors": [
+        {
+          "name": "Denis & Mary Ryan Car Sales"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2025/25WS2.html",
+          "title": "Denis & Mary Ryan Car Sales",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2025/25WS2.html",
+          "title": "Denis & Mary Ryan Car Sales",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-mid-week-series-1",
+      "season": "2025",
+      "slug": "mid-week-series-1",
+      "name": "Mid Week Series 1 2025",
+      "sponsors": [
+        {
+          "name": "La Bougie"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2025/25CMW1.html",
+          "title": "La Bougie Early Summer Cruiser Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2025/25CMW1.html",
+          "title": "La Bougie Early Summer Cruiser Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2025/25CMW1.html",
+          "title": "La Bougie Early Summer Cruiser Series",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-mid-week-series-2",
+      "season": "2025",
+      "slug": "mid-week-series-2",
+      "name": "Mid Week Series 2 2025",
+      "sponsors": [
+        {
+          "name": "Ryan Civil Engineering"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2025/25Cr2.html",
+          "title": "Ryan Civil Engineering Mid Summer Cruiser Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2025/25Cr2.html",
+          "title": "Ryan Civil Engineering Mid Summer Cruiser Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2025/25Cr2.html",
+          "title": "Ryan Civil Engineering Mid Summer Cruiser Series",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-mid-week-series-3",
+      "season": "2025",
+      "slug": "mid-week-series-3",
+      "name": "Mid Week Series 3 2025",
+      "sponsors": [
+        {
+          "name": "Union Chandlery"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2025/25Midweek3.html",
+          "title": "Union Chandlery Mid Week Series",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2025/25Midweek3.html",
+          "title": "Union Chandlery Mid Week Series",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2025/25Midweek3.html",
+          "title": "Union Chandlery Mid Week Series",
+          "sections": [
+            "IRC 3 Fleet",
+            "Echo 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-pery-knox-gore-trophy",
+      "season": "2025",
+      "slug": "pery-knox-gore-trophy",
+      "name": "The Major Myles Pery Knox Gore Trophy Race 2025",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25PKG.html",
+          "title": "Major Perry Knox Gore All In Trophy Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-sovereigns-cup",
+      "season": "2025",
+      "slug": "sovereigns-cup",
+      "name": "Sovereign's Cup 2025",
+      "sponsors": [
+        {
+          "name": "Kildare Innovation Campus"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Coastal 1",
+          "url": "https://results.kyc.ie/2025/S25C1-Coastal1.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA Echo 1 Fleet",
+            "ICRA IRC 1 Fleet",
+            "Sovereigns IRC 1 Fleet"
+          ],
+          "slug": "coastal-1"
+        },
+        {
+          "name": "Coastal 2",
+          "url": "https://results.kyc.ie/2025/S25C1-Coastal2.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA ECHO 2 Fleet",
+            "ICRA IRC 2 Fleet",
+            "Sovereigns IRC 2 Fleet"
+          ],
+          "slug": "coastal-2"
+        },
+        {
+          "name": "Spinnaker 0",
+          "url": "https://results.kyc.ie/2025/S25C1-Spin0.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA Echo 0 Fleet",
+            "ICRA IRC 0 Fleet",
+            "Sovereigns IRC 0 Fleet"
+          ],
+          "slug": "spinnaker-0"
+        },
+        {
+          "name": "Spinnaker 1",
+          "url": "https://results.kyc.ie/2025/S25C1-Spin1.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA Echo 1 Fleet",
+            "ICRA IRC 1 Fleet",
+            "Sovereigns IRC 1 Fleet"
+          ],
+          "slug": "spinnaker-1"
+        },
+        {
+          "name": "Spinnaker 2",
+          "url": "https://results.kyc.ie/2025/S25C1-Spin2.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA Echo 2 Fleet",
+            "ICRA IRC 2 Fleet",
+            "Sovereigns IRC 2 Fleet"
+          ],
+          "slug": "spinnaker-2"
+        },
+        {
+          "name": "Spinnaker 3",
+          "url": "https://results.kyc.ie/2025/S25C1-Spin3.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA Echo 3 Fleet",
+            "ICRA IRC 3 Fleet",
+            "Sovereigns IRC 3 Fleet"
+          ],
+          "slug": "spinnaker-3"
+        },
+        {
+          "name": "White Sails 1",
+          "url": "https://results.kyc.ie/2025/S25C1-Whites1.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA Echo 1 Fleet",
+            "ICRA IRC 1 Fleet",
+            "Sovereigns IRC 1 Fleet"
+          ],
+          "slug": "white-sails-1"
+        },
+        {
+          "name": "White Sails 2",
+          "url": "https://results.kyc.ie/2025/S25C1-Whites2.html",
+          "title": "Kildare Innovation Campus Sovereigns Cup",
+          "sections": [
+            "ICRA Echo 2 Fleet",
+            "ICRA IRC 2 Fleet",
+            "Sovereigns IRC 2 Fleet"
+          ],
+          "slug": "white-sails-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-spalpeen-trophy",
+      "season": "2025",
+      "slug": "spalpeen-trophy",
+      "name": "The Spalpeen Trophy in Memory of Billy Draper 2025",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Draper Family",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25Spal.html",
+          "title": "The Billy Draper Spalpeen Trophy Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-spring-series",
+      "season": "2025",
+      "slug": "spring-series",
+      "name": "Spring Series 2025",
+      "sponsors": [
+        {
+          "name": "Axiom Private Clients"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Spinnaker 1",
+          "url": "https://results.kyc.ie/2025/Spring.html",
+          "title": "Axiom Private Clients Spring Series 2025",
+          "sections": [
+            "Spinnaker IRC 1 Division",
+            "Spinnaker Echo 1 Division"
+          ],
+          "slug": "spinnaker-1"
+        },
+        {
+          "name": "Spinnaker 2",
+          "url": "https://results.kyc.ie/2025/Spring.html",
+          "title": "Axiom Private Clients Spring Series 2025",
+          "sections": [
+            "Spinnaker IRC 2 Division",
+            "Spinnaker Echo 2 Division"
+          ],
+          "slug": "spinnaker-2"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2025/Spring.html",
+          "title": "Axiom Private Clients Spring Series 2025",
+          "sections": [
+            "WS IRC Division",
+            "WS Echo Division"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-squib-series-1",
+      "season": "2025",
+      "slug": "squib-series-1",
+      "name": "Squib Series 1 2025",
+      "sponsors": [
+        {
+          "name": "Naturally Balanced Wellness"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25Sq1.html",
+          "title": "Naturally Balanced Wellness Summer Series"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-squib-series-2",
+      "season": "2025",
+      "slug": "squib-series-2",
+      "name": "Squib Series 2 2025",
+      "sponsors": [
+        {
+          "name": "EventFalcon"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25ODS_S02.html",
+          "title": "EventFalcon Squib Series 2",
+          "sections": [
+            "Squib Gold Fleet",
+            "Squib Silver Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-squib-series-3",
+      "season": "2025",
+      "slug": "squib-series-3",
+      "name": "Squib Series 3 2025",
+      "sponsors": [
+        {
+          "name": "Yacht Services Ireland"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25ODS_S03.html",
+          "title": "Yacht Services Ireland Squib Series 3",
+          "sections": [
+            "Squib Gold Fleet",
+            "Squib Silver Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-squib-south-coast-championships",
+      "season": "2025",
+      "slug": "squib-south-coast-championships",
+      "name": "Squib Southern Championships 2025",
+      "sponsors": [
+        {
+          "name": "Frank Clark Ltd"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2025/25SquibsSC.html",
+          "title": "The FRANK CLARK LTD Squib South Coast Championship"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-tgif-series-1",
+      "season": "2025",
+      "slug": "tgif-series-1",
+      "name": "TGIF Series 1 2025",
+      "sponsors": [
+        {
+          "name": "Anthony J O'Brien Sols"
+        }
+      ],
+      "startDate": "2025-05-02",
+      "endDate": "2025-06-06",
+      "datesFrom": "the race labels, Fridays from 2/05/2025 to \"06/0625\"; races 4 and 5 are typed 23/05/2024 and 30/05/2024, which are Thursdays, where 23 and 30 May 2025 are the Fridays between. The index lists 02/05/2024–06/06/2024.",
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2025/25TGIF1.html",
+          "title": "Anthony J O'Brien Sols TGIF Series 1",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2025/25TGIF1.html",
+          "title": "Anthony J O'Brien Sols TGIF Series 1",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2025-white-sail-autumn-winter-series",
+      "season": "2025",
+      "slug": "white-sail-autumn-winter-series",
+      "name": "White Sail Autumn/Winter Series 2025",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2025/25AutWint.html",
+          "title": "Victoria Antiques White Sail Oct - Nov Series 2025",
+          "sections": [
+            "IRC 1 Fleet",
+            "Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2025/25AutWint.html",
+          "title": "Victoria Antiques White Sail Oct - Nov Series 2025",
+          "sections": [
+            "IRC 2 Fleet",
+            "Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-at-home",
+      "season": "2026",
+      "slug": "at-home",
+      "name": "At Home 2026",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2026/TOPAH.html",
+          "title": "Victoria's Antiques At Home Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2026/OPPAH.html",
+          "title": "Victoria's Antiques At Home Optimists",
+          "slug": "optimists"
+        },
+        {
+          "name": "Spinnaker & White Sail All In",
+          "url": "https://results.kyc.ie/2026/SWSAH.html",
+          "title": "Victoria's Antiques At Home Spinnaker & WS Fleets 2026",
+          "raceSections": [
+            {
+              "raceTitle": "At Home - Echo Spinnaker Fleet",
+              "name": "Echo Spinnaker Fleet"
+            },
+            {
+              "raceTitle": "At Home - Echo WS Fleet",
+              "name": "Echo WS Fleet"
+            }
+          ],
+          "slug": "spinnaker-and-white-sail-all-in"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-baltimore-race",
+      "season": "2026",
+      "slug": "baltimore-race",
+      "name": "KYC (SCORA) Race to Baltimore 2026",
+      "detail": "races",
+      "seriesNote": "Kinsale Yacht Club re-used the previous year's results file for this race, and the page still dates it 3 August 2024. The date shown here is the one on the club's results index.",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/Balt.html",
+          "title": "KYC (SCORA) Baltimore Race",
+          "raceSections": [
+            {
+              "raceTitle": "Baltimore Race - All in IRC Fleet - 03/08/2024 at 11:00",
+              "name": "All in IRC Fleet"
+            },
+            {
+              "raceTitle": "Baltimore Race - All In Echo Fleet - 03/08/2024 at 11:00",
+              "name": "All In Echo Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-bertoletti-trophy",
+      "season": "2026",
+      "slug": "bertoletti-trophy",
+      "name": "Bertoletti All In Trophy Race 2026",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26Bert.html",
+          "title": "Bertoletti Trophy Race 2026"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-daunt-race",
+      "season": "2026",
+      "slug": "daunt-race",
+      "name": "The Daunt Race 2026",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26Daunt.html",
+          "title": "The KYC Daunt Race",
+          "raceSections": [
+            {
+              "raceTitle": "KYC Daunt Race - IRC Fleet at 12.00.00",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "KYC Daunt Race - ECHO Fleet at 12.00.00",
+              "name": "ECHO Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-dragon-south-coast-championships",
+      "season": "2026",
+      "slug": "dragon-south-coast-championships",
+      "name": "Dragon South Coast Championships 2026",
+      "sponsors": [
+        {
+          "name": "Cantor Fitzgerald"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26DSouth.html",
+          "title": "Cantor Fitzgerald Irish South Coast Dragon Championships 2026"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-frostbites",
+      "season": "2026",
+      "slug": "frostbites",
+      "name": "Frostbites 2026",
+      "sponsors": [
+        {
+          "name": "Custom Rigging & Yacht Services Irl"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Optimists",
+          "url": "https://results.kyc.ie/2026/26Opp.html",
+          "title": "Custom Rigging & Yacht Services Irl Frostbites Optimist Fleet",
+          "slug": "optimists"
+        },
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2026/26MD.html",
+          "title": "Custom Rigging & Yacht Services Irl Mixed Dinghy Fleet",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2026/26FS.html",
+          "title": "Custom Rigging & Yacht Services Irl Frostbites Squib Fleet",
+          "slug": "squibs"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-glandore-race",
+      "season": "2026",
+      "slug": "glandore-race",
+      "name": "Race to Glandore 2026",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26Glan.html",
+          "title": "Race to Glandore",
+          "raceSections": [
+            {
+              "raceTitle": "Race to Glandore - IRC Fleet",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "Race to Glandore - ECHO Fleet",
+              "name": "ECHO Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-inishtearaght-race",
+      "season": "2026",
+      "slug": "inishtearaght-race",
+      "name": "Inishtearaght Skelligs Race 2026",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "Cantor Fitzgerald"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26Inish.html",
+          "title": "Cantor Fitzgerald Inishtearaght Skelligs Race",
+          "raceSections": [
+            {
+              "raceTitle": "Inishtearaght Race - IRC Fleet at 19.30.00",
+              "name": "IRC Fleet"
+            },
+            {
+              "raceTitle": "Inishtearaght Race - ECHO Fleet at 19.30.00",
+              "name": "ECHO Fleet"
+            },
+            {
+              "raceTitle": "Inishtearaght Race - IRC Double Handed Fleet at 19.30.00",
+              "name": "IRC Double Handed Fleet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-kinsale-regatta",
+      "season": "2026",
+      "slug": "kinsale-regatta",
+      "name": "Kinsale Regatta 2026",
+      "pages": [
+        {
+          "name": "Mixed Dinghies",
+          "url": "https://results.kyc.ie/2026/MD.html",
+          "title": "Kinsale Regatta 2026 Mixed Dinghies",
+          "slug": "mixed-dinghies"
+        },
+        {
+          "name": "Toppers",
+          "url": "https://results.kyc.ie/2026/Topper.html",
+          "title": "Kinsale Regatta 2026 Toppers",
+          "slug": "toppers"
+        },
+        {
+          "name": "Dragons",
+          "url": "https://results.kyc.ie/2026/Dragons.html",
+          "title": "Kinsale Regatta 2026 Dragons",
+          "slug": "dragons"
+        },
+        {
+          "name": "Squibs",
+          "url": "https://results.kyc.ie/2026/Squibs.html",
+          "title": "Kinsale Regatta 2026 Squibs",
+          "slug": "squibs"
+        },
+        {
+          "name": "White Sail Cruisers",
+          "url": "https://results.kyc.ie/2026/CRWS.html",
+          "title": "Kinsale Regatta 2026 WS Cruisers",
+          "slug": "white-sail-cruisers"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-kyc-mini-winter-series",
+      "season": "2026",
+      "slug": "kyc-mini-winter-series",
+      "name": "KYC Mini Winter Series 2026",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        },
+        {
+          "name": "Peter O'Brien Property Management"
+        },
+        {
+          "name": "Sazarec"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/WSMiniNov.html",
+          "title": "KYC Mini Winter WS Series 2026",
+          "sections": [
+            "IRC 1 Fleet",
+            "KYC Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/WSMiniNov.html",
+          "title": "KYC Mini Winter WS Series 2026",
+          "sections": [
+            "IRC 2 Fleet",
+            "KYC Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-march-league",
+      "season": "2026",
+      "slug": "march-league",
+      "name": "March League 2026",
+      "sponsors": [
+        {
+          "name": "Frank Godsell"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Spinnaker",
+          "url": "https://results.kyc.ie/2026/26FGMar.html",
+          "title": "Frank Godsell March Series",
+          "sections": [
+            "IRC Spinnaker Fleet",
+            "ECHO Spinnaker Fleet"
+          ],
+          "slug": "spinnaker"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2026/26FGMar.html",
+          "title": "Frank Godsell March Series",
+          "sections": [
+            "IRC White Sails Fleet",
+            "ECHO White Sails Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-mid-week-series-1",
+      "season": "2026",
+      "slug": "mid-week-series-1",
+      "name": "Mid Week Series 1 2026",
+      "sponsors": [
+        {
+          "name": "La Bougie"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/CWed1.html",
+          "title": "La Bougie Midweek Series 1",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/CWed1.html",
+          "title": "La Bougie Midweek Series 1",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2026/CWed1.html",
+          "title": "La Bougie Midweek Series 1",
+          "sections": [
+            "IRC 3 Fleet",
+            "ECHO 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-mid-week-series-2",
+      "season": "2026",
+      "slug": "mid-week-series-2",
+      "name": "Mid Week Series 2 2026",
+      "sponsors": [
+        {
+          "name": "La Bougie"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/26Spin2.html",
+          "title": "La Bougie Midweek Series 2",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/26Spin2.html",
+          "title": "La Bougie Midweek Series 2",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2026/26Spin2.html",
+          "title": "La Bougie Midweek Series 2",
+          "sections": [
+            "IRC 3 Fleet",
+            "ECHO 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-mid-week-series-3",
+      "season": "2026",
+      "slug": "mid-week-series-3",
+      "name": "Mid Week Series 3 2026",
+      "sponsors": [
+        {
+          "name": "Union Chandlery"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/Mid3.html",
+          "title": "Union Chandlery Midweek Series 3",
+          "sections": [
+            "IRC 1 Fleet",
+            "ECHO 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/Mid3.html",
+          "title": "Union Chandlery Midweek Series 3",
+          "sections": [
+            "IRC 2 Fleet",
+            "ECHO 2 Fleet"
+          ],
+          "slug": "class-2"
+        },
+        {
+          "name": "Class 3",
+          "url": "https://results.kyc.ie/2026/Mid3.html",
+          "title": "Union Chandlery Midweek Series 3",
+          "sections": [
+            "IRC 3 Fleet",
+            "ECHO 3 Fleet"
+          ],
+          "slug": "class-3"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-pery-knox-gore-trophy",
+      "season": "2026",
+      "slug": "pery-knox-gore-trophy",
+      "name": "The Major Myles Perry Knox Gore Trophy Race 2026",
+      "detail": "races",
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/MPKG.html",
+          "title": "Major Myles Perry Knox Gore Trophy Race 2026"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-spalpeen-trophy",
+      "season": "2026",
+      "slug": "spalpeen-trophy",
+      "name": "The Spalpeen Trophy in Memory of Billy Draper 2026",
+      "detail": "races",
+      "sponsors": [
+        {
+          "name": "The Draper Family",
+          "kind": "donor"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/Spalpeen.html",
+          "title": "The Billy Draper Spalpeen Trophy Race"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-spring-series",
+      "season": "2026",
+      "slug": "spring-series",
+      "name": "Spring Series 2026",
+      "sponsors": [
+        {
+          "name": "Axiom Private Clients"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Spinnaker 1",
+          "url": "https://results.kyc.ie/2026/SpSeries.html",
+          "title": "Axiom Private Clients Spring Series",
+          "sections": [
+            "IRC Spinnaker 1 Fleet",
+            "ECHO Spinnaker 1 Fleet"
+          ],
+          "slug": "spinnaker-1"
+        },
+        {
+          "name": "Spinnaker 2",
+          "url": "https://results.kyc.ie/2026/SpSeries.html",
+          "title": "Axiom Private Clients Spring Series",
+          "sections": [
+            "IRC Spinnaker 2 Fleet",
+            "ECHO Spinnaker 2 Fleet"
+          ],
+          "slug": "spinnaker-2"
+        },
+        {
+          "name": "White Sails",
+          "url": "https://results.kyc.ie/2026/SpSeries.html",
+          "title": "Axiom Private Clients Spring Series",
+          "sections": [
+            "IRC White Sail Fleet",
+            "ECHO White Sail Fleet"
+          ],
+          "slug": "white-sails"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-squib-series-1",
+      "season": "2026",
+      "slug": "squib-series-1",
+      "name": "Squib Series 1 2026",
+      "sponsors": [
+        {
+          "name": "Arachas CraftInsure"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26Sq1.html",
+          "title": "Arachas Craftinsure Squib Series 1",
+          "sections": [
+            "Gold Fleet",
+            "Silver Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-squib-series-2",
+      "season": "2026",
+      "slug": "squib-series-2",
+      "name": "Squib Series 2 2026",
+      "sponsors": [
+        {
+          "name": "EventFalcon"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26Sq2.html",
+          "title": "EventFalcon Squib Series 2",
+          "sections": [
+            "Squib Gold Fleet",
+            "Squib Silver Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-squib-series-3",
+      "season": "2026",
+      "slug": "squib-series-3",
+      "name": "Squib Series 3 2026",
+      "sponsors": [
+        {
+          "name": "Arachas CraftInsure"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/26Sq3.html",
+          "title": "Arachas Craftinsure Squib Series 3",
+          "sections": [
+            "Squib Gold Fleet",
+            "Squib Silver Fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-squib-south-coast-championships",
+      "season": "2026",
+      "slug": "squib-south-coast-championships",
+      "name": "Squib Southern Championships 2026",
+      "sponsors": [
+        {
+          "name": "Frank Clark Ltd"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Overall",
+          "url": "https://results.kyc.ie/2026/FCSouth.html",
+          "title": "The FRANK CLARK LTD Squib Southern Championships"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-tgif-series-1",
+      "season": "2026",
+      "slug": "tgif-series-1",
+      "name": "TGIF Series 1 2026",
+      "sponsors": [
+        {
+          "name": "Anthony J O'Brien Sols"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/NSFri1.html",
+          "title": "A. J. O'Brien & Co. TGIF Series 1",
+          "sections": [
+            "IRC 1 Fleet",
+            "KYC Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/NSFri1.html",
+          "title": "A. J. O'Brien & Co. TGIF Series 1",
+          "sections": [
+            "IRC 2 Fleet",
+            "KYC Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-tgif-series-2",
+      "season": "2026",
+      "slug": "tgif-series-2",
+      "name": "TGIF Series 2 2026",
+      "sponsors": [
+        {
+          "name": "Denis & Mary Ryan Car Sales"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/26tgif2.html",
+          "title": "Denis & Mary Ryan Car Sales",
+          "sections": [
+            "IRC 1 Fleet",
+            "KYC Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/26tgif2.html",
+          "title": "Denis & Mary Ryan Car Sales",
+          "sections": [
+            "KYC Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-tgif-series-3",
+      "season": "2026",
+      "slug": "tgif-series-3",
+      "name": "TGIF Series 3 2026",
+      "sponsors": [
+        {
+          "name": "Airport Dental"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/TGIF3.html",
+          "title": "Airport Dental Implant Centre",
+          "sections": [
+            "IRC 1 Fleet",
+            "KYC Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/TGIF3.html",
+          "title": "Airport Dental Implant Centre",
+          "sections": [
+            "KYC Echo 2 Fleet",
+            "IRC 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    },
+    {
+      "key": "kyc-2026-white-sail-autumn-winter-series",
+      "season": "2026",
+      "slug": "white-sail-autumn-winter-series",
+      "name": "White Sail Autumn/Winter Series 2026",
+      "sponsors": [
+        {
+          "name": "Victoria's Antiques"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Class 1",
+          "url": "https://results.kyc.ie/2026/WSOct.html",
+          "title": "Victoria's Antiques",
+          "sections": [
+            "IRC 1 Fleet",
+            "KYC Echo 1 Fleet"
+          ],
+          "slug": "class-1"
+        },
+        {
+          "name": "Class 2",
+          "url": "https://results.kyc.ie/2026/WSOct.html",
+          "title": "Victoria's Antiques",
+          "sections": [
+            "IRC 2 Fleet",
+            "KYC Echo 2 Fleet"
+          ],
+          "slug": "class-2"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://results.kyc.ie/2019/19C04Los.html",
+      "reason": "Linked from a 2019 index row with no event, dates or class; the server returns the file empty."
+    },
+    {
+      "url": "https://results.kyc.ie/2022/22W08a.html",
+      "reason": "Linked as the 2022 Kinsale Regatta Cruiser White Sail results, but the file was regenerated on 1 August 2023 as an empty entry list for the 2023 regatta. The 2022 result is no longer published."
+    },
+    {
+      "url": "https://results.kyc.ie/2024/24RWS.html",
+      "reason": "Linked as the 2024 Kinsale Regatta WS Cruisers results, but the file is an empty entry list generated on 29 July 2024, before the regatta. No result was published."
+    },
+    {
+      "url": "https://results.kyc.ie/2024/24HansesAH.html",
+      "reason": "Linked as the 2024 At Home Hanses results, but the file was regenerated on 28 September 2025 and is identical to the 2025 page, which is archived. The 2024 result is no longer published."
+    },
+    {
+      "url": "https://results.kyc.ie/2024/24RMD.html",
+      "reason": "Linked as the 2024 Kinsale Regatta Mixed Dinghies results, but the file was regenerated on 6 August 2025, nine minutes before the 2025 page, and publishes the same race and boats; it is archived once, as the 2025 result."
+    },
+    {
+      "url": "https://results.kyc.ie/2026/26420.html",
+      "reason": "Linked as the 2026 Frostbites 420 results, but the page's standings are a single blank row and no races. No result was published."
+    }
+  ]
+}

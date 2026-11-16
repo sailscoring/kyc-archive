@@ -1,0 +1,3398 @@
+
+
+
+<!doctype html>
+<html lang="en-US">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>Sailwave results for Munsters 2025 at Kinsale Yacht Club 2025</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2015-08-18
+//  version=1.6 2018-11-15
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var winsSelector = '.summaryrace';
+var winsText     = /\b1\.0/;
+var twoText              = /\b2\.0/;
+var threeText    = /\b3\.0/;
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+//var twoColour  = '#ffe768';
+//var threeColour  = '#fff0a1';
+
+// create array of race column numbers for first table (summarytable)
+var ths = document.getElementsByTagName('col');
+var column =[];
+for (var i=0; i<ths.length; i++) {
+        if (ths[i].classList[0] === "race") {
+                column.push(i);
+        } else {
+                if (column.length !=0) {
+                        break;
+                }
+        }
+}
+//console.log(column);
+
+//  Set a class of summaryrace for all race cells in summary table body
+//
+for (var i=0; i<column.length; i++) {
+        $(".summarytable tbody tr td:nth-child(" + (column[i]+1) +")").addClass("summaryrace");
+}
+
+// Change the background color for cells with class of summaryrace and that match regular expression text
+$(function () {
+
+  $(winsSelector).filter(function() {
+    return winsText.test($(this).text());
+  }).css("background", winsColour);
+  $(winsSelector).filter(function() {
+        return twoText.test($(this).text());
+  }).css("background", twoColour);
+  $(winsSelector).filter(function() {
+        return threeText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+//
+//  name=HighlightDiscards
+//  dependencies=jQuery
+//  description=Highlight discard scores in summary tables where discards are in ().
+//  author=Jon Eskdale
+//  date=2018-11-11
+//  version=1.1
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var discardSelector = '.summaryrace';
+var discardText     = /\b\)/;
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var discardColour   = '#f2f2f2';
+
+// create array of race column numbers for first table (summarytable)
+var ths = document.getElementsByTagName('col');
+var column =[];
+for (var i=0; i<ths.length; i++) {
+        if (ths[i].classList[0] === "race") {
+                column.push(i);
+        } else {
+                if (column.length !=0) {
+                        break;
+                }
+        }
+}
+//console.log(column);
+
+//  Set a class of summaryrace for all race cells in summary table body
+//
+for (var i=0; i<column.length; i++) {
+        $(".summarytable tbody tr td:nth-child(" + (column[i]+1) +")").addClass("summaryrace");
+}
+
+// Change the background color for cells with class of summaryrace and that match regular expression text
+$(function () {
+
+  $(discardSelector).filter(function() {
+    return discardText.test($(this).text());
+  }).css("background", discardColour);
+
+});
+});
+</script>
+<link rel="shortcut icon" type="image/ico" href="https://www.sailwave.com/favicon.ico"/>
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img id="venueburgee" style="display:block; height:100px;"  src="https://www.sailwave.com/results/swlogo30.jpg" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>Munsters 2025</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img id="eventburgee" style="display:block; height:100px;" src="https://iodai.com/wp-content/uploads/2014/06/KYC-Flag-e1755789126836.png" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 10:51 on September 14, 2025</h3>
+<h3 class="summarytitle" id="summaryjunior">Junior Fleet</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Entries: 62, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="15">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmsex" />
+<col class="helmagegroup" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Gender</th>
+<th>Age</th>
+<th><a class="racelink" href="#r1junior">R1</a></th>
+<th><a class="racelink" href="#r2junior">R2</a></th>
+<th><a class="racelink" href="#r3junior">R3</a></th>
+<th><a class="racelink" href="#r4junior">R4</a></th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Junior</td>
+<td>1693</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>George Creighton</td>
+<td>RCYC / BSC / MBSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>(6.0)</td>
+<td  class="rank1">1.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank1">1.0</td>
+<td>11.0</td>
+<td>5.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Junior</td>
+<td>1690</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oscar Rowan</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td  class="rank2">2.0</td>
+<td>(4.0)</td>
+<td  class="rank1">1.0</td>
+<td  class="rank3">3.0</td>
+<td>10.0</td>
+<td>6.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Junior</td>
+<td>1694</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Arthur Fegan</td>
+<td>MYC / RSGYC / HYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>(8.0)</td>
+<td  class="rank3">3.0</td>
+<td>4.0</td>
+<td  class="rank2">2.0</td>
+<td>17.0</td>
+<td>9.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Junior</td>
+<td>1606</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Max Mullane</td>
+<td>LRYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td  class="rank3">3.0</td>
+<td>5.0</td>
+<td>(63.0 BFD)</td>
+<td>4.0</td>
+<td>75.0</td>
+<td>12.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Junior</td>
+<td>1692</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jess Walsh</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>F</td>
+<td>12</td>
+<td  class="rank1">1.0</td>
+<td>(63.0 BFD)</td>
+<td>6.0</td>
+<td>7.0</td>
+<td>77.0</td>
+<td>14.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>Junior</td>
+<td>1671</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Louis Trickett</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>(7.0)</td>
+<td>6.0</td>
+<td  class="rank2">2.0</td>
+<td>6.0</td>
+<td>21.0</td>
+<td>14.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>Junior</td>
+<td>1685</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Hugo Jackson</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>4.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>(16.0)</td>
+<td>32.0</td>
+<td>16.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>Junior</td>
+<td>1651</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>11</td>
+<td>9.0</td>
+<td>9.0</td>
+<td>8.0</td>
+<td>(11.0)</td>
+<td>37.0</td>
+<td>26.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>Junior</td>
+<td>985</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rory Barron</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>(24.0)</td>
+<td>10.0</td>
+<td>11.0</td>
+<td>12.0</td>
+<td>57.0</td>
+<td>33.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>10th</td>
+<td>Junior</td>
+<td>1617</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>(28.0)</td>
+<td>11.0</td>
+<td>10.0</td>
+<td>13.0</td>
+<td>62.0</td>
+<td>34.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>11th</td>
+<td>Junior</td>
+<td>1600</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Leo Smyth</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>5.0</td>
+<td>8.0</td>
+<td>22.0</td>
+<td>(63.0 DNC)</td>
+<td>98.0</td>
+<td>35.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>12th</td>
+<td>Junior</td>
+<td>1689</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Daniel Clarke</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>(16.0)</td>
+<td>16.0</td>
+<td>12.0</td>
+<td>8.0</td>
+<td>52.0</td>
+<td>36.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>13th</td>
+<td>Junior</td>
+<td>1463</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Keating</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>12.0</td>
+<td  class="rank2">2.0</td>
+<td>23.0</td>
+<td>(26.0)</td>
+<td>63.0</td>
+<td>37.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>14th</td>
+<td>Junior</td>
+<td>1536</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Georgia Deegan</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>18.0</td>
+<td>13.0</td>
+<td>(30.0)</td>
+<td>9.0</td>
+<td>70.0</td>
+<td>40.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>15th</td>
+<td>Junior</td>
+<td>1660</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Luke OConnell</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>(22.0)</td>
+<td>14.0</td>
+<td>14.0</td>
+<td>14.0</td>
+<td>64.0</td>
+<td>42.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>16th</td>
+<td>Junior</td>
+<td>1627</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kai Lawton</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>(35.0)</td>
+<td>12.0</td>
+<td>28.0</td>
+<td>5.0</td>
+<td>80.0</td>
+<td>45.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>17th</td>
+<td>Junior</td>
+<td>641</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sadhbh Smith</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>13.0</td>
+<td>17.0</td>
+<td>18.0</td>
+<td>(63.0 BFD)</td>
+<td>111.0</td>
+<td>48.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>18th</td>
+<td>Junior</td>
+<td>1556</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charlie Noone</td>
+<td>MYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>15.0</td>
+<td>18.0</td>
+<td>16.0</td>
+<td>(24.0)</td>
+<td>73.0</td>
+<td>49.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>19th</td>
+<td>Junior</td>
+<td>586</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Mickael Ahern</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>(31.0)</td>
+<td>15.0</td>
+<td>15.0</td>
+<td>23.0</td>
+<td>84.0</td>
+<td>53.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>20th</td>
+<td>Junior</td>
+<td>1667</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sarah Macnamara</td>
+<td>WHSC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>20.0</td>
+<td>(63.0 BFD)</td>
+<td>7.0</td>
+<td>30.0</td>
+<td>120.0</td>
+<td>57.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>21st</td>
+<td>Junior</td>
+<td>1680</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>26.0</td>
+<td>24.0</td>
+<td>(63.0 DNC)</td>
+<td>10.0</td>
+<td>123.0</td>
+<td>60.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>22nd</td>
+<td>Junior</td>
+<td>622</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>14.0</td>
+<td>(63.0 BFD)</td>
+<td>25.0</td>
+<td>22.0</td>
+<td>124.0</td>
+<td>61.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>23rd</td>
+<td>Junior</td>
+<td>1577</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Darragh Baynes</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>25.0</td>
+<td>19.0</td>
+<td>(27.0)</td>
+<td>18.0</td>
+<td>89.0</td>
+<td>62.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>24th</td>
+<td>Junior</td>
+<td>1214</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Nyhan</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>19.0</td>
+<td>(63.0 OCS)</td>
+<td>26.0</td>
+<td>20.0</td>
+<td>128.0</td>
+<td>65.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>25th</td>
+<td>Junior</td>
+<td>1514</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robin mullett</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>21.0</td>
+<td>(63.0 BFD)</td>
+<td>17.0</td>
+<td>28.0</td>
+<td>129.0</td>
+<td>66.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>26th</td>
+<td>Junior</td>
+<td>1451</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Aine Cahill</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>(63.0 DNC)</td>
+<td>22.0</td>
+<td>19.0</td>
+<td>27.0</td>
+<td>131.0</td>
+<td>68.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>27th</td>
+<td>Junior</td>
+<td>1670</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Zoe OHare</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>41.0</td>
+<td>(63.0 OCS)</td>
+<td>9.0</td>
+<td>19.0</td>
+<td>132.0</td>
+<td>69.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>28th</td>
+<td>Junior</td>
+<td>1638</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Siun Barry</td>
+<td>SDC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>(30.0)</td>
+<td>25.0</td>
+<td>24.0</td>
+<td>21.0</td>
+<td>100.0</td>
+<td>70.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>29th</td>
+<td>Junior</td>
+<td>1090</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Elsie Mae Earls</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>27.0</td>
+<td>26.0</td>
+<td>20.0</td>
+<td>(29.0)</td>
+<td>102.0</td>
+<td>73.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>30th</td>
+<td>Junior</td>
+<td>552</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Tom Kingston</td>
+<td>KYC / RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>32.0</td>
+<td>(63.0 BFD)</td>
+<td>31.0</td>
+<td>17.0</td>
+<td>143.0</td>
+<td>80.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>31st</td>
+<td>Junior</td>
+<td>1580</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charles Richard</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>(36.0)</td>
+<td>21.0</td>
+<td>29.0</td>
+<td>31.0</td>
+<td>117.0</td>
+<td>81.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>32nd</td>
+<td>Junior</td>
+<td>1576</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ben Chaix</td>
+<td>TBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>11.0</td>
+<td>(63.0 BFD)</td>
+<td>63.0 BFD</td>
+<td>15.0</td>
+<td>152.0</td>
+<td>89.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>33rd</td>
+<td>Junior</td>
+<td>1405</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oliver Kenneally</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>17.0</td>
+<td>(63.0 BFD)</td>
+<td>13.0</td>
+<td>63.0 NSC</td>
+<td>156.0</td>
+<td>93.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>34th</td>
+<td>Junior</td>
+<td>754</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Cillian Fouhy</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>(63.0 DNC)</td>
+<td>20.0</td>
+<td>21.0</td>
+<td>63.0 DNC</td>
+<td>167.0</td>
+<td>104.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>35th</td>
+<td>Junior</td>
+<td>1609</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>29.0</td>
+<td>23.0</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>178.0</td>
+<td>115.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>36th</td>
+<td>Junior</td>
+<td>1380</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rian Foy Joyce</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>40.0</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>25.0</td>
+<td>191.0</td>
+<td>128.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>37th</td>
+<td>Junior</td>
+<td>1452</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Brody Hayes</td>
+<td>RCYC / MBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>37.0</td>
+<td>(63.0 BFD)</td>
+<td>63.0 BFD</td>
+<td>32.0</td>
+<td>195.0</td>
+<td>132.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>38th</td>
+<td>Junior</td>
+<td>1022</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Nicholas Nyhan</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>10.0</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>199.0</td>
+<td>136.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>39th</td>
+<td>Junior</td>
+<td>1276</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Willow Murray</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>23.0</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>212.0</td>
+<td>149.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>40th</td>
+<td>Junior</td>
+<td>1121</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ray FitzGerald</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>33.0</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>222.0</td>
+<td>159.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>41st</td>
+<td>Junior</td>
+<td>1079</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>34.0</td>
+<td>(63.0 BFD)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>223.0</td>
+<td>160.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>42nd</td>
+<td>Junior</td>
+<td>1640</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Catherine Walsh</td>
+<td>NYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>38.0</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>227.0</td>
+<td>164.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>43rd</td>
+<td>Junior</td>
+<td>1607</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>39.0</td>
+<td>(63.0 RET)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>228.0</td>
+<td>165.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1521</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Denis Farrell</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1501</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ewan Twohig</td>
+<td>RCYC / Schull</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1527</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Cara Scallan</td>
+<td>MBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1586</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kate Donagh</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>878</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Max Dinneen</td>
+<td>SSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1391</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Quinn Rowan</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1191</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robert Tottenham</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1066</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robyn Barry</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>(63.0 RET)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1153</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>NoahJohn Carty</td>
+<td>MYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1687</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oliver Ryan</td>
+<td>RSGYC /MYC / HYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1603</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oran Collins</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>667</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Will McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1525</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Zoe Russell</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>101</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rosie Carter</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1599</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sadie Bruen</td>
+<td>RCYC /MBSC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1342</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sophia Jeffares</td>
+<td>SDC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1575</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Stephanie Rock</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>868</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Aoife NiShuilleabhain</td>
+<td>MBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>(63.0 DNC)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>1678</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Adelaide McAllister</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>(63.0 RET)</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>63.0 DNC</td>
+<td>252.0</td>
+<td>189.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1junior">R1 - Junior Fleet&nbsp;-&nbsp;13/09/25</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmsex" />
+<col class="helmagegroup" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Gender</th>
+<th>Age</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>1692</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jess Walsh</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>F</td>
+<td>12</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>1690</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oscar Rowan</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>1606</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Max Mullane</td>
+<td>LRYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>1685</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Hugo Jackson</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>1600</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Leo Smyth</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>1693</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>George Creighton</td>
+<td>RCYC / BSC / MBSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>1671</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Louis Trickett</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>1694</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Arthur Fegan</td>
+<td>MYC / RSGYC / HYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>1651</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>11</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>1022</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Nicholas Nyhan</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>1576</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ben Chaix</td>
+<td>TBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>1463</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Keating</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>641</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sadhbh Smith</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>622</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>1556</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charlie Noone</td>
+<td>MYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>1689</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Daniel Clarke</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>1405</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oliver Kenneally</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>1536</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Georgia Deegan</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>1214</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Nyhan</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>1667</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sarah Macnamara</td>
+<td>WHSC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>1514</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robin mullett</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>1660</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Luke OConnell</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>1276</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Willow Murray</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>23</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>985</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rory Barron</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>24</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>1577</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Darragh Baynes</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>25</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>1680</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>26</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1090</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Elsie Mae Earls</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>27</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Junior</td>
+<td>1617</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>28</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Junior</td>
+<td>1609</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>32</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Junior</td>
+<td>1638</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Siun Barry</td>
+<td>SDC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>36</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Junior</td>
+<td>586</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Mickael Ahern</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>39</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>552</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Tom Kingston</td>
+<td>KYC / RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>47</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Junior</td>
+<td>1121</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ray FitzGerald</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>54</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Junior</td>
+<td>1079</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>59</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Junior</td>
+<td>1627</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kai Lawton</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>73</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Junior</td>
+<td>1580</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charles Richard</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>76</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Junior</td>
+<td>1452</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Brody Hayes</td>
+<td>RCYC / MBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>77</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Junior</td>
+<td>1640</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Catherine Walsh</td>
+<td>NYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>78</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Junior</td>
+<td>1607</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>80</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Junior</td>
+<td>1380</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rian Foy Joyce</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>83</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Junior</td>
+<td>1670</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Zoe OHare</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>84</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>Junior</td>
+<td>1066</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robyn Barry</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>42</td>
+<td>Junior</td>
+<td>1678</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Adelaide McAllister</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2junior">R2 - Junior Fleet&nbsp;-&nbsp;13/09/25</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmsex" />
+<col class="helmagegroup" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Gender</th>
+<th>Age</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>1693</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>George Creighton</td>
+<td>RCYC / BSC / MBSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>1463</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Keating</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>1694</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Arthur Fegan</td>
+<td>MYC / RSGYC / HYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>1690</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oscar Rowan</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>1606</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Max Mullane</td>
+<td>LRYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>1671</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Louis Trickett</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>1685</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Hugo Jackson</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>1600</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Leo Smyth</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>1651</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>11</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>985</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rory Barron</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>1617</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>1627</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kai Lawton</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>1536</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Georgia Deegan</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>1660</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Luke OConnell</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>15</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>586</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Mickael Ahern</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>16</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>1689</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Daniel Clarke</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>17</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>641</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sadhbh Smith</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>18</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>1556</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charlie Noone</td>
+<td>MYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>19</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>1577</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Darragh Baynes</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>20</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>754</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Cillian Fouhy</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>21</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>1580</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charles Richard</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>22</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>1451</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Aine Cahill</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>23</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>1609</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>24</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>1680</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>25</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>1638</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Siun Barry</td>
+<td>SDC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>26</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>1090</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Elsie Mae Earls</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>72</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1692</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jess Walsh</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>F</td>
+<td>12</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1667</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sarah Macnamara</td>
+<td>WHSC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>622</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1214</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Nyhan</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>OCS</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1514</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robin mullett</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1670</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Zoe OHare</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>OCS</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>552</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Tom Kingston</td>
+<td>KYC / RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1576</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ben Chaix</td>
+<td>TBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1405</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oliver Kenneally</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1452</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Brody Hayes</td>
+<td>RCYC / MBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1079</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1607</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>RET</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3junior">R3 - Junior Fleet&nbsp;-&nbsp;13/09/25</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmsex" />
+<col class="helmagegroup" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Gender</th>
+<th>Age</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>1690</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oscar Rowan</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>1671</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Louis Trickett</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>1693</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>George Creighton</td>
+<td>RCYC / BSC / MBSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>1694</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Arthur Fegan</td>
+<td>MYC / RSGYC / HYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>1685</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Hugo Jackson</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>1692</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jess Walsh</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>F</td>
+<td>12</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>1667</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sarah Macnamara</td>
+<td>WHSC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>1651</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>11</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>1670</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Zoe OHare</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>1617</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>11</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>985</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rory Barron</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>12</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>1689</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Daniel Clarke</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>13</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>1405</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oliver Kenneally</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>14</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>1660</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Luke OConnell</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>15</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>586</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Mickael Ahern</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>17</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>1556</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charlie Noone</td>
+<td>MYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>18</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>1514</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robin mullett</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>19</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>641</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sadhbh Smith</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>20</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>1451</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Aine Cahill</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>21</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>1090</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Elsie Mae Earls</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>23</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>754</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Cillian Fouhy</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>30</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>1600</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Leo Smyth</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>32</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>1463</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Keating</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>33</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>1638</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Siun Barry</td>
+<td>SDC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>34</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>622</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>37</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>1214</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Nyhan</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>47</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1577</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Darragh Baynes</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>48</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Junior</td>
+<td>1627</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kai Lawton</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>62</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Junior</td>
+<td>1580</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charles Richard</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>66</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Junior</td>
+<td>1536</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Georgia Deegan</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>67</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Junior</td>
+<td>552</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Tom Kingston</td>
+<td>KYC / RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>76</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>1606</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Max Mullane</td>
+<td>LRYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="odd racerow">
+<td>32</td>
+<td>Junior</td>
+<td>1576</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ben Chaix</td>
+<td>TBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>1452</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Brody Hayes</td>
+<td>RCYC / MBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4junior">R4 - Junior Fleet&nbsp;-&nbsp;13/09/25</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmsex" />
+<col class="helmagegroup" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Gender</th>
+<th>Age</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>1693</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>George Creighton</td>
+<td>RCYC / BSC / MBSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>1694</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Arthur Fegan</td>
+<td>MYC / RSGYC / HYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>2</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>1690</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oscar Rowan</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>1606</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Max Mullane</td>
+<td>LRYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>4</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>1627</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kai Lawton</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>5</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>1671</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Louis Trickett</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>6</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>1692</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jess Walsh</td>
+<td>RSGYC</td>
+<td>Gold</td>
+<td>F</td>
+<td>12</td>
+<td>7</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>1689</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Daniel Clarke</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>8</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>1536</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Georgia Deegan</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>9</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>1680</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>10</td>
+<td>10</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>1651</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>M</td>
+<td>11</td>
+<td>11</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>985</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rory Barron</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>12</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>1617</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>11</td>
+<td>13</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>1660</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Luke OConnell</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>14</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>1576</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Ben Chaix</td>
+<td>TBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>15</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>1685</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Hugo Jackson</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>M</td>
+<td>12</td>
+<td>16</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>552</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Tom Kingston</td>
+<td>KYC / RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>17</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>1577</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Darragh Baynes</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>18</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>1670</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Zoe OHare</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>19</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>1214</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Nyhan</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>20</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>1638</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Siun Barry</td>
+<td>SDC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>21</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>622</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>22</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>586</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Mickael Ahern</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>24</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>1556</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charlie Noone</td>
+<td>MYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>25</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>1380</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Rian Foy Joyce</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>27</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>1463</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>John Keating</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>M</td>
+<td>12</td>
+<td>31</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>1451</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Aine Cahill</td>
+<td>SDC / HYC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>11</td>
+<td>40</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Junior</td>
+<td>1514</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Robin mullett</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>47</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Junior</td>
+<td>1090</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Elsie Mae Earls</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>57</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Junior</td>
+<td>1667</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sarah Macnamara</td>
+<td>WHSC</td>
+<td>Silver</td>
+<td>F</td>
+<td>12</td>
+<td>58</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Junior</td>
+<td>1580</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Charles Richard</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>11</td>
+<td>71</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>1452</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Brody Hayes</td>
+<td>RCYC / MBSC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>10</td>
+<td>74</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Junior</td>
+<td>641</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Sadhbh Smith</td>
+<td>GBSC</td>
+<td>Bronze</td>
+<td>F</td>
+<td>12</td>
+<td>BFD</td>
+<td>63.0</td>
+</tr>
+<tr class="even racerow">
+<td>33</td>
+<td>Junior</td>
+<td>1405</td>
+<td><img class="natflag" title="IRL" src="http://www.sailwave.com/flags/small/IRL.jpg"><br><span class="nattext">IRL</span></td>
+<td>Oliver Kenneally</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>M</td>
+<td>12</td>
+<td>NSC</td>
+<td>63.0</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://www.kyc.ie/axiom-private-clients-optimist-munster-championships-13th-14th-sept-2025/">www.kyc.ie/axiom-private-clients-optimist-munster-championships-13th-14th-sept-2025/</a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://iodai.com/2025-munster-championships/">iodai.com/2025-munster-championships/</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.38.02<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

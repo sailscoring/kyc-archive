@@ -1,0 +1,3774 @@
+
+
+
+<!doctype html>
+<html lang="en-US">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>Sailwave results for A. J. O'Brien & Co. TGIF Series 1 at Kinsale Yacht Club 2026</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+//
+//  name=ScoredSeperatelyMatrix.js
+//  dependencies=
+//  description=Shows the result tables as a matrix if they have been scored separately.
+//  Original author=Colin Jenkins
+//  url=http://op12no2.me
+//  email=op12no2@gmail.com
+//  V2 by Jon Eskdale
+//  email=jon@sailwave.com
+//  version=2.0
+//  date=2018-06-15
+
+//
+//  Please note that this effect only works when more then one or more
+//  group (e.g. fleet) has been scored separately.  There may be some
+//  other limitations.  Footers and notes are removed.  Burgees are
+//  consolidated.
+//
+
+$.fn.exists = function () {
+    return this.length !== 0;
+}
+
+function showcodes () {
+  $('h3.codestitle').fadeIn('slow');
+  $('table.codestable').fadeIn('slow');
+}
+
+function showprizes () {
+  $('h3.prizestitle').show();
+  $('table.prizestable').show();
+}
+
+function showsummary (f) {
+  hideall();
+  $(d.sum[f].title).show();
+  $(d.sum[f].caption).show();
+  $(d.sum[f].table).fadeIn('slow');
+  showcodes()
+}
+
+function showrace (f,r) {
+  hideall();
+  showcodes()
+  $(d.sum[f].races[r].title).show();
+  $(d.sum[f].races[r].caption).show();
+  $(d.sum[f].races[r].table).fadeIn('slow');
+}
+
+function hideall () {
+  $('h3.prizestitle').hide();
+  $('table.prizestable').hide();
+  hideinit();
+}
+function hideinit () {
+  $('h3.codestitle').hide();
+  $('table.codestable').hide();
+  $('h3.summarytitle').hide();
+  $('div.summarycaption').hide();
+  $('table.summarytable').hide();
+  $('h3.racetitle').hide();
+  $('div.racecaption').hide();
+  $('table.racetable').hide();
+}
+
+$(function() {
+  $('img').removeClass('hardleft');
+  $('img').removeClass('hardright');
+  $('img.hardright').remove();
+  $('p.hardright').remove();
+  $('p.hardleft').remove();
+  $('div.contents').remove();
+  $('p.seriesnotes').remove();
+  $('p.racenotes').remove();
+
+  d = {};
+
+        minrt = 10000;
+        maxrt = 0;
+        d.sum = [];
+  $('h3.summarytitle').each(function(index) {
+    if (!d.sum[index])
+      d.sum[index] = {};
+    d.sum[index].title = this;
+    console.log($(d.sum[index].title).text());
+    if ($(this).attr('id'))
+      d.sum[index].id = $(this).attr('id').replace(/summary/gi,'');
+    else
+      d.sum[index].id = 'overall';
+    //console.log($(this).attr('id'));
+    //console.log(d.sum[index].id);
+    d.sum[index].caption = $(this).next();
+    d.sum[index].table   = $(this).next().next();
+    maxraces = 100; //hack $('h3.racetitle').size();
+    minr = 10000;
+    maxr = 0;
+    //console.log(maxraces);
+    d.sum[index].races = [];
+    for (var i=0; i<maxraces; i++) {
+      var r = i + 1;
+      var id = '#r' + r + d.sum[index].id;
+      //console.log(id);
+      if ($(id).exists()) {
+        if (r > maxr)
+          maxr = r;
+                  if (r > maxrt)
+                maxrt = r;
+        if (r < minr)
+          minr = r;
+              if (r < minrt)
+                        minrt = r;
+        d.sum[index].races[r] = {};
+        d.sum[index].races[r].raceno = r;
+        d.sum[index].races[r].title = $(id);
+        d.sum[index].races[r].caption = $(id).next();
+        d.sum[index].races[r].table = $(id).next().next();
+      }
+    }
+  });
+  $('a.racelink').each(function(index) {
+    $(this).parent().html($(this).text());
+  });
+
+  hideinit();
+
+  h = '<div style="margin: 40px auto 20px; auto;" id="dynamic"><table>';
+
+  for (var f=0; f<d.sum.length; f++) {
+    var fleet = d.sum[f];
+    var races = d.sum[f].races;
+    h += '<tr><td>' + $(fleet.title).text() + '</td>';
+    var linktitle = 'Overall';
+    h += '<td><a href="#" onclick="showsummary(' + f + ');">' + linktitle + '</a></td>';
+    for (var r=minrt; r<=maxrt; r++) {
+          if (races[r]) {
+      var linktitle = $.trim(($(races[r].title).text().split('-'))[0]);
+      h += '<td>';
+      if (races[r])
+        h += '<a href="#" onclick="showrace(' + f + ',' + r + ');">' + linktitle + '</a>';
+      else
+        h += '&nbsp;';
+      h += '</td>';
+          }
+    }
+    h += '</tr>';
+  }
+
+  //h += '<tr><td><a href="#" onclick="showcodes();">Scoring codes</a></td></tr>';
+  //h += '<tr><td><a href="#" onclick="showprizes();">Prizes</a></td></tr>';
+  h += '</table></div>';
+
+  $('h3.seriestitle').append(h);
+
+});
+</script>
+<link rel="shortcut icon" type="image/ico" href="https://www.sailwave.com/favicon.ico"/>
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img id="venueburgee" style="display:block; height:100px;"  src="https://i.imgur.com/oONyyoE.png" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>A. J. O'Brien & Co. TGIF Series 1</h1>
+<h2>Kinsale Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img id="eventburgee" style="display:block; height:100px;" src="https://i.imgur.com/h2lbEwX.jpeg" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 16:11 on June 13, 2026</h3>
+<h3 class="summarytitle" id="summaryirc_1">IRC 1 Fleet</h3>
+<div class="caption summarycaption">Sailed: 5, Discards: 1, To count: 4, Rating system: TCF, Entries: 5, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="16">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th><a class="racelink" href="#r1irc_1">Race 1</a></th>
+<th><a class="racelink" href="#r2irc_1">Race 2</a></th>
+<th><a class="racelink" href="#r3irc_1">Race 3</a></th>
+<th><a class="racelink" href="#r4irc_1">Race 4</a></th>
+<th><a class="racelink" href="#r5irc_1">Race 5</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>IRC 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.055</td>
+<td>&nbsp;</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">(6.0 DNF)</td>
+<td  class="rank2">2.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td>11.0</td>
+<td>5.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>IRC 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.919</td>
+<td>&nbsp;</td>
+<td  class="rank3">3.0</td>
+<td  class="rank1">6.0 DNF</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td  class="rank3">(8.0 DNC)</td>
+<td>22.0</td>
+<td>14.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>IRC 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.027</td>
+<td>&nbsp;</td>
+<td>(8.0 DNC)</td>
+<td  class="rank1">6.0 DNF</td>
+<td>5.0</td>
+<td  class="rank3">3.0</td>
+<td  class="rank2">2.0</td>
+<td>24.0</td>
+<td>16.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>IRC 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.891</td>
+<td>&nbsp;</td>
+<td  class="rank2">2.0</td>
+<td  class="rank1">6.0 DNF</td>
+<td  class="rank1">1.0</td>
+<td>(8.0 DNC)</td>
+<td  class="rank3">8.0 DNC</td>
+<td>25.0</td>
+<td>17.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>IRC 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.983</td>
+<td>&nbsp;</td>
+<td>(8.0 DNC)</td>
+<td  class="rank1">6.0 DNF</td>
+<td>4.0</td>
+<td>4.0</td>
+<td  class="rank3">8.0 DNC</td>
+<td>30.0</td>
+<td>22.0</td>
+<td>Elan 37</td>
+</tr>
+</tbody>
+</table>
+<h3 class="summarytitle" id="summarykyc_echo_1">KYC Echo 1 Fleet</h3>
+<div class="caption summarycaption">Sailed: 5, Discards: 1, To count: 4, Rating system: ECHO, Entries: 8, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="16">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th><a class="racelink" href="#r1kyc_echo_1">Race 1</a></th>
+<th><a class="racelink" href="#r2kyc_echo_1">Race 2</a></th>
+<th><a class="racelink" href="#r3kyc_echo_1">Race 3</a></th>
+<th><a class="racelink" href="#r4kyc_echo_1">Race 4</a></th>
+<th><a class="racelink" href="#r5kyc_echo_1">Race 5</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>KYC Echo 1</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>KYC</td>
+<td>Anthony Scannell</td>
+<td>0.934</td>
+<td>1.003</td>
+<td>5.0</td>
+<td data-rat="0.874" class="rank1">(9.0 DNF)</td>
+<td data-rat="0.874" class="rank1">1.0</td>
+<td data-rat="0.928" class="rank1">1.0</td>
+<td data-rat="0.962" class="rank1">1.0</td>
+<td>17.0</td>
+<td>8.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>KYC Echo 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.060</td>
+<td>1.084</td>
+<td  class="rank1">1.0</td>
+<td data-rat="1.192" class="rank1">(9.0 DNF)</td>
+<td data-rat="1.192">8.0</td>
+<td data-rat="1.108" class="rank3">3.0</td>
+<td data-rat="1.107">4.0</td>
+<td>25.0</td>
+<td>16.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>KYC Echo 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.950</td>
+<td>0.951</td>
+<td  class="rank3">3.0</td>
+<td data-rat="0.917" class="rank1">9.0 DNF</td>
+<td data-rat="0.917">5.0</td>
+<td data-rat="0.926" class="rank2">2.0</td>
+<td data-rat="0.951">(11.0 DNC)</td>
+<td>30.0</td>
+<td>19.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>KYC Echo 1</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>KYC</td>
+<td>Peadar Murphy</td>
+<td>1.01</td>
+<td>0.997</td>
+<td  class="rank2">2.0</td>
+<td data-rat="1.020" class="rank1">9.0 DNF</td>
+<td data-rat="1.020">4.0</td>
+<td data-rat="1.042">(11.0 DNC)</td>
+<td data-rat="1.042">5.0</td>
+<td>31.0</td>
+<td>20.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>KYC Echo 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.033</td>
+<td>1.006</td>
+<td>(11.0 DNC)</td>
+<td data-rat="1.033" class="rank1">9.0 DNF</td>
+<td data-rat="1.033">7.0</td>
+<td data-rat="0.978">4.0</td>
+<td data-rat="0.972" class="rank2">2.0</td>
+<td>33.0</td>
+<td>22.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>KYC Echo 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.950</td>
+<td>0.944</td>
+<td>4.0</td>
+<td data-rat="0.901" class="rank1">9.0 DNF</td>
+<td data-rat="0.901" class="rank2">2.0</td>
+<td data-rat="0.944">(11.0 DNC)</td>
+<td data-rat="0.944">11.0 DNC</td>
+<td>37.0</td>
+<td>26.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>KYC Echo 1</td>
+<td>Y-Dream</td>
+<td>IRL2820</td>
+<td>KYC</td>
+<td>Sean O'Riordan</td>
+<td>0.955</td>
+<td>0.984</td>
+<td>(11.0 DNC)</td>
+<td data-rat="0.955">11.0 DNC</td>
+<td data-rat="0.955" class="rank3">3.0</td>
+<td data-rat="0.991">11.0 DNC</td>
+<td data-rat="0.991" class="rank3">3.0</td>
+<td>39.0</td>
+<td>28.0</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>KYC Echo 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>1.010</td>
+<td>0.932</td>
+<td>(11.0 DNC)</td>
+<td data-rat="1.010" class="rank1">9.0 DNF</td>
+<td data-rat="1.010">6.0</td>
+<td data-rat="0.984">5.0</td>
+<td data-rat="0.932">11.0 DNC</td>
+<td>42.0</td>
+<td>31.0</td>
+<td>Elan 37</td>
+</tr>
+</tbody>
+</table>
+<h3 class="summarytitle" id="summaryirc_2">IRC 2 Fleet</h3>
+<div class="caption summarycaption">Sailed: 5, Discards: 1, To count: 4, Rating system: TCF, Entries: 4, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="16">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th><a class="racelink" href="#r1irc_2">Race 1</a></th>
+<th><a class="racelink" href="#r2irc_2">Race 2</a></th>
+<th><a class="racelink" href="#r3irc_2">Race 3</a></th>
+<th><a class="racelink" href="#r4irc_2">Race 4</a></th>
+<th><a class="racelink" href="#r5irc_2">Race 5</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>IRC 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.869</td>
+<td>&nbsp;</td>
+<td  class="rank2">2.0</td>
+<td  class="rank1">(5.0 DNF)</td>
+<td>4.0</td>
+<td  class="rank2">2.0</td>
+<td  class="rank2">2.0</td>
+<td>15.0</td>
+<td>10.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>IRC 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.918</td>
+<td>&nbsp;</td>
+<td  class="rank1">1.0</td>
+<td  class="rank3">(7.0 DNC)</td>
+<td  class="rank3">3.0</td>
+<td  class="rank3">7.0 DNC</td>
+<td  class="rank1">1.0</td>
+<td>19.0</td>
+<td>12.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>IRC 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.815</td>
+<td>&nbsp;</td>
+<td  class="rank3">(7.0 DNC)</td>
+<td  class="rank3">7.0 DNC</td>
+<td  class="rank2">2.0</td>
+<td  class="rank1">1.0</td>
+<td>4.0</td>
+<td>21.0</td>
+<td>14.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>IRC 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.823</td>
+<td>&nbsp;</td>
+<td  class="rank3">(7.0 DNC)</td>
+<td  class="rank1">5.0 DNF</td>
+<td  class="rank1">1.0</td>
+<td  class="rank3">7.0 DNC</td>
+<td  class="rank3">3.0</td>
+<td>23.0</td>
+<td>16.0</td>
+<td>GK 24 M/H</td>
+</tr>
+</tbody>
+</table>
+<h3 class="summarytitle" id="summarykyc_echo_2">KYC Echo 2 Fleet</h3>
+<div class="caption summarycaption">Sailed: 5, Discards: 1, To count: 4, Rating system: ECHO, Entries: 9, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="16">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th><a class="racelink" href="#r1kyc_echo_2">Race 1</a></th>
+<th><a class="racelink" href="#r2kyc_echo_2">Race 2</a></th>
+<th><a class="racelink" href="#r3kyc_echo_2">Race 3</a></th>
+<th><a class="racelink" href="#r4kyc_echo_2">Race 4</a></th>
+<th><a class="racelink" href="#r5kyc_echo_2">Race 5</a></th>
+<th>Total</th>
+<th>Nett</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>KYC Echo 2</td>
+<td>Atlantis II</td>
+<td>IRL1563</td>
+<td>KYC</td>
+<td>Edmond Power</td>
+<td>0.838</td>
+<td>0.883</td>
+<td  class="rank2">2.0</td>
+<td data-rat="0.827" class="rank1">(10.0 DNF)</td>
+<td data-rat="0.827">5.0</td>
+<td data-rat="0.803">4.0</td>
+<td data-rat="0.814" class="rank1">1.0</td>
+<td>22.0</td>
+<td>12.0</td>
+<td>Oceanis 373</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>KYC Echo 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.885</td>
+<td>0.904</td>
+<td  class="rank3">3.0</td>
+<td data-rat="0.826" class="rank1">(10.0 DNF)</td>
+<td data-rat="0.826">4.0</td>
+<td data-rat="0.811" class="rank3">3.0</td>
+<td data-rat="0.835" class="rank2">2.0</td>
+<td>22.0</td>
+<td>12.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>KYC Echo 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.659</td>
+<td>0.774</td>
+<td>(12.0 DNC)</td>
+<td data-rat="0.659">12.0 DNC</td>
+<td data-rat="0.659" class="rank1">1.0</td>
+<td data-rat="0.764" class="rank1">1.0</td>
+<td data-rat="0.864">8.0</td>
+<td>34.0</td>
+<td>22.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>KYC Echo 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.920</td>
+<td>0.969</td>
+<td  class="rank1">1.0</td>
+<td data-rat="0.990">(12.0 DNC)</td>
+<td data-rat="0.990">7.0</td>
+<td data-rat="0.914">12.0 DNC</td>
+<td data-rat="0.914" class="rank3">3.0</td>
+<td>35.0</td>
+<td>23.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>KYC Echo 2</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>KYC</td>
+<td>Martin Hargrove</td>
+<td>0.830</td>
+<td>0.819</td>
+<td>(12.0 DNC)</td>
+<td data-rat="0.830" class="rank1">10.0 DNF</td>
+<td data-rat="0.830">6.0</td>
+<td data-rat="0.803" class="rank2">2.0</td>
+<td data-rat="0.831">5.0</td>
+<td>35.0</td>
+<td>23.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>KYC Echo 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.82</td>
+<td>0.843</td>
+<td>(12.0 DNC)</td>
+<td data-rat="0.820" class="rank1">10.0 DNF</td>
+<td data-rat="0.820" class="rank2">2.0</td>
+<td data-rat="0.865">12.0 DNC</td>
+<td data-rat="0.865">6.0</td>
+<td>42.0</td>
+<td>30.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>KYC Echo 2</td>
+<td>Go-Kart</td>
+<td>23188</td>
+<td>KYC</td>
+<td>Gail Swanton</td>
+<td>0.811</td>
+<td>0.789</td>
+<td>(12.0 DNC)</td>
+<td data-rat="0.811" class="rank1">10.0 DNF</td>
+<td data-rat="0.811" class="rank3">3.0</td>
+<td data-rat="0.803">5.0</td>
+<td data-rat="0.789">12.0 DNC</td>
+<td>42.0</td>
+<td>30.0</td>
+<td>GK 24</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>KYC Echo 2</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>KYC</td>
+<td>Thomas Davis</td>
+<td>0.801</td>
+<td>0.650</td>
+<td>(12.0 DNC)</td>
+<td data-rat="0.801" class="rank1">10.0 DNF</td>
+<td data-rat="0.801">12.0 DNC</td>
+<td data-rat="0.801">6.0</td>
+<td data-rat="0.652">4.0</td>
+<td>44.0</td>
+<td>32.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>KYC Echo 2</td>
+<td>Calero</td>
+<td>IRL2912</td>
+<td>KYC</td>
+<td>Ray Bowe</td>
+<td>0.92</td>
+<td>0.852</td>
+<td>(12.0 DNC)</td>
+<td data-rat="0.920">12.0 DNC</td>
+<td data-rat="0.920">12.0 DNC</td>
+<td data-rat="0.920">12.0 DNC</td>
+<td data-rat="0.920">7.0</td>
+<td>55.0</td>
+<td>43.0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1irc_1">Race 1 - IRC 1 Fleet&nbsp;-&nbsp;8-5-2026&nbsp;at&nbsp;19:00:00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.055</td>
+<td>&nbsp;</td>
+<td>19:41:33</td>
+<td>0.41.33</td>
+<td>0.43.50</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.891</td>
+<td>&nbsp;</td>
+<td>19:58:00</td>
+<td>0.58.00</td>
+<td>0.51.41</td>
+<td>0.08.48</td>
+<td>2.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.919</td>
+<td>&nbsp;</td>
+<td>19:56:39</td>
+<td>0.56.39</td>
+<td>0.52.04</td>
+<td>0.08.57</td>
+<td>3.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>IRC 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.027</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>IRC 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.983</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>Elan 37</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2irc_1">Race 2 - IRC 1 Fleet&nbsp;-&nbsp;15/05/2026</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="place" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Place</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.055</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>6.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.919</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>6.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.027</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>6.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.891</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>6.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.983</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>6.0</td>
+<td>Elan 37</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3irc_1">Race 3 - IRC 1 Fleet&nbsp;-&nbsp;22/05/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.891</td>
+<td>&nbsp;</td>
+<td>20:33:24</td>
+<td>1.33.24</td>
+<td>1.23.13</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.055</td>
+<td>&nbsp;</td>
+<td>20:22:50</td>
+<td>1.22.50</td>
+<td>1.27.23</td>
+<td>0.03.57</td>
+<td>2.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.919</td>
+<td>&nbsp;</td>
+<td>20:36:16</td>
+<td>1.36.16</td>
+<td>1.28.28</td>
+<td>0.05.43</td>
+<td>3.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>IRC 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.983</td>
+<td>&nbsp;</td>
+<td>20:31:45</td>
+<td>1.31.45</td>
+<td>1.30.11</td>
+<td>0.07.05</td>
+<td>4.0</td>
+<td>Elan 37</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>IRC 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.027</td>
+<td>&nbsp;</td>
+<td>20:33:12</td>
+<td>1.33.12</td>
+<td>1.35.43</td>
+<td>0.12.10</td>
+<td>5.0</td>
+<td>Arcona 385</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4irc_1">Race 4 - IRC 1 Fleet&nbsp;-&nbsp;29/04/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.055</td>
+<td>&nbsp;</td>
+<td>20:15:57</td>
+<td>1.15.57</td>
+<td>1.20.08</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.919</td>
+<td>&nbsp;</td>
+<td>20:27:37</td>
+<td>1.27.37</td>
+<td>1.20.31</td>
+<td>0.00.26</td>
+<td>2.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.027</td>
+<td>&nbsp;</td>
+<td>20:26:42</td>
+<td>1.26.42</td>
+<td>1.29.02</td>
+<td>0.08.41</td>
+<td>3.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>IRC 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.983</td>
+<td>&nbsp;</td>
+<td>20:31:52</td>
+<td>1.31.52</td>
+<td>1.30.18</td>
+<td>0.10.21</td>
+<td>4.0</td>
+<td>Elan 37</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>IRC 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.891</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5irc_1">Race 5 - IRC 1 Fleet&nbsp;-&nbsp;12/06/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19:00:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.055</td>
+<td>&nbsp;</td>
+<td>20:07:57</td>
+<td>1:07:57</td>
+<td>1:11:41</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.027</td>
+<td>&nbsp;</td>
+<td>20:11:55</td>
+<td>1:11:55</td>
+<td>1:13:52</td>
+<td>0:02:07</td>
+<td>2.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.919</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>3</td>
+<td>IRC 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.891</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.983</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>8.0</td>
+<td>Elan 37</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1kyc_echo_1">Race 1 - KYC Echo 1 Fleet&nbsp;-&nbsp;8-5-2026&nbsp;at&nbsp;19:00:00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.060</td>
+<td>1.192</td>
+<td>19:41:33</td>
+<td>0.41.33</td>
+<td>0.44.03</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 1</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>KYC</td>
+<td>Peadar Murphy</td>
+<td>1.01</td>
+<td>1.020</td>
+<td>19:50:12</td>
+<td>0.50.12</td>
+<td>0.50.42</td>
+<td>0.06.36</td>
+<td>2.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.950</td>
+<td>0.917</td>
+<td>19:56:39</td>
+<td>0.56.39</td>
+<td>0.53.49</td>
+<td>0.10.17</td>
+<td>3.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.950</td>
+<td>0.901</td>
+<td>19:58:00</td>
+<td>0.58.00</td>
+<td>0.55.06</td>
+<td>0.11.38</td>
+<td>4.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>KYC Echo 1</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>KYC</td>
+<td>Anthony Scannell</td>
+<td>0.934</td>
+<td>0.874</td>
+<td>20:00:09</td>
+<td>1.00.09</td>
+<td>0.56.11</td>
+<td>0.13.00</td>
+<td>5.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.033</td>
+<td>1.033</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="odd racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Y-Dream</td>
+<td>IRL2820</td>
+<td>KYC</td>
+<td>Sean O'Riordan</td>
+<td>0.955</td>
+<td>0.955</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>1.010</td>
+<td>1.010</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>Elan 37</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2kyc_echo_1">Race 2 - KYC Echo 1 Fleet&nbsp;-&nbsp;15/05/2026</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="place" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Place</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>KYC</td>
+<td>Anthony Scannell</td>
+<td>0.874</td>
+<td>0.874</td>
+<td>DNF</td>
+<td>9.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.192</td>
+<td>1.192</td>
+<td>DNF</td>
+<td>9.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.917</td>
+<td>0.917</td>
+<td>DNF</td>
+<td>9.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>KYC</td>
+<td>Peadar Murphy</td>
+<td>1.020</td>
+<td>1.020</td>
+<td>DNF</td>
+<td>9.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.033</td>
+<td>1.033</td>
+<td>DNF</td>
+<td>9.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.901</td>
+<td>0.901</td>
+<td>DNF</td>
+<td>9.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>1.010</td>
+<td>1.010</td>
+<td>DNF</td>
+<td>9.0</td>
+<td>Elan 37</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>KYC Echo 1</td>
+<td>Y-Dream</td>
+<td>IRL2820</td>
+<td>KYC</td>
+<td>Sean O'Riordan</td>
+<td>0.955</td>
+<td>0.955</td>
+<td>DNC</td>
+<td>11.0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3kyc_echo_1">Race 3 - KYC Echo 1 Fleet&nbsp;-&nbsp;22/05/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>KYC</td>
+<td>Anthony Scannell</td>
+<td>0.874</td>
+<td>0.928</td>
+<td>20:34:40</td>
+<td>1.34.40</td>
+<td>1.22.44</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.901</td>
+<td>0.944</td>
+<td>20:33:24</td>
+<td>1.33.24</td>
+<td>1.24.09</td>
+<td>0.01.34</td>
+<td>2.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 1</td>
+<td>Y-Dream</td>
+<td>IRL2820</td>
+<td>KYC</td>
+<td>Sean O'Riordan</td>
+<td>0.955</td>
+<td>0.991</td>
+<td>20:29:13</td>
+<td>1.29.13</td>
+<td>1.25.12</td>
+<td>0.02.35</td>
+<td>3.0</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 1</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>KYC</td>
+<td>Peadar Murphy</td>
+<td>1.020</td>
+<td>1.042</td>
+<td>20:25:15</td>
+<td>1.25.15</td>
+<td>1.26.57</td>
+<td>0.04.08</td>
+<td>4.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>KYC Echo 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.917</td>
+<td>0.926</td>
+<td>20:36:16</td>
+<td>1.36.16</td>
+<td>1.28.17</td>
+<td>0.06.02</td>
+<td>5.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>1.010</td>
+<td>0.984</td>
+<td>20:31:45</td>
+<td>1.31.45</td>
+<td>1.32.40</td>
+<td>0.09.50</td>
+<td>6.0</td>
+<td>Elan 37</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>KYC Echo 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>1.033</td>
+<td>0.978</td>
+<td>20:33:12</td>
+<td>1.33.12</td>
+<td>1.36.17</td>
+<td>0.13.06</td>
+<td>7.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>KYC Echo 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.192</td>
+<td>1.108</td>
+<td>20:22:50</td>
+<td>1.22.50</td>
+<td>1.38.44</td>
+<td>0.13.25</td>
+<td>8.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4kyc_echo_1">Race 4 - KYC Echo 1 Fleet&nbsp;-&nbsp;29/04/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>KYC</td>
+<td>Anthony Scannell</td>
+<td>0.928</td>
+<td>0.962</td>
+<td>20:26:19</td>
+<td>1.26.19</td>
+<td>1.20.06</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.926</td>
+<td>0.951</td>
+<td>20:27:37</td>
+<td>1.27.37</td>
+<td>1.21.08</td>
+<td>0.01.07</td>
+<td>2.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.108</td>
+<td>1.107</td>
+<td>20:15:57</td>
+<td>1.15.57</td>
+<td>1.24.09</td>
+<td>0.03.39</td>
+<td>3.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>0.978</td>
+<td>0.972</td>
+<td>20:26:42</td>
+<td>1.26.42</td>
+<td>1.24.48</td>
+<td>0.04.48</td>
+<td>4.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>KYC Echo 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.984</td>
+<td>0.932</td>
+<td>20:31:52</td>
+<td>1.31.52</td>
+<td>1.30.24</td>
+<td>0.10.28</td>
+<td>5.0</td>
+<td>Elan 37</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>KYC</td>
+<td>Peadar Murphy</td>
+<td>1.042</td>
+<td>1.042</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="odd racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.944</td>
+<td>0.944</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Y-Dream</td>
+<td>IRL2820</td>
+<td>KYC</td>
+<td>Sean O'Riordan</td>
+<td>0.991</td>
+<td>0.991</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5kyc_echo_1">Race 5 - KYC Echo 1 Fleet&nbsp;-&nbsp;12/06/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Finish time, Time: 19:00:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 1</td>
+<td>Hansemer</td>
+<td>IRL3706</td>
+<td>KYC</td>
+<td>Anthony Scannell</td>
+<td>0.962</td>
+<td>1.003</td>
+<td>20:11:57</td>
+<td>1:11:57</td>
+<td>1:09:13</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Hanse 370</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 1</td>
+<td>Privateer</td>
+<td>IRL3851</td>
+<td>KYC</td>
+<td>Dermot Lanigan</td>
+<td>0.972</td>
+<td>1.006</td>
+<td>20:11:55</td>
+<td>1:11:55</td>
+<td>1:09:54</td>
+<td>0:00:42</td>
+<td>2.0</td>
+<td>Arcona 385</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 1</td>
+<td>Y-Dream</td>
+<td>IRL2820</td>
+<td>KYC</td>
+<td>Sean O'Riordan</td>
+<td>0.991</td>
+<td>0.984</td>
+<td>20:14:35</td>
+<td>1:14:35</td>
+<td>1:13:55</td>
+<td>0:04:44</td>
+<td>3.0</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 1</td>
+<td>Godot</td>
+<td>IRL4475</td>
+<td>KYC</td>
+<td>Alan Mulcahy</td>
+<td>1.107</td>
+<td>1.084</td>
+<td>20:07:57</td>
+<td>1:07:57</td>
+<td>1:15:13</td>
+<td>0:05:25</td>
+<td>4.0</td>
+<td>Dufour 44 2.30</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>KYC Echo 1</td>
+<td>1601</td>
+<td>IRL1773</td>
+<td>KYC</td>
+<td>Peadar Murphy</td>
+<td>1.042</td>
+<td>0.997</td>
+<td>20:14:32</td>
+<td>1:14:32</td>
+<td>1:17:40</td>
+<td>0:08:06</td>
+<td>5.0</td>
+<td>Cork 1720</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Siboney</td>
+<td>IRL9321</td>
+<td>KYC</td>
+<td>John Stallard</td>
+<td>0.951</td>
+<td>0.951</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>Sunfast 32i</td>
+</tr>
+<tr class="odd racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Valfreya</td>
+<td>IRL4297</td>
+<td>KYC</td>
+<td>David Riome</td>
+<td>0.944</td>
+<td>0.944</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>Sigma 33 1.80</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 1</td>
+<td>Capella of Kinsale</td>
+<td>IRL3707</td>
+<td>KYC</td>
+<td>Peter Ryan</td>
+<td>0.932</td>
+<td>0.932</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>11.0</td>
+<td>Elan 37</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1irc_2">Race 1 - IRC 2 Fleet&nbsp;-&nbsp;8-5-2026&nbsp;at&nbsp;19:00:00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.918</td>
+<td>&nbsp;</td>
+<td>20:02:57</td>
+<td>1.02.57</td>
+<td>0.57.47</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.869</td>
+<td>&nbsp;</td>
+<td>20:19:01</td>
+<td>1.19.01</td>
+<td>1.08.40</td>
+<td>0.12.31</td>
+<td>2.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.815</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>7.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.823</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>7.0</td>
+<td>GK 24 M/H</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2irc_2">Race 2 - IRC 2 Fleet&nbsp;-&nbsp;15/05/2026</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="place" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Place</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.869</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>5.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>IRC 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.823</td>
+<td>&nbsp;</td>
+<td>DNF</td>
+<td>5.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.918</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>7.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.815</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>7.0</td>
+<td>GK 24 M/H</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3irc_2">Race 3 - IRC 2 Fleet&nbsp;-&nbsp;22/05/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.823</td>
+<td>&nbsp;</td>
+<td>20:30:39</td>
+<td>1.30.39</td>
+<td>1.14.36</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.815</td>
+<td>&nbsp;</td>
+<td>20:39:44</td>
+<td>1.39.44</td>
+<td>1.21.17</td>
+<td>0.08.12</td>
+<td>2.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.918</td>
+<td>&nbsp;</td>
+<td>20:29:44</td>
+<td>1.29.44</td>
+<td>1.22.23</td>
+<td>0.08.28</td>
+<td>3.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>IRC 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.869</td>
+<td>&nbsp;</td>
+<td>20:38:59</td>
+<td>1.38.59</td>
+<td>1.26.01</td>
+<td>0.13.08</td>
+<td>4.0</td>
+<td>Fastnet 34</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4irc_2">Race 4 - IRC 2 Fleet&nbsp;-&nbsp;29/04/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.815</td>
+<td>&nbsp;</td>
+<td>20:14:47</td>
+<td>1.14.47</td>
+<td>1.00.57</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.869</td>
+<td>&nbsp;</td>
+<td>20:19:34</td>
+<td>1.19.34</td>
+<td>1.09.09</td>
+<td>0.09.26</td>
+<td>2.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.918</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>7.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.823</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>7.0</td>
+<td>GK 24 M/H</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5irc_2">Race 5 - IRC 2 Fleet&nbsp;-&nbsp;12/06/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19:00:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>IRC 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.918</td>
+<td>&nbsp;</td>
+<td>19:54:17</td>
+<td>0:54:17</td>
+<td>0:49:50</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>IRC 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.869</td>
+<td>&nbsp;</td>
+<td>19:57:48</td>
+<td>0:57:48</td>
+<td>0:50:14</td>
+<td>0:00:27</td>
+<td>2.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>IRC 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.823</td>
+<td>&nbsp;</td>
+<td>20:04:09</td>
+<td>1:04:09</td>
+<td>0:52:48</td>
+<td>0:03:36</td>
+<td>3.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>IRC 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.815</td>
+<td>&nbsp;</td>
+<td>20:12:00</td>
+<td>1:12:00</td>
+<td>0:58:41</td>
+<td>0:10:51</td>
+<td>4.0</td>
+<td>GK 24 M/H</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1kyc_echo_2">Race 1 - KYC Echo 2 Fleet&nbsp;-&nbsp;8-5-2026&nbsp;at&nbsp;19:00:00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.920</td>
+<td>0.990</td>
+<td>20:02:57</td>
+<td>1.02.57</td>
+<td>0.57.55</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 2</td>
+<td>Atlantis II</td>
+<td>IRL1563</td>
+<td>KYC</td>
+<td>Edmond Power</td>
+<td>0.838</td>
+<td>0.827</td>
+<td>20:17:27</td>
+<td>1.17.27</td>
+<td>1.04.54</td>
+<td>0.08.20</td>
+<td>2.0</td>
+<td>Oceanis 373</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.885</td>
+<td>0.826</td>
+<td>20:19:01</td>
+<td>1.19.01</td>
+<td>1.09.56</td>
+<td>0.13.35</td>
+<td>3.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.659</td>
+<td>0.659</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>KYC</td>
+<td>Martin Hargrove</td>
+<td>0.830</td>
+<td>0.830</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.82</td>
+<td>0.820</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Go-Kart</td>
+<td>23188</td>
+<td>KYC</td>
+<td>Gail Swanton</td>
+<td>0.811</td>
+<td>0.811</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>GK 24</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>KYC</td>
+<td>Thomas Davis</td>
+<td>0.801</td>
+<td>0.801</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Calero</td>
+<td>IRL2912</td>
+<td>KYC</td>
+<td>Ray Bowe</td>
+<td>0.92</td>
+<td>0.920</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2kyc_echo_2">Race 2 - KYC Echo 2 Fleet&nbsp;-&nbsp;15/05/2026</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="11">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="place" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Place</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Atlantis II</td>
+<td>IRL1563</td>
+<td>KYC</td>
+<td>Edmond Power</td>
+<td>0.827</td>
+<td>0.827</td>
+<td>DNF</td>
+<td>10.0</td>
+<td>Oceanis 373</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.826</td>
+<td>0.826</td>
+<td>DNF</td>
+<td>10.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>KYC</td>
+<td>Martin Hargrove</td>
+<td>0.830</td>
+<td>0.830</td>
+<td>DNF</td>
+<td>10.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.820</td>
+<td>0.820</td>
+<td>DNF</td>
+<td>10.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Go-Kart</td>
+<td>23188</td>
+<td>KYC</td>
+<td>Gail Swanton</td>
+<td>0.811</td>
+<td>0.811</td>
+<td>DNF</td>
+<td>10.0</td>
+<td>GK 24</td>
+</tr>
+<tr class="even racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>KYC</td>
+<td>Thomas Davis</td>
+<td>0.801</td>
+<td>0.801</td>
+<td>DNF</td>
+<td>10.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.659</td>
+<td>0.659</td>
+<td>DNC</td>
+<td>12.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.990</td>
+<td>0.990</td>
+<td>DNC</td>
+<td>12.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Calero</td>
+<td>IRL2912</td>
+<td>KYC</td>
+<td>Ray Bowe</td>
+<td>0.920</td>
+<td>0.920</td>
+<td>DNC</td>
+<td>12.0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3kyc_echo_2">Race 3 - KYC Echo 2 Fleet&nbsp;-&nbsp;22/05/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.659</td>
+<td>0.764</td>
+<td>20:39:44</td>
+<td>1.39.44</td>
+<td>1.05.43</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.820</td>
+<td>0.865</td>
+<td>20:30:39</td>
+<td>1.30.39</td>
+<td>1.14.20</td>
+<td>0.10.30</td>
+<td>2.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 2</td>
+<td>Go-Kart</td>
+<td>23188</td>
+<td>KYC</td>
+<td>Gail Swanton</td>
+<td>0.811</td>
+<td>0.803</td>
+<td>20:39:35</td>
+<td>1.39.35</td>
+<td>1.20.46</td>
+<td>0.18.33</td>
+<td>3.0</td>
+<td>GK 24</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.826</td>
+<td>0.811</td>
+<td>20:38:59</td>
+<td>1.38.59</td>
+<td>1.21.46</td>
+<td>0.19.25</td>
+<td>4.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>KYC Echo 2</td>
+<td>Atlantis II</td>
+<td>IRL1563</td>
+<td>KYC</td>
+<td>Edmond Power</td>
+<td>0.827</td>
+<td>0.803</td>
+<td>20:40:13</td>
+<td>1.40.13</td>
+<td>1.22.53</td>
+<td>0.20.45</td>
+<td>5.0</td>
+<td>Oceanis 373</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 2</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>KYC</td>
+<td>Martin Hargrove</td>
+<td>0.830</td>
+<td>0.803</td>
+<td>20:40:23</td>
+<td>1.40.23</td>
+<td>1.23.19</td>
+<td>0.21.12</td>
+<td>6.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.990</td>
+<td>0.914</td>
+<td>20:29:44</td>
+<td>1.29.44</td>
+<td>1.28.50</td>
+<td>0.23.21</td>
+<td>7.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>KYC Echo 2</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>KYC</td>
+<td>Thomas Davis</td>
+<td>0.801</td>
+<td>0.801</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd racerow">
+<td>8</td>
+<td>KYC Echo 2</td>
+<td>Calero</td>
+<td>IRL2912</td>
+<td>KYC</td>
+<td>Ray Bowe</td>
+<td>0.920</td>
+<td>0.920</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4kyc_echo_2">Race 4 - KYC Echo 2 Fleet&nbsp;-&nbsp;29/04/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19.00.00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.764</td>
+<td>0.864</td>
+<td>20:14:47</td>
+<td>1.14.47</td>
+<td>0.57.08</td>
+<td>0.00.00</td>
+<td>1.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 2</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>KYC</td>
+<td>Martin Hargrove</td>
+<td>0.803</td>
+<td>0.831</td>
+<td>20:19:48</td>
+<td>1.19.48</td>
+<td>1.04.05</td>
+<td>0.08.39</td>
+<td>2.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.811</td>
+<td>0.835</td>
+<td>20:19:34</td>
+<td>1.19.34</td>
+<td>1.04.32</td>
+<td>0.09.07</td>
+<td>3.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Atlantis II</td>
+<td>IRL1563</td>
+<td>KYC</td>
+<td>Edmond Power</td>
+<td>0.803</td>
+<td>0.814</td>
+<td>20:21:59</td>
+<td>1.21.59</td>
+<td>1.05.50</td>
+<td>0.10.50</td>
+<td>4.0</td>
+<td>Oceanis 373</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>KYC Echo 2</td>
+<td>Go-Kart</td>
+<td>23188</td>
+<td>KYC</td>
+<td>Gail Swanton</td>
+<td>0.803</td>
+<td>0.789</td>
+<td>20:25:29</td>
+<td>1.25.29</td>
+<td>1.08.39</td>
+<td>0.14.20</td>
+<td>5.0</td>
+<td>GK 24</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 2</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>KYC</td>
+<td>Thomas Davis</td>
+<td>0.801</td>
+<td>0.652</td>
+<td>20:51:14</td>
+<td>1.51.14</td>
+<td>1.29.06</td>
+<td>0.39.54</td>
+<td>6.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.914</td>
+<td>0.914</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.865</td>
+<td>0.865</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Calero</td>
+<td>IRL2912</td>
+<td>KYC</td>
+<td>Ray Bowe</td>
+<td>0.920</td>
+<td>0.920</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r5kyc_echo_2">Race 5 - KYC Echo 2 Fleet&nbsp;-&nbsp;12/06/2026&nbsp;at&nbsp;19.00.00</h3>
+<div class="caption racecaption">
+Start: Start 2, Finishes: Finish time, Time: 19:00:00
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="14">
+<col class="rank" />
+<col class="fleet" />
+<col class="boat" />
+<col class="sailno" />
+<col class="club" />
+<col class="helmname" />
+<col class="rating" />
+<col class="newrating" />
+<col class="finish" />
+<col class="elapsed" />
+<col class="corrected" />
+<col class="bce" />
+<col class="points" />
+<col class="notes" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Boat Name</th>
+<th>Sail Number</th>
+<th>Main Club</th>
+<th>Owner</th>
+<th>Rating</th>
+<th>Next Race Rating</th>
+<th>Finish</th>
+<th>Elapsed</th>
+<th>Corrected</th>
+<th>BCE</th>
+<th>Points</th>
+<th>Model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>KYC Echo 2</td>
+<td>Atlantis II</td>
+<td>IRL1563</td>
+<td>KYC</td>
+<td>Edmond Power</td>
+<td>0.814</td>
+<td>0.883</td>
+<td>19:59:11</td>
+<td>0:59:11</td>
+<td>0:48:11</td>
+<td>0:00:00</td>
+<td>1.0</td>
+<td>Oceanis 373</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>KYC Echo 2</td>
+<td>Chameleon</td>
+<td>IRL152</td>
+<td>KYC</td>
+<td>Padraig O'Donovan</td>
+<td>0.835</td>
+<td>0.904</td>
+<td>19:57:48</td>
+<td>0:57:48</td>
+<td>0:48:16</td>
+<td>0:00:06</td>
+<td>2.0</td>
+<td>Fastnet 34</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>KYC Echo 2</td>
+<td>Miss Charlie</td>
+<td>IRL19191</td>
+<td>KYC</td>
+<td>Patrick Beckett</td>
+<td>0.914</td>
+<td>0.969</td>
+<td>19:54:17</td>
+<td>0:54:17</td>
+<td>0:49:37</td>
+<td>0:01:35</td>
+<td>3.0</td>
+<td>Tofinou 8 1.70</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>KYC Echo 2</td>
+<td>Creme de la Creme</td>
+<td>IRL1939</td>
+<td>KYC</td>
+<td>Thomas Davis</td>
+<td>0.652</td>
+<td>0.650</td>
+<td>20:22:28</td>
+<td>1:22:28</td>
+<td>0:53:46</td>
+<td>0:08:35</td>
+<td>4.0</td>
+<td>Sun Odyssey 32</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>KYC Echo 2</td>
+<td>Deboah</td>
+<td>IRL9613</td>
+<td>KYC</td>
+<td>Martin Hargrove</td>
+<td>0.831</td>
+<td>0.819</td>
+<td>20:05:46</td>
+<td>1:05:46</td>
+<td>0:54:39</td>
+<td>0:07:48</td>
+<td>5.0</td>
+<td>Impala 28ood</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>KYC Echo 2</td>
+<td>Saoirse.xls</td>
+<td>GK149</td>
+<td>KYC</td>
+<td>Michael Broderick</td>
+<td>0.865</td>
+<td>0.843</td>
+<td>20:04:09</td>
+<td>1:04:09</td>
+<td>0:55:29</td>
+<td>0:08:27</td>
+<td>6.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>KYC Echo 2</td>
+<td>Calero</td>
+<td>IRL2912</td>
+<td>KYC</td>
+<td>Ray Bowe</td>
+<td>0.920</td>
+<td>0.852</td>
+<td>20:04:35</td>
+<td>1:04:35</td>
+<td>0:59:25</td>
+<td>0:12:13</td>
+<td>7.0</td>
+<td>&nbsp;</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>KYC Echo 2</td>
+<td>Guinness Kann</td>
+<td>IRL2840</td>
+<td>KYC</td>
+<td>Jakub Balica</td>
+<td>0.864</td>
+<td>0.774</td>
+<td>20:12:00</td>
+<td>1:12:00</td>
+<td>1:02:12</td>
+<td>0:16:14</td>
+<td>8.0</td>
+<td>GK 24 M/H</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>KYC Echo 2</td>
+<td>Go-Kart</td>
+<td>23188</td>
+<td>KYC</td>
+<td>Gail Swanton</td>
+<td>0.789</td>
+<td>0.789</td>
+<td>&nbsp;</td>
+<td>DNC</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>12.0</td>
+<td>GK 24</td>
+</tr>
+</tbody>
+</table>
+
+<p class="hardleft"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://www.kyc.ie">www.kyc.ie</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.38.02<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+
