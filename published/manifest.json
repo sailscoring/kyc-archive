@@ -1,0 +1,43 @@
+{
+  "publications": {
+    "13e9bfa0-ffb0-4a25-8a48-41c04702eb1b": {
+      "asPublished": false,
+      "contentHash": "05725657c641de5a976438de070c4bf213e971a827431d1fc768f0b95a50e366",
+      "dataFile": "2025/sovereign-s-cup-2025-demo.sailscoring.json",
+      "name": "Sovereign's Cup 2025 (live demo)",
+      "pages": [
+        "2025/sovereigns-cup-live-demo/spinnaker-0-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-0-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-0-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-1-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-1-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-1-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-2-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-2-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-2-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-3-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-3-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/spinnaker-3-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/coastal-1-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/coastal-1-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/coastal-1-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/coastal-2-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/coastal-2-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/coastal-2-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/white-sails-1-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/white-sails-1-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/white-sails-1-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/white-sails-2-icra-echo.html",
+        "2025/sovereigns-cup-live-demo/white-sails-2-icra-irc.html",
+        "2025/sovereigns-cup-live-demo/white-sails-2-sovereigns-irc.html",
+        "2025/sovereigns-cup-live-demo/entries.html"
+      ],
+      "publishedAt": "2026-11-16T10:40:03.782Z",
+      "seriesId": "b82cf2de-9a80-47b4-ba51-131b6943bc97",
+      "slug": "2025",
+      "status": "published"
+    }
+  },
+  "version": 1,
+  "workspace": "kyc"
+}
